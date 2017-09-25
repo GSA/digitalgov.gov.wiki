@@ -12,23 +12,15 @@ http://webdesign.about.com/od/writing/a/aa110104.htm
 https://content-guide.18f.gov/ 
 
 -----------------------------------------------------------------------------------------------------------
--agency, not Agency (unless at the beginning of a sentence)
-
--am not a.m.
-
--analytics.usa.gov (not Analytics Dashboard)
-
--big data
-
--Cloud Computing
-
--D.C.
-
--dataset
-
--DigitalGov, not DigitalGov.gov
-
--e-book
+- agency, not Agency (unless at the beginning of a sentence)
+- am not a.m.
+- analytics.usa.gov (not Analytics Dashboard)
+- big data
+- Cloud Computing
+- D.C.
+- dataset
+- DigitalGov, not DigitalGov.gov
+- e-book
 
 -email not e-mail
 
