@@ -14,40 +14,40 @@ https://content-guide.18f.gov/
 -----------------------------------------------------------------------------------------------------------
 
 ### Spelling and capitalization
-- **agency**, not Agency (unless at the beginning of a sentence)
+- **agency** not Agency (unless at the beginning of a sentence)
 - **am** not a.m.
 - **analytics.usa.gov** (not Analytics Dashboard)
 - **big data**
 - Cloud Computing
 - **D.C.**
 - **dataset**
-- **DigitalGov**, not DigitalGov.gov
+- **DigitalGov** not DigitalGov.gov
 - **e-book**
-- email not e-mail
+- **email** not e-mail
 - federal 
-- gifs
-- government
-- government-wide
-- intranet
-- Internet or internet
-- JavaScript
-- millennials
-- mobile first
-- mobile-friendly
-- mobile web development
-- pm not p.m.
-- responsive web design
-- round up
-- search engine optimization (SEO)
-- smartphone
-- startup
-- U.S.
-- U.S. government
-- veteran (unless talking about U.S. Department of Veterans Affairs [VA])
-- Web (use capitalized “Web” when the word stands alone; lowercase as part of a phrase, i.e. responsive web design)
-- Web page
-- website
-- WiFi
+- **gifs**
+- **government**
+- **government-wide**
+- **intranet**
+- **Internet** _or_ **internet**
+- **JavaScript**
+- **millennials**
+- **mobile first**
+- **mobile-friendly**
+- **mobile web development**
+- **pm** not p.m.
+- **responsive web design**
+- **round up**
+- **search engine optimization** (SEO)
+- **smartphone**
+- **startup**
+- **U.S.**
+- **U.S. government**
+- **veteran** (unless talking about U.S. Department of Veterans Affairs [VA])
+- **Web** (use capitalized “Web” when the word stands alone; lowercase as part of a phrase, i.e. responsive web design)
+- **Web page**
+- **website**
+- **WiFi**
 
 ----------------------------------------------------------------------------------------------------------------------
 
