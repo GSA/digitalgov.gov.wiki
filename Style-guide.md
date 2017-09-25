@@ -1,5 +1,5 @@
 Beta 
-# DigitalGov style guide
+# DigitalGov Style Guide
 
 Interesting Writing Resources:
 
@@ -7,7 +7,9 @@ http://www.copyblogger.com/strengthen-your-weaknesses/
 
 http://webdesign.about.com/od/htmlxhtmltutorials/a/aa072098.htm
 
-http://webdesign.about.com/od/writing/a/aa110104.htm
+http://webdesign.about.com/od/writing/a/aa110104.htm 
+
+https://content-guide.18f.gov/ 
 
 -----------------------------------------------------------------------------------------------------------
 -agency, not Agency (unless at the beginning of a sentence)
