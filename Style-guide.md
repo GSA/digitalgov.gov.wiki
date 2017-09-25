@@ -32,38 +32,22 @@ https://content-guide.18f.gov/
 - Internet or internet
 - JavaScript
 - millennials
-
--mobile first
-
--mobile-friendly
-
--mobile web development
-
--pm not p.m.
-
--responsive web design
-
--round up
-
--search engine optimization (SEO)
-
--smartphone
-
--startup
-
--U.S.
-
--U.S. government
-
--veteran (unless talking about U.S. Department of Veterans Affairs [VA])
-
--Web (use capitalized “Web” when the word stands alone; lowercase as part of a phrase, i.e. responsive web design)
-
--Web page
-
--website
-
--WiFi
+- mobile first
+- mobile-friendly
+- mobile web development
+- pm not p.m.
+- responsive web design
+- round up
+- search engine optimization (SEO)
+- smartphone
+- startup
+- U.S.
+- U.S. government
+- veteran (unless talking about U.S. Department of Veterans Affairs [VA])
+- Web (use capitalized “Web” when the word stands alone; lowercase as part of a phrase, i.e. responsive web design)
+- Web page
+- website
+- WiFi
 
 ----------------------------------------------------------------------------------------------------------------------
 
