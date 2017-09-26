@@ -1,6 +1,6 @@
 # DigitalGov Style Guide (beta)
 
-Interesting Writing Resources:
+### Interesting Writing Resources
 
 http://www.copyblogger.com/strengthen-your-weaknesses/
 
