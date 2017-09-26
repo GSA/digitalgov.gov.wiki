@@ -201,7 +201,7 @@ https://content-guide.18f.gov/
 
 - Don't forget to strip out any code from Word or Google docs, if you're not creating content directly in WordPress. You can do that a number of ways:
 
-Paste content directly from Word or Gdocs into Notepad & then into WP
-Clicking the "Text" tab in the post before pasting the content directly in
-Clicking the "Paste as Text" button in the WISWYG menu (letter T on a clipboard)
+- Paste content directly from Word or Gdocs into Notepad & then into WP
+  - Clicking the "Text" tab in the post before pasting the content directly in
+  - Clicking the "Paste as Text" button in the WISWYG menu (letter T on a clipboard)
 
