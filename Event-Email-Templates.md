@@ -1,4 +1,5 @@
 ### Event Confirmation email
+This email is automatically generated when someone registers for an event.
 
 **From:** EventBrite
 
@@ -22,6 +23,7 @@ https://digitalgov.gov/events
 ---
 
 ### Reminder E-mail (1-day prior to the event)
+This email is sent through Eventbrite (registration system) to all registrants.
 
 **From:** EventBrite
 
@@ -44,3 +46,23 @@ digitalgovu@gsa.gov
 https://digitalgov.gov/events
 
 ```
+
+---
+
+### Post-event evaluation and resources email
+This email is sent immediately after an event to all registrants.
+
+**From:** DigitalGov University
+
+**Subject:** Evaluation & Video for `EVENT_TITLE`
+
+```
+Thank you for registering for today's `EVENT_TITLE`. 
+
+Attached are the slides and if you attended, please complete the short evaluation: 'EVALUATION' 
+
+The video of the event is available on our DigitalGov YouTube Channel: VIDEO_LINK
+
+Thank you,
+The DigitalGov Team
+
