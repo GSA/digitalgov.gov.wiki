@@ -1,4 +1,4 @@
-### Event Confirmation email
+## Event Confirmation email
 
 **From:** EventBrite
 
@@ -23,7 +23,7 @@ digitalgovu@gsa.gov
 
 ---
 
-### Reminder E-mail (1-day prior to the event)
+## Reminder E-mail (1-day prior to the event)
 
 **From:** EventBrite
 
