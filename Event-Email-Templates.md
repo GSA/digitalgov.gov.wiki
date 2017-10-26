@@ -35,6 +35,8 @@ Go here to join: EVENT_URL
 Real time captioning: FED_RELAY_LINK
  
 To ask questions during the event, you will need to create a YouTube channel (profile) with your name and photo prior to the event. https://goo.gl/bELyV4
+
+YouTube troubleshooting tips:  https://goo.gl/5xtZ3x
  
 Thank you,
 The DigitalGov University Team 
