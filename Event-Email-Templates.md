@@ -57,12 +57,18 @@ This email is sent immediately after an event to all registrants.
 **Subject:** Evaluation & Video for `EVENT_TITLE`
 
 ```
-Thank you for registering for today's `EVENT_TITLE`. 
+Thank you for registering for today's EVENT_TITLE event.
 
-Attached are the slides and if you attended, please complete the short evaluation: 'EVALUATION' 
+Please take a moment to complete this short evaluation: EVALUATION_LINK
+We take your feedback very seriously.
 
-The video of the event is available on our DigitalGov YouTube Channel: VIDEO_LINK
+The video is available on our DigitalGov YouTube Channel: VIDEO_LINK
+We've also attached the slides ;)
 
-Thank you,
-The DigitalGov Team
+Looking forward to seeing you at future events,
 
+The DigitalGov University Team 
+digitalgovu@gsa.gov
+https://digitalgov.gov/events
+
+```
