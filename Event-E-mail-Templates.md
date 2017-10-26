@@ -21,7 +21,6 @@ The DigitalGov University Team
 digitalgovu@gsa.gov
 ```
 
----
 
 ## Reminder E-mail (1-day prior to the event)
 
