@@ -1,11 +1,10 @@
 ### Event Confirmation email
 
-From: EventBrite
+**From:** EventBrite
 
-Subject: Registration Confirmation for EVENT_NAME
+**Subject:** Registration Confirmation for EVENT_NAME
 
-Body:
-
+```
 Hi, you are registered for:
 
 EVENT_NAME on
@@ -20,6 +19,6 @@ Real time captioning: FED RELAY LINK
 Thank you,
 The DigitalGov University Team 
 digitalgovu@gsa.gov
-
+```
 
 ---
