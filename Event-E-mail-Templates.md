@@ -5,7 +5,6 @@
 **Subject:** Registration Confirmation for `EVENT_NAME`
 
 ```
-
 Hi, we are excited to have you join us.
 
 Go here to join on the day of the event: EVENT_URL
