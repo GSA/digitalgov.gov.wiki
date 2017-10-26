@@ -2,24 +2,24 @@
 
 From: EventBrite
 
-Subject: Registration Confirmation for _______________
+Subject: Registration Confirmation for EVENT_NAME
 
+Body:
 
-```
-Thank you for registering.
+Hi, you are registered for:
+
+EVENT_NAME on
+EVENT_DATE at EVENT_TIME
+
+Go here to join on the day of the event: EVENT_URL
  
-To join the event:
+To ask questions during the event, you will need to create a YouTube channel (profile) with your name and photo prior to the event. https://goo.gl/bELyV4
  
-Use the YouTube live link: YT LIVE LINK 
- 
-Asking questions during the event:
- 
-You will need to create a YouTube profile (channel) prior to the event to post comments in the live chat box during the live event.  
- 
-Real time captioning: 
- 
-If you need captioning, use the FedRelay link: FED RELAY LINK
+Real time captioning: FED RELAY LINK
  
 Thank you,
 The DigitalGov University Team 
-```
+digitalgovu@gsa.gov
+
+
+---
