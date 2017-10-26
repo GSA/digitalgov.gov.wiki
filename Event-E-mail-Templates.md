@@ -7,7 +7,7 @@
 ```
 Hi, we are excited to have you join us.
 
-Go here to join on the day of the event: EVENT_URL
+On the day of the event, go here to join: EVENT_URL
  
 To ask questions during the event, you will need to create a YouTube channel (profile) with your name and photo prior to the event. https://goo.gl/bELyV4
  
