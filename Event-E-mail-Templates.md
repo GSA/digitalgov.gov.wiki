@@ -1,6 +1,7 @@
 ### Event Confirmation email
 
 From: EventBrite
+
 Subject: Registration Confirmation for _______________
 
 
