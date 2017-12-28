@@ -1,6 +1,10 @@
+**All of our events need:**
+- Title
+- Summary _(one sentence)_
+- Description _(min ~200 words)_
+- Links to any relevant resources
 
-
-# [Create New Issue](https://github.com/GSA/digitalgov.gov/issues/new?title=Event%3A%20Title%20of%20Event&body=%23%20Title%20of%20Event%0A%0A**Date%3A**%20Tuesday%2C%20Jan%2010%2C%202018%2C%202-3pm%20ET%0A**Summary**%20_(one%20sentence)_%20%E2%80%94%C2%A0text%20goes%20here%0A%0A**Description**%20_(min%20~200%20words)_%20%E2%80%94%C2%A0%0AText%20goes%20here)
+### [Create New Issue](https://github.com/GSA/digitalgov.gov/issues/new?title=Event%3A%20Title%20of%20Event&body=%23%20Title%20of%20Event%0A%0A**Date%3A**%20Tuesday%2C%20Jan%2010%2C%202018%2C%202-3pm%20ET%0A**Summary**%20_(one%20sentence)_%20%E2%80%94%C2%A0text%20goes%20here%0A%0A**Description**%20_(min%20~200%20words)_%20%E2%80%94%C2%A0%0AText%20goes%20here)
 
 
 ```
