@@ -16,7 +16,8 @@
 ## 2. Gather registration URL and YouTube LIVE links
 The DigitalGov team will do this
 
-## 3. Produce New Event Page](https://digitalgov.gov/new-event)
+## 3. Produce New Event Page
+Go here: https://digitalgov.gov/new-event
 Once the copy in the issue has been finalized, we are ready to create the page.
 
 ## 4. Review Page
