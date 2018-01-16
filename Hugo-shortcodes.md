@@ -1,6 +1,11 @@
 
 [Hugo's built-in shortcodes](https://gohugo.io/content-management/shortcodes/)
 
+#### Images
+`{{< img src="UID" alt="ALT_TEXT" >}}`
+- example: `{{< img src="peace-corps-customer-satisfaction" alt="A bar graph showing User Satisfaction: Task Completion vs. Content Comprehension" >}}`
+
+
 #### Facebook video
 `{{< fb-video "FULL_VIDEO_LINK" >}}`
 - example: `{{< fb-video "https://www.facebook.com/nih.nccih/videos/1405263649496849/" >}}`
