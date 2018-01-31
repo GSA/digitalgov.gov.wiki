@@ -18,7 +18,7 @@
 The DigitalGov team will do this
 
 ## 3. Produce New Event Page
-**Go here: https://digitalgov.gov/new-event**
+**Go here: https://www.digitalgov.gov/new-event/**
 
 Once the copy in the issue has been finalized, we are ready to create the page.
 
