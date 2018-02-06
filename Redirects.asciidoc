@@ -1,12 +1,25 @@
-**How to add a redirect**
+### How to add a redirect within digitalgov.gov
 
-Add the following snippet to the front-matter of your new file (page) and enter in the old URLs you'll be redirecting from.
+1. Find the page (file) that you are going to redirect to.
+2. Add the following snippet to the front-matter of your new page (file) and enter in the old URLs you'll be redirecting from.
 
 ```
 aliases:
   - /2012/05/05/my-old-url/
 ```
-If the URL you want to redirect is `https://digitalgov.gov/2012/05/05/my-old-url/`, then you'll want to enter `/2012/05/05/my-old-url/`.
+
+#### Example
+
+An event title has changed and you would like to update the URL to match the new title.
+- Old URL: `https://www.digitalgov.gov/event/dap-learning-series-digital-analytics-program-101/`
+- New URL: `https://www.digitalgov.gov/event/dap-learning-series-an-introduction-basics/` 
+
+In the new file (or the one you've renamed) you'll add the alias with the path to the old file location:
+
+```
+aliases:
+  - /event/dap-learning-series-digital-analytics-program-101/
+```
 
 If you have multiple pages that you are redirecting to a new single page, enter them like this:
 
