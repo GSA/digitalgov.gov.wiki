@@ -31,3 +31,12 @@ aliases:
   - /events/old-event-page/
 ```
 
+---
+
+## How to redirect a page to another site
+
+If you have a page that now lives on another site, you can use `redirectto`:
+
+```
+redirectto: https://example.com
+```
