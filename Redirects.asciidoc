@@ -11,6 +11,7 @@ aliases:
 #### Example
 
 An event title has changed and you would like to update the URL to match the new title.
+
 - Old URL: `https://www.digitalgov.gov/event/dap-learning-series-digital-analytics-program-101/`
 - New URL: `https://www.digitalgov.gov/event/dap-learning-series-an-introduction-basics/` 
 
