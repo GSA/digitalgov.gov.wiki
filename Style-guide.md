@@ -10,6 +10,15 @@ http://webdesign.about.com/od/writing/a/aa110104.htm
 
 https://content-guide.18f.gov/ 
 
+https://www.smashingmagazine.com/write-for-us/ 
+https://www.smashingmagazine.com/editorial-process/ 
+
+http://alistapart.com/about/contribute 
+http://alistapart.com/about/style-guide 
+
+https://civicquarterly.com/contribute/ 
+https://civicquarterly.com/contribute/guide 
+
 ---
 
 ### Spelling and capitalization
