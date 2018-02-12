@@ -1,6 +1,6 @@
 Welcome to the DigitalGov.gov Wiki!
 
-- **Live site:** https://www.digitalgov.gov
+- **Live site:** — https://www.digitalgov.gov
 - **Federalist Admin** — https://federalist.18f.gov
 
 
@@ -8,14 +8,13 @@ Welcome to the DigitalGov.gov Wiki!
 
 ## Blog Post
 
-### To start a new blog post, [**create an blog post issue**](https://github.com/GSA/digitalgov.gov/issues/new?title=Blog%20Post%3A%20Title%20of%20Blog%20&labels=blog&body=%23%20Title%20of%20Blog%20post%0A%0A**Publish%20Date%3A**%20Tuesday%2C%20April%2015%2C%202018%2C%209am%20ET%0A**Summary**%20_(one%20sentence)_%20%E2%80%94%C2%A0text%20goes%20here%0A%0A**Description**%20_(min%20~200%20words)_%20%E2%80%94%C2%A0Text%20goes%20here)
+### To start a new blog post, [**create an blog post issue**](https://github.com/GSA/digitalgov.gov/issues/new?title=Blog%20Post%3A%20Title%20of%20Blog%20&labels=blog&body=%23%20Title%20of%20Blog%20post%0A%0A**Publish%20Date%3A**%20Tuesday%2C%20April%2015%2C%202018%2C%209am%20ET%0A**Summary**%20_(one%20sentence)_%20%E2%80%94%C2%A0text%20goes%20here%0A%0A**Description**%20_(min%20~200%20words)_%20%E2%80%94%C2%A0Text%20goes%20here%0A**Full%20text%20(or%20link)**%20%E2%80%94%20Doc%20goes%20here)
 
 #### Each blog post on digitalgov.gov requires:
 - **Working Title** — Keep it clear and simple
 - **Summary** 1 sentence that doesn't duplicate the title
 - **Description** — min ~200 words
 - **Links** — to any relevant resources, websites, community pages, external tools, previous videos
-
 
 ---
 ## Events
