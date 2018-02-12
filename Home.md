@@ -1,8 +1,8 @@
 Welcome to the DigitalGov.gov Wiki!
 
-- **Live site:** — https://www.digitalgov.gov
+- **Live site** — https://www.digitalgov.gov
 - **Federalist Admin** — https://federalist.18f.gov
-
+- **Release Notes** — https://github.com/GSA/digitalgov.gov/releases
 
 ---
 
