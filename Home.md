@@ -31,8 +31,3 @@ Welcome to the DigitalGov.gov Wiki!
 [See the requirements for creating an event »](https://github.com/GSA/digitalgov.gov/wiki/Creating-a-DigitalGov-Event)
 
 ---
-
-
-
-
-- **Federalist Admin** — https://federalist.18f.gov
