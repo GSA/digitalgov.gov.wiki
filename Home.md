@@ -4,9 +4,15 @@
 - **Federalist Admin** — https://federalist.18f.gov
 - **Release Notes** — https://github.com/GSA/digitalgov.gov/releases
 
-
 ---
 
+- **Our Roadmap** — _link coming soon_
+- **Open Projects** https://github.com/GSA/digitalgov.gov/milestones
+- **What We're working on now** — https://github.com/GSA/digitalgov.gov/projects/1
+- **What We've Done so Far** — https://github.com/GSA/digitalgov.gov/releases
+
+
+---
 ## Blog Posts
 
 ### To start a new blog post, [**create an blog post issue**](https://github.com/GSA/digitalgov.gov/issues/new?title=Blog%20Post%3A%20Title%20of%20Blog%20&labels=blog&body=%23%20Title%20of%20Blog%20post%0A%0A**Publish%20Date%3A**%20Tuesday%2C%20April%2015%2C%202018%2C%209am%20ET%0A**Summary**%20_(one%20sentence)_%20%E2%80%94%C2%A0text%20goes%20here%0A%0A**Description**%20_(min%20~200%20words)_%20%E2%80%94%C2%A0Text%20goes%20here%0A**Full%20text%20(or%20link)**%20%E2%80%94%20Doc%20goes%20here)
