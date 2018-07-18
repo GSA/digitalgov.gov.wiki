@@ -1,7 +1,7 @@
 Our editors use a combination of tools to edit pages on Digital.gov.
 While it is possible to edit pages on any page of our website via the `edit` button, sometimes you need the ability to make edits across multiple files at the same time.
 
----
+
 
 ## Tools We Use
 
@@ -10,7 +10,7 @@ There are three essential (free) programs we use to edit files on GitHub:
 - **GitHub Desktop** https://desktop.github.com/
 - **DigitalGov Chrome Plugin** (alpha) https://github.com/GSA/digitalgov-chrome
 
----
+
 
 ## Packages
 
