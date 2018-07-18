@@ -18,9 +18,9 @@ One of the great things about using ATOM as a text editor, is that it comes with
 
 For the digital.gov team, there are a few key packages that make it easier to edit markdown files. 
 
-- Markdown Preview Plus https://atom.io/packages/markdown-preview-plus
 - Tool-bar https://atom.io/packages/tool-bar
 - Tool-bar Markdown Writer https://atom.io/packages/tool-bar-markdown-writer
+- Markdown-Writer https://atom.io/packages/markdown-writer
 - Language Markdown https://atom.io/packages/language-markdown
 
 ### How to install Packages
