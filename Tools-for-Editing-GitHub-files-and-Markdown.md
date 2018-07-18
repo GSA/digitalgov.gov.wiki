@@ -18,7 +18,7 @@ For the digital.gov team, there are a few key packages that make it easier to ed
 - **Toolbar Markdown Writer** https://atom.io/packages/tool-bar-markdown-writer
 - **Language Markdown** https://atom.io/packages/language-markdown
 
-Packages and Themes are fairly easy to search for an install via the 'Preferences' in ATOM.
+Packages and Themes are fairly easy to search for an install via the 'Preferences' in ATOM.<br/>
 _or see — "How to install packages in ATOM" https://flight-manual.atom.io/using-atom/sections/atom-packages/_
 
 
