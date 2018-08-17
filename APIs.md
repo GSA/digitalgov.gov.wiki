@@ -19,7 +19,7 @@ Single Blog Post — https://digital.gov/2018/07/17/experiments-in-tweaking-agil
 Single Event — https://digital.gov/event/2018/07/26/civic-service-design-tools-tactics/index.json
 
 
-### Taxonomy / Data APIs
+## Taxonomy / Data APIs
 
 All Images — https://digital.gov/images/index.json
 
