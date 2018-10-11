@@ -45,11 +45,13 @@ Once on digital.gov, how many people took an additional action?
 
 ## Topics
 
-### What topics were people most interested?
+### Topics that were most viewed
+We are making changes to digital.gov to ensure that every blog post, resource page, event, video, and promo to other services and tools is properly tagged with our new "topics" taxonomy.
 
 ## Content types
 
-### What type of content are most people gravitating towards to find this information?
+### Which types of content are most people gravitating towards?
+We provide a lot of information across a lot of different content types. In our research, we heard that people would like the information they need packaged as resources and guides and less in blog posts. However, we have a great deal of content in our blog posts. Having the content type available to us in the analytics would help us to make smarter decisions about which type of content we write, edit, and promote on digital.gov.
 
 
 
