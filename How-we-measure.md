@@ -43,6 +43,15 @@ Once on digital.gov, how many people took an additional action?
 - total pages viewed
 
 
+## Topics
+
+### What topics were people most interested?
+
+## Content types
+
+### What type of content are most people gravitating towards to find this information?
+
+
 
 
 
