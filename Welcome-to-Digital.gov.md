@@ -1,5 +1,3 @@
-# Welcome to Digital.gov
-
 ### Our Mission
 To support people in delivering smart, effective digital services in the government.
 
@@ -18,7 +16,7 @@ We are a community of people in government that share the methods, practices, po
 - **Twitter** — https://twitter.com/digital_gov/
 - **Facebook** — https://www.facebook.com/digitalgov
 - **RSS** — https://digital.gov/posts/index.xml
-
+- **APIs** — https://github.com/GSA/digitalgov.gov/wiki/APIs
 ---
 ## Guiding Principles 
 
