@@ -69,5 +69,10 @@ Once you approve, the digital.gov team will publish the event page.
 ## 7. Cross-link & Update
 To keep the user experience consistent across digital.gov, youtube, and EventBrite, you'll want to update the copy on EventBrite and YouTube to match the event text on digital.gov
 
-## 8. Promote
+## 8. 📆 Add to DGU Calendar
+To help coordinate future events, we need to create on the DGU calendar.
+The start and end time of the calendar event should include time needed for set up and pre-event coordination.
+The event description should include everything that the presenters need to run the event.
+
+## 9. Promote
 Your event is now ready to be sent out 🌎
