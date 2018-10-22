@@ -18,7 +18,7 @@
 - Lastly, you'll need to **create the event**
 
 
-### How to get the YouTube Video ID
+## How to get the YouTube Video ID
 The `youtube_id` is one of the fields we need to produce event pages on digital.gov.
 
 To find the ID, look in the URL of the video on YouTube: 
