@@ -50,8 +50,10 @@ Preview URL: TKTK
 Let us know in Slack that we have to get your page up. This will also set us up to discuss any issues that might arise while creating the event.
 
 ## 5. Digital.gov team creates the event
+We can get an event page up in about `30mins`, but within 24hrs is a better window.
 
 ![working...](https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif) 
+
 
 ## 6. Preview Event page 👀👀
 The #digitalgov team will send you a preview URL in Slack (and it'll also be updated in the pull request).
