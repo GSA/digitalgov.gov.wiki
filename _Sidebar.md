@@ -6,4 +6,11 @@
   * [Event Email Templates](https://github.com/GSA/digitalgov.gov/wiki/Event-Email-Templates)
   * [Event Checklist](https://github.com/GSA/digitalgov.gov/wiki/DGU-event-tasks)
 
+## USWDS
+- [Utilities](https://v2.designsystem.digital.gov/utilities/) 
 
+## Tools
+- [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
+- [GitHub Desktop](https://desktop.github.com/)
+- [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
+- [Atom / Text Editor](https://atom.io/)
