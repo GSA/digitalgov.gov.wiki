@@ -54,9 +54,8 @@ We can get an event page up in about `30mins`, but within 24hrs is a better wind
 
 ![working...](https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif) 
 
-
 ## 6. Preview Event page 👀👀
-The #digitalgov team will send you a preview URL in Slack (and it'll also be updated in the pull request).
+Once #digitalgov team creates the event pages, they will send you a Preview URL in Slack (and it'll also be updated in the pull request). Preview URLs start with `https://federalist-proxy.app.cloud.gov/site/...` and are not final.
 
 **Double check everything, especially:**
 - Event dates/times
