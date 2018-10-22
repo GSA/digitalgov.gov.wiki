@@ -1,5 +1,5 @@
 
-# 1. Start a Google Doc for the Event
+## 1. Start a Google Doc for the Event
 
 This doc is where we'll work on all copy changes during the life of the event.
 It should include:
@@ -19,7 +19,7 @@ Related links — any relevant resources, websites, community pages, external t
 Topics (fedramp, analytics, plain language)
 ```
 
-# 2. Create a New Event on Digital.gov
+## 2. Create a New Event on Digital.gov
 ### Fill out this form: https://www.digitalgov.gov/new-event/
 
 🚨NOTE: 
@@ -32,7 +32,7 @@ Once you've created the event in the form:
 2. In Github, paste in the body copy
 3. **Commit new file** (as a new branch)
 
-# 3. Create a Pull Request
+## 3. Create a Pull Request
 You should be on a "Create a Pull Request" screen.
 This is where the digital.gov will review your change and likely make edits before it goes live.
 
@@ -46,14 +46,14 @@ Preview URL: TKTK
 ```
 💡Don't forget to hit the "Create Pull Request" button.
 
-# 4. Post the Pull Request page in the #digitalgov channel in Slack
+## 4. Post the Pull Request page in the #digitalgov channel in Slack
 Let us know in Slack that we have to get your page up. This will also set us up to discuss any issues that might arise while creating the event.
 
-# 5. Digital.gov team creates the event
+## 5. Digital.gov team creates the event
 
 ![working...](https://media.giphy.com/media/XIqCQx02E1U9W/giphy.gif) 
 
-# 6. Preview Event page 👀👀
+## 6. Preview Event page 👀👀
 The #digitalgov team will send you a preview URL in Slack (and it'll also be updated in the pull request).
 
 **Double check everything, especially:**
@@ -64,8 +64,8 @@ The #digitalgov team will send you a preview URL in Slack (and it'll also be upd
 
 Once you approve, the digital.gov team will publish the event page.
 
-# 7. Cross-link & Update
+## 7. Cross-link & Update
 To keep the user experience consistent across digital.gov, youtube, and EventBrite, you'll want to update the copy on EventBrite and YouTube to match the event text on digital.gov
 
-## 6. Promote
+## 8. Promote
 Your event is now ready to be sent out 🌎
