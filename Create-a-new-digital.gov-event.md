@@ -22,13 +22,13 @@ Topics (fedramp, analytics, plain language)
 ## 2. Create a New Event on Digital.gov
 **Fill out this form: https://www.digitalgov.gov/new-event/**
 
-🚨NOTE: 
-- ✅you can skip the featured image fields
-- 🕒start time and end times are in military time `15:00 == 3pm`
-- 🎟double check that the registration URL corresponds with this event
+Note:
+- you can skip the featured image fields
+- start time and end times are in military time `15:00 == 3pm`
+- double check that the registration URL corresponds with this event
 
 Once you've created the event in the form:
-1. **Create in GitHub**
+1. Go ahead and **Create in GitHub**
 2. In Github, paste in the body copy
 3. **Commit new file** (as a new branch)
 
