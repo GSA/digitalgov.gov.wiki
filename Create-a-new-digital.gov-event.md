@@ -20,7 +20,7 @@ Topics (fedramp, analytics, plain language)
 ```
 
 ## 2. Create a New Event on Digital.gov
-### Fill out this form: https://www.digitalgov.gov/new-event/
+**Fill out this form: https://www.digitalgov.gov/new-event/**
 
 🚨NOTE: 
 - ✅you can skip the featured image fields
