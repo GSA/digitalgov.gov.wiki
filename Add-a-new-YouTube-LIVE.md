@@ -2,7 +2,7 @@
 📺[**https://youtube.com/digitalgov**](https://youtube.com/digitalgov)
 
 ```
-💡_you will need admin access to the digital.gov YouTube account_
+💡NOTE: you will need admin access to the digital.gov YouTube account
 ```
  
 1. Go to **Creator Studio** https://www.youtube.com/my_videos?o=U
