@@ -1,6 +1,5 @@
-# Welcome to digital.gov
-
 ![digital.gov](https://demo.digital.gov/img/digitalgov-logo-black.png)
+
 
 ### Our Mission
 To support people in delivering smart, effective digital services in the government.
