@@ -1,7 +1,7 @@
 ## YouTube LIVE
-
 [https://youtube.com/digitalgov](https://youtube.com/digitalgov)
-_you will need admin access to the digital.gov YouTube account_
+
+💡_you will need admin access to the digital.gov YouTube account_
 
 ### To create a new YouTube LIVE video, go to:
 - Creator Studio https://www.youtube.com/my_videos?o=U
