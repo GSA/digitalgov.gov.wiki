@@ -42,11 +42,10 @@ This is where the digital.gov will review your change and likely make edits befo
 ## Google Doc: doc-goes-here
 
 Preview URL: TKTK
-
+```
 ## 4. Get the preview URL
 On the "Open a Pull Request" screen, scroll down to the "All checks have passed" section and click on "Show all checks" and then click on "Details" next to "federalist/build". Navigate to your event from this Federalist page and copy that URL into the body of the pull request.
 
-```
 💡Don't forget to hit the "Create Pull Request" button.
 
 ## 5. Post the Pull Request page in the #digitalgov channel in Slack
