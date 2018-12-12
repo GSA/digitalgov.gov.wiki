@@ -1,7 +1,7 @@
 
 ## 1. Start a Google Doc for the Event
 
-This doc is where we'll work on all copy changes during the life of the event.
+This doc is where we'll work on all copy changes during the life of the event. You'll need the link to this later when you are creating the pull request.
 It should include:
 ```
 Title — Keep it clear and practical: 
@@ -34,17 +34,18 @@ Once you've created the event in the form:
 
 ## 3. Create a Pull Request
 You should be on a "Open a Pull Request" screen.
-This is where the digital.gov will review your change and likely make edits before it goes live.
+This is where the digital.gov will review your change and likely make edits before it goes live. You'll then need to enter some additional information and links into the body of the pull request. 
 
-### In the body of the pull request, please enter:
+First, get the Preview URL. On the "Open a Pull Request" screen, scroll down to the "All checks have passed" section and click on "Show all checks" and then click on "Details" next to "federalist/build". Navigate to your event from this Federalist page and copy that URL.
+
+Then, go back to your pull request screen, scroll down to the code editor and click on the pen icon to edit the code. At the top of the body of the pull request, please enter:
+
 ```
 ## Event Title: title-goes-here
 ## Google Doc: doc-goes-here
 
 Preview URL: TKTK
 ```
-## 4. Get the preview URL
-On the "Open a Pull Request" screen, scroll down to the "All checks have passed" section and click on "Show all checks" and then click on "Details" next to "federalist/build". Navigate to your event from this Federalist page and copy that URL into the body of the pull request.
 
 💡Don't forget to hit the "Create Pull Request" button.
 
