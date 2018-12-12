@@ -34,7 +34,7 @@ Once you've created the event in the form:
 
 ## 3. Create a Pull Request
 You should be on a "Open a Pull Request" screen.
-This is where the digital.gov will review your change and likely make edits before it goes live. You'll then need to enter some additional information and links into the body of the pull request. 
+This is where the digital.gov team will review your change and likely make edits before it goes live. You'll now need to enter some additional information and links into the body of the pull request. 
 
 First, get the Preview URL. On the "Open a Pull Request" screen, scroll down to the "All checks have passed" section and click on "Show all checks" and then click on "Details" next to "federalist/build". Navigate to your event from this Federalist page and copy that URL.
 
