@@ -38,7 +38,7 @@ This is where the digital.gov team will review your change and likely make edits
 
 First, get the Preview URL. On the "Open a Pull Request" screen, scroll down to the "All checks have passed" section and click on "Show all checks" and then click on "Details" next to "federalist/build". Navigate to your event from this Federalist page and copy that URL.
 
-Then, go back to your pull request screen, scroll down to the code editor and click on the pen icon to edit the code. At the top of the body of the pull request, please enter:
+Then, go back to your pull request screen, and in the comment box, please enter:
 
 ```
 ## Event Title: title-goes-here
