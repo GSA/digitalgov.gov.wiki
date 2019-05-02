@@ -4,7 +4,7 @@
 ### digital.gov
 
 **The DNS for these domains are administered by Digital.gov and the Infrastructure teams at TTS.**
-Domains are managed in Route 53 in AWS. See all `digital.gov` domains: https://github.com/18F/dns/blob/master/terraform/digital.gov.tf
+Domains are managed in Route 53 in AWS. For the most accurate and up-to-date record of domains, see: https://github.com/18F/dns/blob/master/terraform/digital.gov.tf
 
 - digital.gov
 - www.digital.gov
@@ -22,7 +22,7 @@ Domains are managed in Route 53 in AWS. See all `digital.gov` domains: https://g
 ### digitalgov.gov
 
 **The DNS for these domains are administered by Digital.gov and the Infrastructure teams at TTS.**
-Domains are managed in Route 53 in AWS. See all `digitalgov.gov` domains: https://github.com/18F/dns/blob/master/terraform/digitalgov.gov.tf
+Domains are managed in Route 53 in AWS. For the most accurate and up-to-date record of domains, see: https://github.com/18F/dns/blob/master/terraform/digitalgov.gov.tf
 
 - digitalgov.gov
 - www.digitalgov.gov
@@ -40,10 +40,10 @@ Domains are managed in Route 53 in AWS. See all `digitalgov.gov` domains: https:
 ---
 ### howto.gov
 
+**The DNS for these domains are managed by GSA IT**. File an IT support request to make changes or get the most accurate and up-to-date record of domains.
+
 - howto.gov
 - www.howto.gov
-
-**The DNS for these domains are managed by GSA IT**. File an IT support request to make changes or get more data.
 
 ---
 
