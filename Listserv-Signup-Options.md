@@ -1,6 +1,8 @@
 ## Join options
 
 ### Google Form with fallback email ([example](http://digital.gov/communities/web-content-managers/))
+This path uses a Google form. The manager is then responsible for checking that form and manually adding the list in the listerv platform. There is a fallback email for those that do not have access to Google Forms.
+
 
 ### Specific listserv sign-up email ([example](http://digital.gov/communities/user-experience/))
 This path uses a email associated with the listserv account. Requests sent to this account go into a moderation queue and await approval from a community manager (e.g. `ux-cop-request@listserv.gsa.gov`). Many have options to populate `subject, body, or both` — though those preferences seem arbitrary.
@@ -15,3 +17,10 @@ This path uses an inbox or personal account to catch requests (e.g. `section.508
 Requires people to signup for an account on the GSA listserv platform, then go in and sign up themselves.
 This is a high bar for most people, likely not very accessible, and not an ideal path for users.
 
+## Unsubscribe options
+
+What is the easiest path for someone to unsubscribe from a listserv? Can this be automated?
+
+
+## Listserv Instructions
+This page needs a review for accuracy and clarity: https://demo.digital.gov/communities/manage-your-subscription/
