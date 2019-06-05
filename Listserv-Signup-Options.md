@@ -13,7 +13,7 @@ This path uses a general email associated with the GSA listserv application (e.g
 ### Email inbox option ([example](http://digital.gov/communities/accessibility/))
 This path uses an inbox or personal account to catch requests (e.g. `section.508@gsa.gov`) then it is up to the person(s) behind that account to manually go in to the listserv platform and add the person to the list.
 
-### Make people sign up option ([example](http://digital.gov/communities/plain-language/))
+### Multi-step option ([example](http://digital.gov/communities/plain-language/))
 Requires people to signup for an account on the GSA listserv platform, then go in and sign up themselves.
 This is a high bar for most people, likely not very accessible, and not an ideal path for users.
 
