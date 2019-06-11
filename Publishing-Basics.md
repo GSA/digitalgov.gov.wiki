@@ -23,7 +23,7 @@ To proceed, you will need a GitHub account [http://github.com](http://github.com
 Log in to [http://github.com](http://github.com)
 
 #### Step 2.
-Enter the post data _(a.k.a front-matter)_ for your post here --> https://demo.digitalgov.gov/new/
+Enter the post data _(a.k.a front-matter)_ for your post here --> https://digitalgov.gov/new/
 
 When done, click the link at the bottom of the form to create a new file in GitHub.
 
