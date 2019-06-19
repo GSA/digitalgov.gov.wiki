@@ -1,4 +1,15 @@
+
+## Email Address Patterns
+
+_`listname` == the name of the list (e.g. `ux-cop`)_
+
+- `listname-subscribe-request@listserv.gsa.gov` — Subscribe email
+- `listname-unsubscribe-request@listserv.gsa.gov` — Unsubscribe un-subscribe
+- `listname-request@listserv.gsa.gov` — Email to list to owners
+- `listname@listserv.gsa.gov` — Email the community
+
 ## Join options
+
 
 ### Google Form with fallback email ([example](http://digital.gov/communities/web-content-managers/))
 This path uses a Google form. The manager is then responsible for checking that form and manually adding the list in the listerv platform. There is a fallback email for those that do not have access to Google Forms.
