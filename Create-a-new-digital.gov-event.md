@@ -1,5 +1,7 @@
 
-## 1. Start a Google Doc for the Event
+## 1. Fill out our Event template (a Google Doc)
+
+Make a copy of [our event template doc](https://docs.google.com/document/d/1thTTNB7UPQT-qPDMyfVJAfP3HuvCUAVdpe9r6B56c7o/edit). Then fill out the specific sections of the doc with the text of your event.
 
 This doc is where we'll work on all copy changes during the life of the event. You'll need the link to this later when you are creating the pull request.
 It should include:
