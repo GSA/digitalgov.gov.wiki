@@ -1,10 +1,10 @@
 ## Online event tasks
 _These tasks start after the event date/time has been confirmed._
 
-* Send calendar invite  
-* Request video title card
+* Send calendar invite to Digital.gov team
+* Request an illustrated title card get made
 * Create event in Eventbrite
-* Create event in YouTube live
+* Create event in YouTube live or Zoom
 * Post event page on DigitalGov
 * Schedule emails through Eventbrite
 * Schedule real time captioning through FedRelay
