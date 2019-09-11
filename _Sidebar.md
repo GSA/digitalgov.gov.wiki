@@ -1,3 +1,8 @@
+## Digital.gov Open Opps Helpers
+* Overview
+* Sign-up for GitHub
+* List of contributors
+
 ## Events
 
 * [**Create a new event page**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
