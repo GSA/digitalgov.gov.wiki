@@ -1,12 +1,12 @@
 ## The Editors Guide
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
-
-### Common Tools
-- [GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
-- [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
-- [GitHub Desktop](https://desktop.github.com/)
+- [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+### GitHub Basics
 - [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
-- [Atom / Text Editor](https://atom.io/)
+- [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
+- [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
+  * [StackEdit](https://stackedit.io/app)
+  * [Dillinger.io](https://dillinger.io)
 
 ### Digital.gov Production Assistants
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
