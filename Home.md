@@ -14,7 +14,7 @@
 ## Our Principles 
 
 1. **Elevate digital literacy and understanding** — We aim to unpack complexity and make it possible for a wide audience to confidently understand digital.
-2. **Bring a human focus to digital** — We cannot talk about technology without talking about the people who create it, and the people it affects.
+1. **Bring a human focus to digital** — We cannot talk about technology without talking about the people who create it, and the people it affects.
 3. **Don’t fear the problems** — We believe talking about challenges and problems is as important as talking about solutions.
 4. **Make collaboration easy** — Open collaboration across government is critical to a secure, digital future. It’s Digital.gov’s job to enable collaboration.
 5. **Listen** — Everything we do is informed by what our audience needs. We apply multiple methods for measuring, listening, and understanding to our products.
@@ -28,7 +28,6 @@
 - **DEMO site** — https://demo.digital.gov
 - **GitHub Repo** — https://github.com/GSA/digitalgov.gov/
 - **Federalist Admin** — https://federalist.18f.gov
-
 - **YouTube Page** — http://youtube.com/digitalgov
 - **Twitter** — https://twitter.com/digital_gov/
 - **Facebook** — https://www.facebook.com/digitalgov
