@@ -1,4 +1,4 @@
-## The Editors Guide
+# The Editors Guide
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
 * [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [How to make a redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
