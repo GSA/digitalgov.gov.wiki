@@ -1,4 +1,4 @@
-## The Guide to Digital.gov
+## The Editors Guide
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
 
 ## Common Tools
