@@ -1,28 +1,17 @@
-![digital.gov](https://demo.digital.gov/img/digitalgov-logo-black.png)
 
+<h1><img src="https://demo.digital.gov/img/digit-75.png" width="40px" align="top" alt="Digital.gov Logo"> Digital.gov</h1>
 
-### Our Mission
-To support people in delivering smart, effective digital services in the government.
+### Guidance on building better digital services in government
 
-### Who we are
-We are a community of people in government that share the methods, practices, policies, and tools needed to deliver smart, effective digital services in the government.
+#### We provide people in the federal government with the tools, methods, practices, and policy guidance they need to deliver effective and accessible digital services.
 
-### _Our focus is the craft of applying of digital technology in government, to solve problems and enable new possibilities._
+- [**Digital.gov »**](https://digital.gov/)
+- [**What our readers need »**](https://digital.gov/about/contribute/#what-our-readers-need)
+
 
 ---
 
-- **Live site** — https://digital.gov
-- **DEMO site** — https://demo.digital.gov
-- **GitHub Repo** — https://github.com/GSA/digitalgov.gov/
-- **Federalist Admin** — https://federalist.18f.gov
-
-- **YouTube Page** — http://youtube.com/digitalgov
-- **Twitter** — https://twitter.com/digital_gov/
-- **Facebook** — https://www.facebook.com/digitalgov
-- **RSS** — https://digital.gov/posts/index.xml
-- **APIs** — https://github.com/GSA/digitalgov.gov/wiki/APIs
----
-## Guiding Principles 
+## Our Principles 
 
 1. **Elevate digital literacy and understanding** — We aim to unpack complexity and make it possible for a wide audience to confidently understand digital.
 2. **Bring a human focus to digital** — We cannot talk about technology without talking about the people who create it, and the people it affects.
@@ -47,9 +36,25 @@ https://drive.google.com/drive/u/0/folders/0Bxj78WijApheSGxFaHpTN1dnTUk?ogsrc=32
 https://github.com/GSA/digitalgov.gov/
 
 ### Video Chat Platforms:
-* Google Hangouts
+* Google Meet
 * Appear.in
 * Slack Calls
+* Zoom
 
 **Note:** Always have a pair of headphones ready for calls.
+
+---
+
+## Key links
+
+- **Live site** — https://digital.gov
+- **DEMO site** — https://demo.digital.gov
+- **GitHub Repo** — https://github.com/GSA/digitalgov.gov/
+- **Federalist Admin** — https://federalist.18f.gov
+
+- **YouTube Page** — http://youtube.com/digitalgov
+- **Twitter** — https://twitter.com/digital_gov/
+- **Facebook** — https://www.facebook.com/digitalgov
+- **RSS** — https://digital.gov/posts/index.xml
+- **APIs** — https://github.com/GSA/digitalgov.gov/wiki/APIs
 
