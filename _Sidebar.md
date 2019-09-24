@@ -4,7 +4,7 @@
 * [How to make a redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 
-### GitHub Basics
+### :octocat: GitHub Basics 
 - [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
 - [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
 - [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
