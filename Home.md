@@ -22,29 +22,6 @@
 
 ---
 
-## How we work together
-
-### Slack:
-* for Mac/Desktop: https://slack.com/downloads/osx
-* for iOS: https://slack.com/downloads/ios
-* for Andriod: https://slack.com/downloads/android
-
-### Google Drive:
-https://drive.google.com/drive/u/0/folders/0Bxj78WijApheSGxFaHpTN1dnTUk?ogsrc=32
-
-### GitHub:
-https://github.com/GSA/digitalgov.gov/
-
-### Video Chat Platforms:
-* Google Meet
-* Appear.in
-* Slack Calls
-* Zoom
-
-**Note:** Always have a pair of headphones ready for calls.
-
----
-
 ## Key links
 
 - **Live site** — https://digital.gov
