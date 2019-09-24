@@ -3,6 +3,8 @@ These are some of the most common tools we use to collaborate with others
 ### GitHub
 GitHub can be a remarkable tool for collaborating with other teams across government.
 https://github.com/GSA/digitalgov.gov/
+- [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
+- [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
 
 ### Slack
 This is mostly within the GSA, but we have ways to invite others into our Slack as public, single channel members. [Join here »](https://chat.18f.gov/)
