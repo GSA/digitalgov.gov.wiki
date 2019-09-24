@@ -2,7 +2,7 @@
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
 * [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [How to make a redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
-* 
+* [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 
 ### GitHub Basics
 - [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
