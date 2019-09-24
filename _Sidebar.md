@@ -3,6 +3,7 @@
 * [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [How to make a redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+* [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 
 ### :octocat: GitHub Basics 
 - [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
