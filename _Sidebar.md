@@ -1,9 +1,10 @@
-## Digital.gov Open Opps Helpers
-* Overview
-* Sign-up for GitHub
-* List of contributors
+* [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
 
-## Events
+## Digital.gov Production Assistants
+* [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
+* [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
+
+## Creating Events
 
 * [**Create a new event page**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
   * [EventBrite](https://github.com/GSA/digitalgov.gov/wiki/New-EventBrite-Registration-Page)
