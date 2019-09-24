@@ -11,7 +11,8 @@
   * [StackEdit](https://stackedit.io/app)
   * [Dillinger.io](https://dillinger.io)
 
-### Digital.gov Production Assistants
+<h3><img src="https://demo.digital.gov/img/digit-red.png" width="25px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
+
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
 * [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
 
@@ -24,7 +25,8 @@
 
 ---
 
-### U.S. Web Design System
+<h3><img src="https://designsystem.digital.gov/assets/img/favicons/favicon-72.png" width="25px" align="top" alt="U.S. Web Design System Logo"> U.S. Web Design System</h3>
+
 - [Components](https://designsystem.digital.gov/components/)
 - [Color Tokens](https://designsystem.digital.gov/design-tokens/color/system-tokens/)
 - [Design Tokens](https://v2.designsystem.digital.gov/utilities/) 
