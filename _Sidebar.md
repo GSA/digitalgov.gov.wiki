@@ -1,6 +1,9 @@
 ## The Editors Guide
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
-- [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+* [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+* [How to make a redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
+* 
+
 ### GitHub Basics
 - [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
 - [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
