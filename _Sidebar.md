@@ -16,7 +16,8 @@
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
 * [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
 
-### Creating Event pages
+
+### 🎟Creating Event pages
 * [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
   * [EventBrite](https://github.com/GSA/digitalgov.gov/wiki/New-EventBrite-Registration-Page)
   * [YouTube LIVE](https://github.com/GSA/digitalgov.gov/wiki/Add-a-new-YouTube-LIVE)
