@@ -11,7 +11,7 @@
 - [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
 - [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 
-<h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> DG Production Assistants</h3>
+<h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
 
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
 * [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
