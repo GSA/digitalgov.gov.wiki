@@ -22,6 +22,12 @@
 
 ---
 
+## Team
+
+Jeremy Zilar — [jeremy.zilar@gsa.gov](mailto:jeremy.zilar@gsa.gov)
+
+---
+
 ## Key links
 
 - **Live site** — https://digital.gov
