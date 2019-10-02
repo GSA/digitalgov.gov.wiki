@@ -1,20 +1,22 @@
-
-
-## Getting Started
-
-1. [Sign up for a GitHub.com account](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub) with your work email address 
-1. [Enable two-factor authentication](https://github.com/settings/security) (2FA) in your security settings; receiving a six-digit code via text or SMS message is an option for 2FA 
-1. Fill out your GitHub profile (name + location + photo) 
-1. Send us your GitHub Username
-1. Get familiar with the [basics of Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-## Logging issues in our site
+## Identifying issues
 Content migrations are hard. Invariably, the formatting on some pages break in the process and some amount of hand-coding clean-up is required.
 
 Digital.gov has over 3,000 pages, and we estimate that around 10% of our pages have some sort of formatting issue as a result of our recent content migration. For example, you might find a page where the formatting is broken, or an image is misaligned, or a table is not showing up properly, or, simply, the page could just use better tags.
 
-👾👾👾👾
-**NOTE:** For the time being, we are going to only be working reviewing content changes on [**https://demo.digital.gov**](https://demo.digital.gov).
+👾**NOTE: We are only reviewing content changes on [https://demo.digital.gov](https://demo.digital.gov)**.
+
+### What to look for
+- Is the layout clearly broken and unreadable?
+- Are there element in the body text that make it hard to read the text?
+- Are there broken links?
+- Is there any copy that could be made better?
+
+## Logging issues
+If you find an issue, you should:
+1. create a [new "issue" in GitHub](https://github.com/GSA/digitalgov.gov/issues/new/choose)
+2. include a link to the URL of the page where you found the issue
+3. include a clear description of the problem as you see it. Feel free to include screenshots if needed.
+4. add the labels that make the most sense for the issue (e.g. `bug`, `design`, `content-cleanup`...)
 
 ### Good places to start:
 [**Community Pages**](https://demo.digital.gov/communities/) — We have ~22 communities of practice on Digital.gov. Each of the pages was added at a different point in our past, so the copy that explains each community varies wildly.
