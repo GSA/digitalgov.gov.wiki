@@ -1,20 +1,21 @@
 
-We work with talented people from across government who help us to make Digital.gov a better resource.
-
-## How it works
+We work with talented people from across government who help to make Digital.gov a better resource.
 
 People can apply to be a Digital.gov Production Assistant through one of our Open Opportunities tasks:
 - [Quality Control](https://openopps.usajobs.gov/tasks/973)
 - [Content Technologist](https://openopps.usajobs.gov/tasks/974)
 
-## Getting Set up
+All applicants must be a federal employee, and have permission from your supervisor to work with the Digital.gov team.
+
+---
+
+## Getting Started
 
 1. [Sign up for a GitHub.com account](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub) with your work email address 
 1. [Enable two-factor authentication](https://github.com/settings/security) (2FA) in your security settings; receiving a six-digit code via text or SMS message is an option for 2FA 
 1. Fill out your GitHub profile (name + location + photo) 
 1. Send us your GitHub Username
 1. Get familiar with the [basics of Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
 
 ## Logging issues in our site
 Content migrations are hard. Invariably, the formatting on some pages break in the process and some amount of hand-coding clean-up is required.
