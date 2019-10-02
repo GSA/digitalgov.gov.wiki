@@ -1,3 +1,5 @@
+
+
 ## Getting Started
 
 1. [Sign up for a GitHub.com account](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub) with your work email address 
@@ -11,13 +13,16 @@ Content migrations are hard. Invariably, the formatting on some pages break in t
 
 Digital.gov has over 3,000 pages, and we estimate that around 10% of our pages have some sort of formatting issue as a result of our recent content migration. For example, you might find a page where the formatting is broken, or an image is misaligned, or a table is not showing up properly, or, simply, the page could just use better tags.
 
+👾👾👾👾
+**NOTE:** For the time being, we are going to only be working reviewing content changes on [**https://demo.digital.gov**](https://demo.digital.gov).
+
 ### Good places to start:
-[**Community Pages**](https://digital.gov/communities/) — We have ~22 communities of practice on Digital.gov. Each of the pages was added at a different point in our past, so the copy that explains each community varies wildly. 
+[**Community Pages**](https://demo.digital.gov/communities/) — We have ~22 communities of practice on Digital.gov. Each of the pages was added at a different point in our past, so the copy that explains each community varies wildly.
   - Is there anything broken?
   - Are there any broken links?
   - Is there any copy that could be made better?
 
-[**Resource Pages**](https://digital.gov/resources/) — We have over 150 resource pages on Digital.gov, though most are not listed on our index page. (they all will be in our redesign). Start with the list of pages that are listed here. For each, figure out
+[**Resource Pages**](https://demo.digital.gov/resources/) — We have over 150 resource pages on Digital.gov, though most are not listed on our index page. (they all will be in our redesign). Start with the list of pages that are listed here. For each, figure out
   - Is there anything broken?
   - Are there any broken links?
   - Is there any copy that could be made better?
