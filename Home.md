@@ -24,6 +24,8 @@
 
 ## Team
 
+For all questions, comments about Digital.gov please send an email to [digitalgov@gsa.gov](mailto:digitalgov@gsa.gov).
+
 - Jeremy Zilar — [jeremy.zilar@gsa.gov](mailto:jeremy.zilar@gsa.gov)
 - Toni Bonitto — [toni.bonitto@gsa.gov](mailto:toni.bonitto@gsa.gov)
 
