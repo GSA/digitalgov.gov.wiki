@@ -24,7 +24,8 @@
 
 ## Team
 
-Jeremy Zilar — [jeremy.zilar@gsa.gov](mailto:jeremy.zilar@gsa.gov)
+- Jeremy Zilar — [jeremy.zilar@gsa.gov](mailto:jeremy.zilar@gsa.gov)
+- Toni Bonitto — [toni.bonitto@gsa.gov](mailto:toni.bonitto@gsa.gov)
 
 ---
 
