@@ -1,4 +1,4 @@
-## Identifying issues
+
 Content migrations are hard. Invariably, the formatting on some pages break in the process and some amount of hand-coding clean-up is required.
 
 Digital.gov has over 3,000 pages, and we estimate that around 10% of our pages have some sort of formatting issue as a result of our recent content migration. For example, you might find a page where the formatting is broken, or an image is misaligned, or a table is not showing up properly, or, simply, the page could just use better tags.
