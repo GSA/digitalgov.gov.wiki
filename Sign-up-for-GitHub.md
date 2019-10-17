@@ -29,9 +29,14 @@ Send your GitHub username to [digitalgov@gsa.gov](mailto:digitalgov@gsa.gov). We
 
 NOTE: You'll need to confirm your access here — https://github.com/GSA/digitalgov.gov/invitations
 
-### 5. Add your name to our Wiki
+### 5. Get added to the GSA Github org (GSA Employees only)
+info coming soon....
+
+### 6. Add your name to our Wiki
 We have a Wiki where we document the processes that we use to get things done as a team.
 Please go in and add your name to the TEAM section on the homepage of the Wiki. https://github.com/GSA/digitalgov.gov/wiki
+
+---
 
 The short list of rules about the Wiki:
 1. Make it better for the people you work with — If you see something, edit the something — you don't need to ask permission to make it better and more clear for others.
