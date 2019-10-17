@@ -22,3 +22,17 @@ Include the following:
 **[Turn notifications on](https://github.com/settings/notifications)** and adjust the settings as needed. Some people watch every repo; others only watch when they're mentioned.
 
 You will get a lot of emails when you turn notifications on. To help stem the tide, you can set up a Gmail filter to automatically archive emails from `notifications@github.com`. However, you probably want to let through those emails that contain your GitHub username or are posted to a repo you're watching. Since on GitHub, each repo is considered its own mailing list, checking for that identifier is one reliable way to allow these notifications through. For example, if the repo name in GitHub is `18F/calc`, the mailing list will be `calc.18F.github.com`. You can also find this by opening an email from the desired repo, clicking the "more info" arrow in the "To" field, and copying the bracketed address in the "mailing list" field. Adding `list:(calc.18F.github.com)` to your filter's exceptions will allow any issues posted to that repo to reach your inbox.
+
+### 4. Get added to the Digital.gov repo
+
+Send your GitHub username to [digitalgov@gsa.gov](mailto:digitalgov@gsa.gov). We'll add you as a contributor in our repo (~24hrs). Once we do, you should receive an email. 
+
+NOTE: You'll need to confirm your access here — https://github.com/GSA/digitalgov.gov/invitations
+
+### 5. Add your name to our Wiki
+We have a Wiki where we document the processes that we use to get things done as a team.
+Please go in and add your name to the TEAM section on the homepage of the Wiki. https://github.com/GSA/digitalgov.gov/wiki
+
+The short list of rules about the Wiki:
+1. Make it better for the people you work with — If you see something, edit the something — you don't need to ask permission to make it better and more clear for others.
+
