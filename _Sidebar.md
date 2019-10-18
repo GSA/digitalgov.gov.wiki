@@ -7,13 +7,14 @@
 
 ### :octocat: GitHub Basics 
 - [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
-- [Sign-up for GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Sign-up-for-GitHub)
+- [Getting Started with GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 - [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
 - [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 
 <h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
 
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
+- [Getting Started with GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 * [Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-as-a-PA)
 * [Identifying Issues »](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
 
