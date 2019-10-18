@@ -13,7 +13,7 @@
 <h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
 
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
-- [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
+* [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 * [Where to start »](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
 
 
