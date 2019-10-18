@@ -6,7 +6,6 @@
 * [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 
 ### :octocat: GitHub Basics 
-- [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow)
 - [Getting Started with GitHub »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 - [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
 - [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
