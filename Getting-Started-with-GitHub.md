@@ -43,3 +43,6 @@ The Digital.gov team will send an email to `gsa-github.support@gsa.gov` to reque
 
 1. Make it better for the people you work with — If you see something, edit the something — you don't need to ask permission to make it better and more clear for others.
 
+---
+
+Check out our in-depth [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow), it covers quite a lot.
