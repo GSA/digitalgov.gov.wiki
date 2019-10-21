@@ -15,6 +15,7 @@
 * [Overview »](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Production-Assistants)
 * [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 * [Where to start »](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
+* [Content Technologists »](https://github.com/GSA/digitalgov.gov/wiki/content-technologists)
 
 
 ### 🎟Creating Event pages
