@@ -28,7 +28,7 @@ For all questions, comments about Digital.gov please send an email to [digitalgo
 
 - **Jeremy Zilar** [jeremy.zilar@gsa.gov](mailto:jeremy.zilar@gsa.gov) / @jeremyzilar
 - **Toni Bonitto** [toni.bonitto@gsa.gov](mailto:toni.bonitto@gsa.gov) / @tonibonittoGSA
-- **Alexandra Yerkes** [alexandra.yerkes@gsa.gov / @ayerkes
+- **Alexandra Yerkes** [alexandra.yerkes@gsa.gov] / @ayerkes
 - **Name** email@gsa.gov / @githubuser
 - **Name** email@gsa.gov / @githubuser
 - **Name** email@gsa.gov / @githubuser
