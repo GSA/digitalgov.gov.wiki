@@ -30,7 +30,7 @@ For all questions, comments about Digital.gov please send an email to [digitalgo
 - **Toni Bonitto** [toni.bonitto@gsa.gov](mailto:toni.bonitto@gsa.gov) / @tonibonittoGSA
 - **Alexandra Yerkes** [alexandra.yerkes@gsa.gov](mailto:alexandra.yerkes@gsa.gov)/ @ayerkes
 - **Daniel Pino** [daniel.pino@gsa.gov](mailto:daniel.pino@gsa.gov)/ @DanielJPino-ux
-- **Name** email@gsa.gov / @githubuser
+- **Adrienne Gizicki* [adrienne.gizicki@gsa.gov] (mailto: adrienne.gizicki@gsa.gov)/ @Adriennelg
 - **Name** email@gsa.gov / @githubuser
 - **Name** email@gsa.gov / @githubuser
 
