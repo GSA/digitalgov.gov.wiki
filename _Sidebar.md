@@ -1,10 +1,13 @@
-### 📝Editing Pages
+### How we work
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
-* [Publishing Basics](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
-* [How to make a redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
+
+### 📝Creating & Editing
+* [Publishing in Gitub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+* [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
+* [Add/Update Services](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
+* [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
-* [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
-* [Add/Update a service »](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
+
 
 ### :octocat: GitHub Basics 
 - [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
