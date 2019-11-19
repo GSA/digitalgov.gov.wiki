@@ -17,6 +17,8 @@
 * [Where to start »](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
 * [Content Technologists »](https://github.com/GSA/digitalgov.gov/wiki/content-technologists)
 
+### 🎟Service pages
+* [Add/Update a service page »](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
 
 ### 🎟Creating Event pages
 * [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
