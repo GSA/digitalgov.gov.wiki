@@ -6,7 +6,6 @@ Our editors use a combination of tools to edit pages on Digital.gov.
 Free, open Markdown editors for converting rich text to markdown:
 - [StackEdit](https://stackedit.io/app)
 - [Dillinger.io](https://dillinger.io)
-- [markitdown](http://markitdown.medusis.com/)
 
 There are essential (free) programs we use to edit files on GitHub:
 - **ATOM** https://atom.io/ — A free test editor from GitHub
