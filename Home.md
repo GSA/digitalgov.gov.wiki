@@ -31,8 +31,7 @@ For all questions, comments about Digital.gov please send an email to [digitalgo
 - **Alexandra Yerkes** [alexandra.yerkes@gsa.gov](mailto:alexandra.yerkes@gsa.gov)/ @ayerkes
 - **Daniel Pino** [daniel.pino@gsa.gov](mailto:daniel.pino@gsa.gov)/ @DanielJPino-ux
 - **Adrienne Gizicki** [adrienne.gizicki@gsa.gov](mailto:adrienne.gizicki@gsa.gov)/ @Adriennelg
-- **Name** email@gsa.gov / @githubuser
-- **Name** email@gsa.gov / @githubuser
+- **Rhett Skelton** [rhett.skelton@gsa.gov] (mailto:rhett.skelton@gsa.gov) / @RhettSkelton
 
 ---
 
