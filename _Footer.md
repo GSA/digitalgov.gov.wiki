@@ -1,1 +1,1 @@
-🎉Check out the new https://demo.digital.gov
+🎉Questions? Email [digitalgov@gsa.gov](mailto:digitalgov@gsa.gov)
