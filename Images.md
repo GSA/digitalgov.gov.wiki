@@ -15,12 +15,12 @@ You'll need:
 
 ## Processing Images
 
-1. Add your images in the `/content/images/_inbox/ folder`
+1. Add your images in the `/content/images/_inbox/` folder
 1. In Terminal, run `gulp img` — this will cut all the image sizes you need, upload them to S3 (the cloud) and create the data files in your repo that will be used in the templates.
 1. After this job has completed you should have output similar to sample output below.
-1. You should find several new files in your working directory: Those are
-  - a *.yml data file which contains info on the images
-
+1. You should find several new files in your working directory (detailed below). These should be committed in your working git branch.
+  - the image *.yml data file which contains info on the image (in the `data/images` folder)
+  - a low-resolution copy of the image used for faster page load (located in the `static/img/proxy` folder)
 
 ```
 ➜  digitalgov.gov git:(master) ✗ gulp img
@@ -132,4 +132,4 @@ starting upload
 
 ## How it Works
 
-1. Gulp runs a series of actions on the images which include cleaning the file names, creating responsive image variants, and uploading them to the Amazon S3 bucket. The files for these are in the `config/gulp` folder.
+1. Gulp runs a series of actions on the images which include cleaning the file names, creates responsive image variants, and uploading them to the Amazon S3 bucket. The files for these are in the `config/gulp` folder.
