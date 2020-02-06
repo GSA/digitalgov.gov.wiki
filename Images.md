@@ -16,12 +16,19 @@ You'll need:
 ## Processing Images
 
 1. Add your images in the `/content/images/_inbox/` folder
-1. In Terminal, run `gulp img` — this will cut all the image sizes you need, upload them to S3 (the cloud) and create the data files in your repo that will be used in the templates.
-1. After this job has completed you should have output similar to sample output below.
-1. You should find several new files in your working directory (detailed below). These should be committed in your working git branch.
-  - the image *.yml data file which contains info on the image (in the `data/images` folder)
-  - a low-resolution copy of the image used for faster page load (located in the `static/img/proxy` folder)
+1. In Terminal, run `gulp img` 
+1. After this job has completed you should have output similar to sample output below
+1. You should find several new files in your working directory (detailed below). These should be edited and committed to your working git branch.
+    * the image *.yml data file which contains info on the image (in the `data/images` folder)
+    * a low-resolution copy of the image used for faster page load (located in the `static/img/proxy` folder)
 
+## How it Works
+
+Gulp runs a series of actions on the images which clean the file names, create responsive image variants, uploads the images to the Amazon S3 bucket, and creates the data files that will be used in the templates. The files for these gulp actions are in the `config/gulp` folder.
+
+
+
+### _Sample output from running `gulp img`:_
 ```
 ➜  digitalgov.gov git:(master) ✗ gulp img
 [12:02:37] Using gulpfile ~/Documents/Projects/digital-gov/digitalgov.gov/gulpfile.js
@@ -129,7 +136,3 @@ starting upload
 [12:02:39] Finished 'img-upload' after 2.33 s
 [12:02:39] Finished 'img' after 2.34 s
 ```
-
-## How it Works
-
-1. Gulp runs a series of actions on the images which include cleaning the file names, creates responsive image variants, and uploading them to the Amazon S3 bucket. The files for these are in the `config/gulp` folder.
