@@ -42,6 +42,34 @@ For all questions, comments about Digital.gov please send an email to [digitalgo
 
 ---
 
+## List of sites that Digital.gov oversees
+
+- **digital.gov** — 
+- **demo.digital.gov** — 
+- **workflow.digital.gov** — 
+- **designsystem.digital.gov** — 
+- **public-sans.digital.gov** — 
+- **components.designsystem.digital.gov** — 
+- **touchpoints.digital.gov** — 
+- **emerging.digital.gov** — 
+- **pra.digital.gov** — 
+- **accessibility.digital.gov** — 
+- **plainlanguage.gov** — 
+- **innovation.gov** — 
+- **participation.usa.gov** — 
+- **usdigitalregistry.digitalgov.gov** — 
+
+**The Digital.gov team is responsible for:**
+* technical expertise regarding the development, operation, and maintenance
+* hosting a GSA-owned subdomain of digital.gov
+* funding decisions regarding costs for the development, operations, and maintenance
+* merging new changes/edits into GitHub repositories
+* the design and layout of the sites
+* providing metrics and insights
+
+
+---
+
 ## Key links
 
 - **Live site** — https://digital.gov
