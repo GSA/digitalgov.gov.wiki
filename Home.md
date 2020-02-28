@@ -10,6 +10,9 @@
 
 
 ---
+## Team Handbook
+The digital.gov team handbook is the central repository for how we run the team. As part of our value of being transparent the handbook is open to the world, and we welcome feedback. Please make a [contribution](https://github.com/GSA/digitalgov.gov/blob/master/CONTRIBUTING.md) to suggest improvements or add clarifications. Please use [issues](https://github.com/GSA/digitalgov.gov/issues) to ask questions.
+
 
 ## Our Principles 
 
