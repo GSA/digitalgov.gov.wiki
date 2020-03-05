@@ -3,9 +3,9 @@
 
 ### 📝Creating & Editing
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
-* [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Add/Update Services](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
+* [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 
@@ -37,6 +37,7 @@
 - [Color Tokens](https://designsystem.digital.gov/design-tokens/color/system-tokens/)
 - [Design Tokens](https://v2.designsystem.digital.gov/utilities/) 
 
-### About Digital.gov
+### Platform
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
+- [Google Tag Manage](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
