@@ -2,7 +2,8 @@
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
 
 ### 📝Creating & Editing
-* [Publishing in Gitub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+* [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
+* [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Add/Update Services](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
