@@ -1,3 +1,24 @@
+## Debugging APIs
+
+If an API endpoint is not working, it usually means that data was passed into a page (via front matter) that is causing an issue in the API template.
+
+To fix, you will either:
+- fix the specific content page that is causing the issue
+- fix the API template to no longer get triggered by this issue
+
+### How to identifying the where issue is
+
+**Before you start** — Download the [JSON View Chrome Extension](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc). This will allow you to see the proper JSON formatting in the browser.
+
+1. **Identify which API endpoint is not working** — usually after someone _"the list of authors on the workflow tool doesn't seem to be working anymore..."_
+1. Check to see that the JSON is rendering by opening the LIVE version of the API in the browser
+  - If the JSON Viewer kicks in, and you see beautifully formatted JSON text, then the API is probably working
+  - If the JSON Viewer doesn't kick in, and you see minified json data, then there is likely an issue with the API formatting.
+1. Copy the full text of the broken API into https://jsonlint.com/ and click "Validate JSON"
+1. The specific issue with the formatting should be visible.
+
+
+
 ## Content APIs
 
 HOME — https://digital.gov/index.json
@@ -28,6 +49,3 @@ All Tags — https://digital.gov/tag/v1/json/
 All Categories — https://digital.gov/categories/v1/json/
 
 All Authors — https://digital.gov/authors/v1/json/
-
-
-
