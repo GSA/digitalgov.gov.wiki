@@ -21,7 +21,7 @@ You'll need:
 1. You should find several new files in your working directory (detailed below). These should be edited and committed to your working git branch.
     * the image *.yml data file which contains info on the image (in the `data/images` folder)
     * a low-resolution copy of the image used for faster page load (located in the `static/img/proxy` folder)
-1. Add the `caption` and `alt` information to the `.yml` file for each image. (Be sure to use double-quotes for each.)
+1. Add the `caption` and `alt` information to the `.yml` file for each image. (Be sure to use double-quotes for each.) An `alt ` tag is always needed. A `caption` is sometimes needed.
 1. You can then update a site page to include the image using one of the [hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
     * The `UID` for the image is taken from the image `yml` data file
 
