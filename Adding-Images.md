@@ -30,7 +30,13 @@ You'll need:
 
 Gulp runs a series of actions on the images which clean the file names, create responsive image variants, uploads the images to the Amazon S3 bucket, and creates the data files that will be used in the templates. The files for these gulp actions are in the `config/gulp` folder.
 
+## Known Issues
 
+Processing of .jpg files seems to cause errors. If giving a .jpg file, follow these steps to convert it to .png:
+* Save the file to your computer
+* Open it in a photo editor (Preview if you're on a Mac)
+* Export the file to .png
+* Then add the .png file to the `inbox` folder and follow the regular steps for uploading the image
 
 ### _Sample output from running `gulp img`:_
 ```
