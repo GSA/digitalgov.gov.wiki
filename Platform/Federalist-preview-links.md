@@ -1,5 +1,3 @@
-## Federalist Preview Link
-
 Each Pull Request (PR) to the Digital.gov repository will kickoff an internal process to post the Federalist preview link as a comment on the PR.  This is handled by a [GitHub Action bot](https://github.com/GSA/digitalgov.gov/actions) defined in [`.github/workflow/pr-preview-link.yml`](https://github.com/GSA/digitalgov.gov/blob/master/.github/workflows/pr-preview-link.yml).  
 
 The bot will first run after the PR is submitted and will run again each time a new commit is added to the PR. It is not dependant on the other checks that run, like CircleCI or the Federalist build, so it will post the preview link as soon as it's done running even if the Federalist build hasn't fully completed. 
