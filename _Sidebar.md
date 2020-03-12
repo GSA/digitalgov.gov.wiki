@@ -40,4 +40,5 @@
 ### Platform
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
-- [Google Tag Manage](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
+- [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/federalist-preview)
+- [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
