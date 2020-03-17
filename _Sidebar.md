@@ -12,11 +12,21 @@
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 
+### 🎟Creating Event pages
+* [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
+  * [EventBrite](https://github.com/GSA/digitalgov.gov/wiki/New-EventBrite-Registration-Page)
+  * [YouTube LIVE](https://github.com/GSA/digitalgov.gov/wiki/Add-a-new-YouTube-LIVE)
+  * [Event Email Templates](https://github.com/GSA/digitalgov.gov/wiki/Event-Email-Templates)
+  * [Event Checklist](https://github.com/GSA/digitalgov.gov/wiki/DGU-event-tasks)
+
+---
 
 ### :octocat: GitHub Basics 
 - [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 - [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
 - [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
+
+---
 
 <h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
 
@@ -24,13 +34,6 @@
 * [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 * [Where to start »](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
 * [Content Technologists »](https://github.com/GSA/digitalgov.gov/wiki/content-technologists)
-
-### 🎟Creating Event pages
-* [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
-  * [EventBrite](https://github.com/GSA/digitalgov.gov/wiki/New-EventBrite-Registration-Page)
-  * [YouTube LIVE](https://github.com/GSA/digitalgov.gov/wiki/Add-a-new-YouTube-LIVE)
-  * [Event Email Templates](https://github.com/GSA/digitalgov.gov/wiki/Event-Email-Templates)
-  * [Event Checklist](https://github.com/GSA/digitalgov.gov/wiki/DGU-event-tasks)
 
 ---
 
