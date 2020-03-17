@@ -3,6 +3,15 @@
 ### How we work
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
 
+---
+
+### :octocat: GitHub Basics 
+- [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
+- [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
+- [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
+
+---
+
 ### 📝Creating & Editing
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
@@ -18,13 +27,6 @@
   * [YouTube LIVE](https://github.com/GSA/digitalgov.gov/wiki/Add-a-new-YouTube-LIVE)
   * [Event Email Templates](https://github.com/GSA/digitalgov.gov/wiki/Event-Email-Templates)
   * [Event Checklist](https://github.com/GSA/digitalgov.gov/wiki/DGU-event-tasks)
-
----
-
-### :octocat: GitHub Basics 
-- [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
-- [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
-- [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 
 ---
 
