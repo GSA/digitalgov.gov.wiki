@@ -38,7 +38,11 @@ Processing of .jpg files seems to cause errors. If giving a .jpg file, follow th
 * Export the file to .png
 * Then add the .png file to the `inbox` folder and follow the regular steps for uploading the image
 
-### _Sample output from running `gulp img`:_
+### _Sample output from running `gulp img':_
+
+<details>
+  <summary>click to expand</summary>
+
 ```
 ➜  digitalgov.gov git:(master) ✗ gulp img
 [12:02:37] Using gulpfile ~/Documents/Projects/digital-gov/digitalgov.gov/gulpfile.js
@@ -146,3 +150,4 @@ starting upload
 [12:02:39] Finished 'img-upload' after 2.33 s
 [12:02:39] Finished 'img' after 2.34 s
 ```
+</details>
