@@ -50,4 +50,4 @@
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
 - [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
-- [Terminal linux commands cheat sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+- [Terminal (linux) command cheat sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
