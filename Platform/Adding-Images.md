@@ -16,7 +16,7 @@ You'll need:
 1. add our `.env` file to the root of the repo with the correct AWS credentials
 
 ## Processing Images
-
+Starting in the git branch for your change:
 1. Add your images in the `/content/images/_inbox/` folder
 1. In Terminal, run `gulp img` 
 1. After this job has completed you should have output similar to sample output below
