@@ -18,7 +18,7 @@ If so, ping the federalist team in #federalist-support chat on Slack. See this [
 1. Check to see that the JSON is rendering by opening the LIVE version of the API in the browser
   - If the JSON Viewer kicks in, and you see beautifully formatted JSON text, then the API is probably working
   - If the JSON Viewer doesn't kick in, and you see minified json data, then there is likely an issue with the API formatting.
-1. Copy the full text of the broken API into https://jsonlint.com/ and click "Validate JSON"
+1. Copy the full text (view source) of the broken API into https://jsonlint.com/ and click "Validate JSON"
 1. The specific issue with the formatting should be visible.
 
 
