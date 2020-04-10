@@ -48,8 +48,6 @@ Single Event — https://digital.gov/event/2018/07/26/civic-service-design-tools
 
 All Images — https://digital.gov/images/v1/json/
 
-All Tags — https://digital.gov/tag/v1/json/
-
-All Categories — https://digital.gov/categories/v1/json/
+All Topics — https://digital.gov/topics/v1/json/
 
 All Authors — https://digital.gov/authors/v1/json/
