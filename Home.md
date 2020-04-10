@@ -49,7 +49,7 @@ The digital.gov team handbook is the central repository for how we run the team.
 
 ---
 ## Platform
-- The tech stack
+- [Tech stack](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-Platform)
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
