@@ -39,12 +39,6 @@
 
 ---
 
-<h3><img src="https://designsystem.digital.gov/assets/img/favicons/favicon-72.png" width="20px" align="top" alt="U.S. Web Design System Logo"> U.S. Web Design System</h3>
-
-- [Components](https://designsystem.digital.gov/components/)
-- [Color Tokens](https://designsystem.digital.gov/design-tokens/color/system-tokens/)
-- [Design Tokens](https://v2.designsystem.digital.gov/utilities/) 
-
 ### Platform
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
