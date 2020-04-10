@@ -51,3 +51,8 @@ All Images — https://digital.gov/images/v1/json/
 All Topics — https://digital.gov/topics/v1/json/
 
 All Authors — https://digital.gov/authors/v1/json/
+
+
+## API Templates
+
+A bit about the how we built the terms APIs in HUGO https://discourse.gohugo.io/t/json-api-enpoints-for-taxonomy-terms/24592
