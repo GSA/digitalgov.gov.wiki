@@ -4,27 +4,26 @@ At the moment, images are difficult to add into the site. Mostly because we stil
 ## Getting set-up / Installation
 
 You'll need:
-- Local Development
+- Local development environment
 - GitHub Desktop
 - Terminal
 
-1. Check out [our repo](https://github.com/GSA/digitalgov.gov/) locally to your computer
-1. Navigate to the site folder in Terminal
-1. Run `npm install` to ensure you have the right packages for processing images
-1. add our `.env` file to the root of the repo with the correct AWS credentials
+1. Check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) locally to your computer and follow the [Installation instructions](https://github.com/GSA/digitalgov.gov#installation) to setup the project.
 
 ## Processing Images
 
 1. Add your images in the `/content/images/_inbox/` folder
 1. In Terminal, run `gulp img` 
-1. After this job has completed you should have output similar to sample output below
-1. You should find several new files in your working directory (detailed below). These should be edited and committed to your working git branch.
+1. After this job has completed you should have output similar to [sample output](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images#sample-output-from-running-gulp-img) below
+1. You should find several new files (detailed below) in your working directory. These should be edited and committed to your working git branch. You can see the files that have been added/changed by typing `git status` in your terminal or checking the GitHub Desktop app if you use that.
     * the image *.yml data file which contains info on the image (in the `data/images` folder)
     * a low-resolution copy of the image used for faster page load (located in the `static/img/proxy` folder)
-1. Add the `caption` and `alt` information to the `.yml` file for each image. (Be sure to use double-quotes for each.) An `alt ` tag is always needed. A `caption` is sometimes needed.
-1. You can then update a site page to include the image using one of the [hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+1. Open the files in your text editor and add the `caption` and `alt` information to the `.yml` file for each image. An `alt ` tag is always needed. A `caption` is sometimes needed.
+1. You can then update the Front M                         atter in a site page or post to include the image using one of the [hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
     * The `UID` for the image is taken from the image `yml` data file
+1. Commit the changes and submit a new Pull Request based on the [digital.gov Pull Request workflow](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management#pull-requests).
 
+Once the new image files are submitted and merged into master using a Pull Request, the [digital.gov/images](https://digital.gov/images/) page will upload to show the available images.
 
 ## How it Works
 
