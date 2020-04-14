@@ -1,7 +1,7 @@
 
 At the moment, images are difficult to add into the site. Mostly because we still need to build in the image upload process through another means.
 
-## Getting set-up / Installation
+## Getting started
 
 You'll need:
 - Local development environment
@@ -11,7 +11,7 @@ You'll need:
 1. Check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) locally to your computer and follow the [Installation instructions](https://github.com/GSA/digitalgov.gov#installation) to setup the project.
 
 ## Processing Images
-
+Starting in the git branch for your change:
 1. Add your images in the `/content/images/_inbox/` folder
 1. In Terminal, run `gulp img` 
 1. After this job has completed you should have output similar to [sample output](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images#sample-output-from-running-gulp-img) below
@@ -37,7 +37,11 @@ Processing of .jpg files seems to cause errors. If giving a .jpg file, follow th
 * Export the file to .png
 * Then add the .png file to the `inbox` folder and follow the regular steps for uploading the image
 
-### _Sample output from running `gulp img`:_
+### _Sample output from running `gulp img':_
+
+<details>
+  <summary>click to expand</summary>
+
 ```
 ➜  digitalgov.gov git:(master) ✗ gulp img
 [12:02:37] Using gulpfile ~/Documents/Projects/digital-gov/digitalgov.gov/gulpfile.js
@@ -145,3 +149,4 @@ starting upload
 [12:02:39] Finished 'img-upload' after 2.33 s
 [12:02:39] Finished 'img' after 2.34 s
 ```
+</details>
