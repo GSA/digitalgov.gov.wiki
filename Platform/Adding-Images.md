@@ -8,7 +8,7 @@ You'll need:
 - GitHub Desktop
 - Terminal
 
-1. Check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) locally to your computer and follow the [Installation instructions](https://github.com/GSA/digitalgov.gov#installation) to setup the project.
+First, check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) locally to your computer and follow the [Installation instructions](https://github.com/GSA/digitalgov.gov#installation) to setup the project.
 
 ## Processing Images
 Starting in the git branch for your change:
