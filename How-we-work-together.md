@@ -21,6 +21,6 @@ https://drive.google.com/drive/u/0/folders/0Bxj78WijApheSGxFaHpTN1dnTUk?ogsrc=32
 Most of our team works remotely from locations across the country. So when we meet with others, we prefer to talk face-to-face _(when possible)_. Here are the services we use most often:
 * Google Meet
 * Slack Calls
-* Zoom
+* Adobe Connect
 
 _**Note:** Always have a pair of headphones ready for calls._
