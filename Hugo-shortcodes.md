@@ -18,7 +18,7 @@
 `{{< youtube EMBED_STRING >}}`
 - example: `{{< youtube iLD4Bu6I2I8 >}}`
 
-#### Instragram
+#### Instagram
 `{{< instagram PHOTO_ID HIDECAPTION* >}}`
 - example: `{{< instagram BWNjjyYFxVx >}}`
 - example with hidden caption: `{{< instagram BWNjjyYFxVx hidecaption >}}`
@@ -51,3 +51,8 @@ Use standard markdown: `[LINK_TEXT](LINK_URL)`
 - `{{< legacy-file "FILE_PATH" >}}`
 - example: `{{< legacy-file "2014/07/metadata-in-drupal-epa.pdf" >}}`
 
+#### Accordion
+- `{{< accordion kicker="Last update" title="April 1, 2020" icon="fas fa-copy" >}}  
+inner text of what you want to collapse
+{{< /accordion >}}`
+![accordion expanded](https://user-images.githubusercontent.com/2197515/79498084-c14db880-7ff6-11ea-8be2-c591867c18a0.png)
