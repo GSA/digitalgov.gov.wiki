@@ -14,7 +14,9 @@ That said, 💩 happens.
 1. Postpone the event, and post the new date at a later time
 1. ~Delete the event from the site~ :rage: **Never do this!**
 
-## Change the date of an event
+---
+
+# Change the date of an event
 
 This assumes the event is currently live on https://digital.gov/events.
 
@@ -25,7 +27,7 @@ So we will be changing
 - to this url https://digital.gov/event/2020/05/07/uswds-monthly-call-april-2020/
 - and adding a redirect to form the old url to the new one
 
-### 1. Find the event page in GitHub
+## 1. Find the event page in GitHub
 
 You can do this in a number of ways.
 
@@ -36,7 +38,7 @@ You can do this in a number of ways.
 1. Click to open the file for the event. Should looks like this
 ![image](https://user-images.githubusercontent.com/395641/79779183-f82e1200-8307-11ea-9877-398b49241ee4.png)
 
-### 2. Edit the filename and move the file
+## 2. Edit the filename and move the file
 
 Let's first focus on editing the filename and putting it in the new location, organized by date.
 
@@ -147,4 +149,18 @@ body copy goes here.....
 It should look like this:
 ![image](https://user-images.githubusercontent.com/395641/79791367-3254df00-831b-11ea-95ce-6f91685482ea.png)
 
+## Commit the changes
 
+Next, we will commit the file using both the subject and body text
+- Subject: "Changing event page date"
+- Body: _You need to indicate the URL you are changing it from as well as the URL you are changing it to. Be verbose! This text_
+
+![image](https://user-images.githubusercontent.com/395641/79792377-c96e6680-831c-11ea-8e7a-22d7a617c8d1.png)
+
+## Create a pull request
+
+Next, we will create a pull request that will create a preview and preset the changes to others on the team. The more you say in the pull request, the easier it will be for someone else on your team to figure out what they need to review and check. So do them a favor and explain the change in the body of the pull request. :heart:
+
+## Assign a reviewer
+
+The last thing you should do is to assign a reviewer. This person will be responsible for checking your work. Best of luck!
