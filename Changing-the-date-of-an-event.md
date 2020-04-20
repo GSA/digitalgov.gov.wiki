@@ -10,8 +10,8 @@ That said, 💩 happens.
 
 **There are a few paths for changing the status of an event**
 
-1. Change the date of the event
-1. Postpone the event, and post the new date at a later time
+1. [Change the date of the event](#change-the-date-of-an-event)
+1. [Postpone the event, and update with a new date at a later time]()
 1. ~Delete the event from the site~ :rage: **Never do this!**
 
 ---
@@ -164,3 +164,9 @@ Next, we will create a pull request that will create a preview and preset the ch
 ## Assign a reviewer
 
 The last thing you should do is to assign a reviewer. This person will be responsible for checking your work. Best of luck!
+
+---
+
+# Postpone the event, and update with a new date at a later time
+
+_This functionality is in the works. Coming soon. _
