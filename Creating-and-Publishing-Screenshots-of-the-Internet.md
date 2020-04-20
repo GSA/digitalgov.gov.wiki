@@ -1,8 +1,8 @@
-How to take a screenshot of the internet on the internet
+## How to take a screenshot of the internet on the internet
 
 Posting pictures of a web interface on the web can be tricky for readers, as a screenshot image can easily look like a clickable interface. So you'll want to take steps to clearly indicate that what you are looking at is an image of the web and not a functioning part of the page.
 
-Here are some quick ways to do this:
+**Here are some quick ways to do this:**
 - apply a drop shadow to the screenshot
 - add a thick black border around the screenshot
 - take a photo of your computer screen with the interface and the frame of the computer visible
