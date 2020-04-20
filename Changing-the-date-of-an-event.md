@@ -40,22 +40,25 @@ You can do this in a number of ways.
 
 Let's first focus on editing the filename and putting it in the new location, organized by date.
 
-1. Click to "edit this file"
-![image](https://user-images.githubusercontent.com/395641/79779632-acc83380-8308-11ea-9e3d-31710be82774.png)
+1. **Click to "edit this file"**
+![image](https://user-images.githubusercontent.com/395641/79792081-5107a580-831c-11ea-9a0b-1e6d90a0fae2.png)
+
 Now you should see this. Here's where you'll edit the filename and move the file.
-![image](https://user-images.githubusercontent.com/395641/79780783-7095d280-830a-11ea-8284-4c5c8d1f242f.png)
+![image](https://user-images.githubusercontent.com/395641/79791961-24538e00-831c-11ea-9326-388953afa134.png)
+
 And since we are moving this file to a new month, from `content/events/2020/04/` to `content/events/2020/05/`, we are going to do that first.
 
 _(Note: if you are not changing the date to a new month, you do not need to move the file to a new folder)_
 
-1. In the filename field, put the cursor at the start of the filename
-![image](https://user-images.githubusercontent.com/395641/79783375-902efa00-830e-11ea-88dd-3ae979a60f2e.png)
+1. **In the filename field, put the cursor at the start of the filename**
+![image](https://user-images.githubusercontent.com/395641/79791845-f79f7680-831b-11ea-997e-651b9fad9921.png)
+
 We'll start by moving the file up one folder to the `content/events/2020/` folder
 
-1. with the cursor at the start of the filename, type `../`. 
+1. **with the cursor at the start of the filename, type `../`**. 
 The file should be at `content/events/2020/` folder.
 
-1. with the cursor still at the start of the filename, type `05/`. 
+1. **with the cursor still at the start of the filename, type `05/`**. 
 The file should be at `content/events/2020/05` folder.
 
 **NOTE: this file is not yet saved!** Please proceed to the next step.
@@ -65,10 +68,10 @@ The file should be at `content/events/2020/05` folder.
 Next, we will move on to editing the information in the front matter data for the event.
 This will change how the date/time appears on the event page.
 
-1. Click into the main document body and find the fields `date:` and `end_date:`.
-![image](https://user-images.githubusercontent.com/395641/79789224-ddfc3000-8317-11ea-8cbb-aa0e5b0d013c.png)
+1. **Click into the main document body and find the fields `date:` and `end_date:`**.
+![image](https://user-images.githubusercontent.com/395641/79791755-d474c700-831b-11ea-9698-9b0b4595ceac.png)
 
-1. Edit the `date:` and `end_date:` to reflect the new event date and time. 
+1. **Edit the `date:` and `end_date:` to reflect the new event date and time.** 
 The format for the date is `year`-`mo`-`day` `hr`:`min`:`sec` `-0500`
 
 - `date:`
@@ -81,16 +84,17 @@ The format for the date is `year`-`mo`-`day` `hr`:`min`:`sec` `-0500`
 
 **NOTE: this file is not yet saved!** Please proceed to the next step.
 
+
+
 ## Add a redirect
 Since we're moving this page from one location to another, we need to let the site know which URLs should redirect to this page. [More on adding redirects»](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 
 We are going to add in the redirect as the last field in the front matter, before the `---`.
 
-![image](https://user-images.githubusercontent.com/395641/79790118-413a9200-8319-11ea-93a8-6c9ecc8baee1.png)
+![image](https://user-images.githubusercontent.com/395641/79791573-89f34a80-831b-11ea-9e6e-2393ee4d9acd.png)
 
 
-
-1. Copy this code
+1. **Copy this code**
 ```
 aliases:
   - /2012/05/05/example-url
@@ -101,10 +105,10 @@ aliases:
   - /2012/05/05/example-url
   - /2012/05/06/another-example-url
 ```
-NOTE: There should be two spaces before the dash!
+**NOTE:** There should be two spaces before the dash!
 
 
-1. Paste that code as the last field in the front matter, before the closing `---`, like this:
+1. **Paste that code as the last field in the front matter, before the closing `---`**, like this:
 ```
 # Primary Image (for social media)
 primary_image: "uswds-2-illio-feature-image"
@@ -119,13 +123,13 @@ aliases:
 body copy goes here.....
 ```
 
-1. Next, get the URL of the page you want redirected to this page
+1. **Next, get the URL of the page you want redirected to this page**
 
 In this example, it will be **https://digital.gov/event/2020/04/16/uswds-monthly-call-april-2020/**
 
 1. Remove the `https://digital.gov` from the URL. It should look like `/event/2020/04/16/uswds-monthly-call-april-2020/`
 
-1. replace the example URL in the code we pasted with this new path. It should now look like,
+1. **replace the example URL in the code we pasted with this new path.** It should now look like,
 ```
 # Primary Image (for social media)
 primary_image: "uswds-2-illio-feature-image"
