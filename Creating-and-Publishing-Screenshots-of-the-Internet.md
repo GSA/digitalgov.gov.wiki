@@ -36,7 +36,7 @@ One of the easiest ways to take a screenshot of a webpage for publishing on the 
 
 ![image](https://user-images.githubusercontent.com/395641/79799384-5c60ce00-8328-11ea-8c9e-2bd354b75e44.png)
 
-:point-up: That is a decent looking image. You can also see our example on [changing the date of an event in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Changing-the-date-of-an-event)
+☝️ That is a decent looking image. You can also see our example on [changing the date of an event in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Changing-the-date-of-an-event)
 
 ### Advanced
 If you want to take it further, you can pull the image into **Sketch** to add any additional touches to the image before uploading to the web.
