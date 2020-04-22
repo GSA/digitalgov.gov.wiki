@@ -80,10 +80,11 @@ When reviewing issues, here are some steps you can perform:
 
 digital.gov follows a feature branch pull request workflow for all code and documentation changes. At a high-level, the process looks like this:
 
-1. Check out a new feature branch locally.
-2. Make your changes, testing thoroughly.
+1. Check out a new feature branch locally. Use a descriptive branch name specific to the change being made.
+2. Make your changes, testing thoroughly. 
 3. Commit your changes when you’re happy with them, and push the branch.
 4. Open your pull request.
+5. Review the preview in Federalist to test the changes are as you expect.
 
 ## Commit messages
 - Good commit messages start with a verb, like "add" or "change" or
