@@ -110,7 +110,8 @@ Along with this process, there are a few important points to mention:
 
 #### Review checklist
 * Does the contribution pass the Submission Guidelines?
-* Are functions as simple as possible? Ensure the functions are modular. Each function should do exactly one thing. This ensures a function is easy to test, understand, and review.
+* Do the changes appear as expected in the Federalist preview?
+* Are there any additional related changes that need added? Example, event speakers should also have an author bio.
 * Does the code reduce any of our baseline measures in accessibility, performance, or SEO?
 * Do any tests need added?
 
