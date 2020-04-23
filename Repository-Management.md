@@ -118,6 +118,7 @@ Along with this process, there are a few important points to mention:
 
 
 ### Code Review
+First, review the TTS Engineering Practice [code review guide](https://engineering.18f.gov/code-review/).
 
 Every pull request goes through a manual code review, in addition to automated tests. The objectives for the code review are best thought of as:
 
