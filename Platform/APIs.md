@@ -21,7 +21,15 @@ If so, ping the federalist team in #federalist-support chat on Slack. See this [
 1. Copy the full text (view source) of the broken API into https://jsonlint.com/ and click "Validate JSON"
 1. The specific issue with the formatting should be visible.
 
+### Testing a fix
+After a pull request is submitted to include the fix it can be tested by:
 
+- pulling the branch down locally either in the command line or GitHub Desktop tool
+- run the site locally in the branch 
+- visit http://localhost:1313/authors/v1/json/
+- Select `view source` and copy the code
+- Paste the text into https://jsonlint.com/ and click "Validate JSON"
+- It shouldn't display any errors
 
 ## Content APIs
 
