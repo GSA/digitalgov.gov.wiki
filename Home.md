@@ -29,6 +29,7 @@ The digital.gov team handbook is the central repository for how we run the team.
 - Suggest an event
 - Events we host
 - Here's what you can expect
+- [Speaker Policy](https://github.com/GSA/digitalgov.gov/wiki/speaker-policy)
 
 ---
 ## Communities
