@@ -40,7 +40,7 @@ CoP members can consult subject-matter experts (SMEs) in government to solve pro
 When communities of practice are properly cultivated, they grow into dynamic and innovative social structures. While agencies and other groups can initially sponsor and set up a community, the members must define and sustain it over time. Most communities consist of volunteer members who determine the goals, structure, and governance of the community.
 
 - [Community policies](https://github.com/GSA/digitalgov.gov/wiki/Community-Policies)
-- Starting up a new community
+- [Starting up a new community](https://github.com/GSA/digitalgov.gov/wiki/Starting-up-a-new-community)
 - Tips for community leads
 
 ---
