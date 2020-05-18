@@ -33,6 +33,12 @@ The digital.gov team handbook is the central repository for how we run the team.
 
 ---
 ## Communities
+Digital.gov Communities of Practice (CoPs) are designed to help their members reach beyond their agency and other traditional outlets.
+
+CoP members can consult subject-matter experts (SMEs) in government to solve problems, share ideas, develop peer relationships, and build on shared resources. Individual members can fulfill personal and professional goals around a defined topic of interest. Communities of practice allow government to do more with less.
+
+When communities of practice are properly cultivated, they grow into dynamic and innovative social structures. While agencies and other groups can initially sponsor and set up a community, the members must define and sustain it over time. Most communities consist of volunteer members who determine the goals, structure, and governance of the community.
+
 - Community guidelines
 - Starting up a new community
 - Tips for community leads
