@@ -1,3 +1,4 @@
+<!--
 # Non-Federal Speakers
 Federal regulations related to conflicts of interest, impartiality, and fee based services require the General Service Administration (GSA) to establish policies and processes for approving any non-federal presenter at federally-sponsored events. GSA has established an approval process in response to these requirements, which impacts Digital.gov events -- most notably for any speaker that works for a commercial, academic, nonprofit, or other non-federal entity.
 
@@ -24,3 +25,4 @@ In addition, we will be required to provide an opportunity for similarly situate
 This policy does not apply to:
 -   Federal employees.
 -   Vendors who identify themselves as a contractor and are part of a support team for a government program (all vendors must refrain from noting their employer in their presentations).
+-->
