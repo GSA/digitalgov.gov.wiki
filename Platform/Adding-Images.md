@@ -12,8 +12,9 @@ First, check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) 
 
 ## Processing Images
 Starting in the git branch for your change:
-1. Add your images in the `/content/images/_inbox/` folder
-1. In Terminal, run `gulp img` 
+1. Start the site build by running `npm start`
+1. Find the image you want to upload and name it properly before moving it to the images folder
+1. Add your images in the `/content/images/_inbox/` folder, this will kick of a gulp task to process the image
 1. After this job has completed you should have output similar to [sample output](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images#sample-output-from-running-gulp-img) below
 1. You should find several new files (detailed below) in your working directory. These should be edited and committed to your working git branch. You can see the files that have been added/changed by typing `git status` in your terminal or checking the GitHub Desktop app if you use that.
     * the image *.yml data file which contains info on the image (in the `data/images` folder)
@@ -43,110 +44,200 @@ Processing of .jpg files seems to cause errors. If giving a .jpg file, follow th
   <summary>click to expand</summary>
 
 ```
-➜  digitalgov.gov git:(master) ✗ gulp img
-[12:02:37] Using gulpfile ~/Documents/Projects/digital-gov/digitalgov.gov/gulpfile.js
-[12:02:37] Starting 'img'...
-[12:02:37] Starting 'img-upload'...
-[12:02:37] Starting 'cleanup'...
-[12:02:37] Starting 'done'...
-[12:02:37] Starting 'upload'...
-[12:02:37] Starting 'img-variants'...
-[12:02:37] Starting 'img-proxy'...
-[12:02:37] Starting 'mkdir'...
-[12:02:37] Starting 'mkdir'...
-[12:02:37] Starting 'write-data-file'...
-[12:02:37] Starting 'write-data-file'...
-[12:02:37] Starting 'clean-inbox'...
-[12:02:37] Starting 'clean-inbox'...
-[12:02:37] Starting 'file-tidy'...
-[12:02:37] Starting 'file-tidy'...
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 68 ms
-[12:02:37] Finished 'file-tidy' after 69 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 70 ms
-[12:02:37] Finished 'file-tidy' after 71 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 6.45 ms
-[12:02:37] Finished 'clean-inbox' after 77 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 7.36 ms
-[12:02:37] Finished 'clean-inbox' after 79 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 6.79 ms
-[12:02:37] Finished 'write-data-file' after 85 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 7.06 ms
-[12:02:37] Finished 'write-data-file' after 88 ms
-[12:02:37] Starting '<anonymous>'...
-image file written
-image file written
-[12:02:37] Finished '<anonymous>' after 6.01 ms
-[12:02:37] Finished 'mkdir' after 93 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] Finished '<anonymous>' after 8.39 ms
-[12:02:37] Finished 'mkdir' after 97 ms
-[12:02:37] Starting '<anonymous>'...
-[12:02:37] gulp-responsive: Created 1 image (matched 1 of 1 image)
-[12:02:37] Finished '<anonymous>' after 759 ms
-[12:02:37] Finished 'img-proxy' after 859 ms
-[12:02:37] gulp-responsive: Created 21 images (matched 1 of 1 image)
-[12:02:37] Finished '<anonymous>' after 784 ms
-[12:02:37] Finished 'img-variants' after 878 ms
-[12:02:37] Starting '<anonymous>'...
+Change detected, rebuilding site.
+2020-05-19 12:55:11.496 -0400
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/originals/test-file.png": CREATE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/to-process/test-file.png": CREATE
+Data changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/data/images/test-file.yml": WRITE
+Total in 1530 ms
+[12:55:14] gulp-responsive: Created 1 image (matched 1 of 1 image)
+[12:55:14] Finished '<anonymous>' after 3.59 s
+[12:55:14] Finished 'img-proxy' after 3.65 s
+[12:55:14] gulp-responsive: Created 33 images (matched 1 of 1 image)
+[12:55:14] Finished '<anonymous>' after 3.68 s
+[12:55:14] Finished 'img-variants' after 3.75 s
+[12:55:14] Starting '<anonymous>'...
 starting upload
-[12:02:38] Uploading .....  train-track_bw.jpeg
-[12:02:38] Uploading .....  train-track_bu.jpeg
-[12:02:38] Uploading .....  train-track_w200bw.webp
-[12:02:38] Uploading .....  train-track_w200.jpeg
-[12:02:38] Uploading .....  train-track.jpeg
-[12:02:38] Uploading .....  train-track.webp
-[12:02:38] Uploading .....  train-track_w400bw.webp
-[12:02:38] Uploading .....  train-track_w400bw.jpeg
-[12:02:38] Uploading .....  train-track_w400.jpeg
-[12:02:38] Uploading .....  train-track_bw.webp
-[12:02:38] Uploading .....  train-track_w600.webp
-[12:02:38] Uploading .....  train-track_w400.webp
-[12:02:38] Uploading .....  train-track_w200bw.jpeg
-[12:02:38] Uploading .....  train-track_w800.webp
-[12:02:38] Uploading .....  train-track_w600.jpeg
-[12:02:38] Uploading .....  train-track_w600bw.jpeg
-[12:02:38] Uploading .....  train-track_w600bw.webp
-[12:02:38] Uploading .....  train-track_w800.jpeg
-[12:02:38] Uploading .....  train-track_w800bw.jpeg
-[12:02:38] Uploading .....  train-track_w200.webp
-[12:02:38] Uploading .....  train-track_w800bw.webp
-[12:02:38] Uploaded! .....  train-track_bu.jpeg
-[12:02:38] Uploaded! .....  train-track_w200bw.jpeg
-[12:02:38] Uploaded! .....  train-track_w200.webp
-[12:02:38] Uploaded! .....  train-track_w400.webp
-[12:02:38] Uploaded! .....  train-track_w400bw.webp
-[12:02:38] Uploaded! .....  train-track_w200bw.webp
-[12:02:38] Uploaded! .....  train-track_w600bw.webp
-[12:02:38] Uploaded! .....  train-track_w200.jpeg
-[12:02:38] Uploaded! .....  train-track_w400bw.jpeg
-[12:02:38] Uploaded! .....  train-track_w400.jpeg
-[12:02:38] Uploaded! .....  train-track_bw.jpeg
-[12:02:38] Uploaded! .....  train-track_w600.webp
-[12:02:38] Uploaded! .....  train-track_w600.jpeg
-[12:02:39] Uploaded! .....  train-track_w600bw.jpeg
-[12:02:39] Uploaded! .....  train-track_w800bw.webp
-[12:02:39] Uploaded! .....  train-track_w800.webp
-[12:02:39] Uploaded! .....  train-track_w800.jpeg
-[12:02:39] Uploaded! .....  train-track_w800bw.jpeg
-[12:02:39] Uploaded! .....  train-track.webp
-[12:02:39] Uploaded! .....  train-track_bw.webp
-[12:02:39] Uploaded! .....  train-track.jpeg
-[12:02:39] Finished '<anonymous>' after 1.44 s
-[12:02:39] Finished 'upload' after 2.32 s
-[12:02:39] Starting '<anonymous>'...
-[12:02:39] Finished '<anonymous>' after 2.99 ms
-[12:02:39] Finished 'done' after 2.32 s
-[12:02:39] Starting '<anonymous>'...
-[12:02:39] Finished '<anonymous>' after 8.49 ms
-[12:02:39] Finished 'cleanup' after 2.33 s
-[12:02:39] Finished 'img-upload' after 2.33 s
-[12:02:39] Finished 'img' after 2.34 s
+[12:55:14] Uploading .....  test-file_bu.jpeg
+[12:55:14] Uploading .....  test-file_bw.webp
+[12:55:14] Uploading .....  test-file_w1200bw.png
+[12:55:14] Uploading .....  test-file.webp
+[12:55:14] Uploading .....  test-file.png
+[12:55:14] Uploading .....  test-file_w1600bw.png
+[12:55:14] Uploading .....  test-file_w1200.webp
+[12:55:14] Uploading .....  test-file_w1200.png
+[12:55:15] Uploading .....  test-file_w2400.webp
+[12:55:15] Uploading .....  test-file_w200.png
+[12:55:15] Uploading .....  test-file_w1600.webp
+[12:55:15] Uploading .....  test-file_w1600bw.webp
+[12:55:15] Uploading .....  test-file_bw.png
+[12:55:15] Uploading .....  test-file_w1200bw.webp
+[12:55:15] Uploading .....  test-file_w2400bw.png
+[12:55:15] Uploading .....  test-file_w1600.png
+[12:55:15] Uploading .....  test-file_w200.webp
+[12:55:15] Uploading .....  test-file_w2400bw.webp
+[12:55:15] Uploading .....  test-file_w200bw.png
+[12:55:15] Uploading .....  test-file_w200bw.webp
+[12:55:15] Uploading .....  test-file_w400.png
+[12:55:15] Uploading .....  test-file_w600bw.webp
+[12:55:15] Uploading .....  test-file_w2400.png
+[12:55:15] Uploading .....  test-file_w400.webp
+[12:55:15] Uploading .....  test-file_w600.webp
+[12:55:15] Uploading .....  test-file_w600.png
+[12:55:15] Uploading .....  test-file_w800.png
+[12:55:15] Uploading .....  test-file_w800bw.webp
+[12:55:15] Uploading .....  test-file_w800.webp
+[12:55:15] Uploading .....  test-file_w600bw.png
+[12:55:15] Uploaded! .....  test-file_bu.jpeg
+[12:55:15] Uploading .....  test-file_w400bw.webp
+[12:55:15] Uploading .....  test-file_w800bw.png
+[12:55:15] Uploading .....  test-file_w400bw.png
+[12:55:15] Uploaded! .....  test-file_w200.webp
+[12:55:15] Uploaded! .....  test-file_w1200.webp
+[12:55:15] Uploaded! .....  test-file_w200bw.webp
+[12:55:16] Uploaded! .....  test-file_w2400.webp
+[12:55:16] Uploaded! .....  test-file.png
+[12:55:16] Uploaded! .....  test-file_w200bw.png
+[12:55:16] Uploaded! .....  test-file_w200.png
+[12:55:16] Uploaded! .....  test-file_w600bw.webp
+[12:55:16] Uploaded! .....  test-file_w400bw.webp
+[12:55:16] Uploaded! .....  test-file_w400.webp
+[12:55:16] Uploaded! .....  test-file_w800.webp
+[12:55:16] Uploaded! .....  test-file_w400.png
+[12:55:16] Uploaded! .....  test-file_w800bw.webp
+[12:55:16] Uploaded! .....  test-file_w1200bw.webp
+[12:55:17] Uploaded! .....  test-file_w1600.webp
+[12:55:17] Uploaded! .....  test-file_w800bw.png
+[12:55:17] Uploaded! .....  test-file_w400bw.png
+[12:55:17] Uploaded! .....  test-file_w600.webp
+[12:55:17] Uploaded! .....  test-file_w1600bw.webp
+[12:55:17] Uploaded! .....  test-file_bw.webp
+[12:55:17] Uploaded! .....  test-file_w600bw.png
+[12:55:17] Uploaded! .....  test-file.webp
+[12:55:17] Uploaded! .....  test-file_w600.png
+[12:55:17] Uploaded! .....  test-file_w2400bw.webp
+[12:55:17] Uploaded! .....  test-file_w800.png
+[12:55:17] Uploaded! .....  test-file_w1200bw.png
+[12:55:18] Uploaded! .....  test-file_bw.png
+[12:55:18] Uploaded! .....  test-file_w1200.png
+[12:55:18] Uploaded! .....  test-file_w1600bw.png
+[12:55:18] Uploaded! .....  test-file_w1600.png
+
+Change detected, rebuilding site.
+2020-05-19 12:55:18.506 -0400
+[12:55:18] Uploaded! .....  test-file_w2400.png
+[12:55:19] Uploaded! .....  test-file_w2400bw.png
+[12:55:19] Finished '<anonymous>' after 4.93 s
+[12:55:19] Finished 'upload' after 8.67 s
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 3.7 ms
+[12:55:19] Finished 'done' after 8.68 s
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 9.99 ms
+[12:55:19] Finished 'cleanup' after 8.69 s
+[12:55:19] Finished 'img-upload' after 8.69 s
+[12:55:19] Finished 'img' after 8.69 s
+[12:55:19] Starting 'img'...
+[12:55:19] Starting 'img-upload'...
+[12:55:19] Starting 'cleanup'...
+[12:55:19] Starting 'done'...
+[12:55:19] Starting 'upload'...
+[12:55:19] Starting 'img-variants'...
+[12:55:19] Starting 'img-proxy'...
+[12:55:19] Starting 'mkdir'...
+[12:55:19] Starting 'mkdir'...
+[12:55:19] Starting 'write-data-file'...
+[12:55:19] Starting 'write-data-file'...
+[12:55:19] Starting 'clean-inbox'...
+[12:55:19] Starting 'clean-inbox'...
+[12:55:19] Starting 'file-tidy'...
+[12:55:19] Starting 'file-tidy'...
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 4.21 ms
+[12:55:19] Finished 'file-tidy' after 8.01 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 4.41 ms
+[12:55:19] Finished 'file-tidy' after 4.62 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 1.22 ms
+[12:55:19] Finished 'clean-inbox' after 9.63 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 2.66 ms
+[12:55:19] Finished 'clean-inbox' after 11 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 3.96 ms
+[12:55:19] Finished 'write-data-file' after 14 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 2.66 ms
+[12:55:19] Finished 'write-data-file' after 14 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 4.83 ms
+[12:55:19] Finished 'mkdir' after 19 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 4.73 ms
+[12:55:19] Finished 'mkdir' after 19 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 3.54 ms
+[12:55:19] Finished 'img-variants' after 23 ms
+[12:55:19] Finished '<anonymous>' after 4.13 ms
+[12:55:19] Finished 'img-proxy' after 23 ms
+[12:55:19] Starting '<anonymous>'...
+starting upload
+[12:55:19] Finished '<anonymous>' after 2.02 ms
+[12:55:19] Finished 'upload' after 26 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 987 μs
+[12:55:19] Finished 'done' after 27 ms
+[12:55:19] Starting '<anonymous>'...
+[12:55:19] Finished '<anonymous>' after 340 μs
+[12:55:19] Finished 'cleanup' after 28 ms
+[12:55:19] Finished 'img-upload' after 28 ms
+[12:55:19] Finished 'img' after 28 ms
+
+Change detected, rebuilding site.
+2020-05-19 12:55:19.495 -0400
+Total in 26245 ms
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/uploaded/test-file.png": CREATE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/originals/test-file.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1200.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1200.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1200bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1200bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1600.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1600.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1600bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w1600bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w200.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w200.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w200bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w200bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w2400.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w2400.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w2400bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w2400bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_bu.jpeg": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w400.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w400.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w400bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w600.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w600.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w400bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w600bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w600bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w800.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w800.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w800bw.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file_w800bw.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed/test-file.webp": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/to-process/test-file.png": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/to-process": REMOVE|WRITE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working": REMOVE|WRITE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/originals": REMOVE
+Source changed "/Users/sarassassin/Documents/Projects/digital-gov/digitalgov.gov/content/images/_working/processed": REMOVE
+Total in 28181 ms
 ```
 </details>
