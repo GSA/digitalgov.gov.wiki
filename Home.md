@@ -60,6 +60,7 @@ When communities of practice are properly cultivated, they grow into dynamic and
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [Release Management](https://github.com/GSA/digitalgov.gov/wiki/Release-Management)
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
+- [Hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
 - [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
