@@ -31,7 +31,7 @@
 - `{{< ref "DESTINATION" >}}`
 - by filename: `{{< ref "communities.md" >}}`
 - by anchor: `{{< ref "communities.md#social" >}}`
-- by relative url: `{{< linkref"author/nirmala-ramprasad" >}}`
+- by relative url: `{{< ref "author/nirmala-ramprasad" >}}`
   - This is useful if the linked file is a generated file (like an author page) with no `.md` file to reference
 
 #### External link
