@@ -169,4 +169,6 @@ The last thing you should do is to assign a reviewer. This person will be respon
 
 # Postpone the event, and update with a new date at a later time
 
-_This functionality is in the works. Coming soon. _
+🚧 _This functionality is in the works. Coming soon. _ 🚧
+
+Change a post/page to draft by adding `draft: true` to the Frontmatter. Be sure to also [redirect](https://github.com/GSA/digitalgov.gov/wiki/Redirects) the page to something else so visitors don't get a 404 Page Not Found error.
