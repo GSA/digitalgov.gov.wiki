@@ -59,3 +59,28 @@ inner text of what you want to collapse
 
 #### Button
 - Ex. {{< button href="https://socialmobileregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}
+
+#### Note
+Note Shortcode — the following are all the iterations of the "note" shortcode and how to use them.
+
+Note —
+`{{< note >}}`
+`text goes here...`
+`{{< /note >}}`
+
+Activity —
+`{{< note "activity" >}}`
+`Activity text goes here...`
+`{{< /note >}}`
+
+Alert —
+`{{< note "alert" >}}`
+`Alert text goes here...`
+`{{< /note >}}`
+
+Comment —
+`{{< note "alert" >}}`
+`> Comment goes here as a blockquote`
+
+`additional text goes here...`
+`{{< /note >}}`
