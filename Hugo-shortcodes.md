@@ -68,6 +68,12 @@ Note —
 `text goes here...`
 `{{< /note >}}`
 
+A note can also include a button:
+`{{< note butoon-text="submit">}}`
+`text goes here...`
+`{{< /note >}}`
+
+
 Activity —
 `{{< note "activity" >}}`
 `Activity text goes here...`
@@ -84,3 +90,4 @@ Comment —
 
 `additional text goes here...`
 `{{< /note >}}`
+
