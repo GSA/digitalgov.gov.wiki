@@ -94,3 +94,11 @@ Comment —
 #### Card Quote
 - Ex.
 ```{{< card-quote text="Individual commitment to a group effort—that is what makes a team work, a company work, a society work, a civilization work." cite="Vince Lombardi, National Football League (NFL) coach" >}}{{< card-quote text="Individual commitment to a group effort—that is what makes a team work, a company work, a society work, a civilization work." cite="Vince Lombardi, National Football League (NFL) coach" >}}```
+
+#### Asset Image
+`asset-image` shortcode
+`{{< asset-img path="/img/digitalgov-logo-black.svg" alt="" width="220" >}}`
+<img width="624" alt="Screen Shot 2020-06-17 at 2 40 12 PM" src="https://user-images.githubusercontent.com/2197515/84936590-7ad51280-b0a8-11ea-9057-89a5af2239f9.png">  
+`asset-image` shortcode dark
+`{{< asset-img path="/img/digitalgov-logo-white.png" alt="" width="220" bg="dark" >}}`
+<img width="638" alt="Screen Shot 2020-06-17 at 2 42 05 PM" src="https://user-images.githubusercontent.com/2197515/84936764-c12a7180-b0a8-11ea-82cf-99164201b4e5.png">
