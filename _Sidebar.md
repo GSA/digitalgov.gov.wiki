@@ -15,7 +15,7 @@
 
 ### 📝Creating & Editing
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
-* [Formatting Tips(https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
+* [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Add/Update Services](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
