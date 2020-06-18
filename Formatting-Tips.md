@@ -18,3 +18,6 @@ Use the asterisk:
 ### Bold and italic text
 Use 2 underscores with the asterisk:
 `__*bold and italic*__`
+
+### Force a new line
+To create a line break add 2 spaces after the end of the text.
