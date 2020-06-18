@@ -102,3 +102,15 @@ Comment —
 `asset-image` shortcode dark
 `{{< asset-img path="/img/digitalgov-logo-white.png" alt="" width="220" bg="dark" >}}`
 <img width="638" alt="Screen Shot 2020-06-17 at 2 42 05 PM" src="https://user-images.githubusercontent.com/2197515/84936764-c12a7180-b0a8-11ea-82cf-99164201b4e5.png">
+
+#### Box
+
+`box` shortcode:
+`{{< box >}} Box with no color {{< /box >}}`
+<img width="565" alt="Screen Shot 2020-06-18 at 2 03 35 PM" src="https://user-images.githubusercontent.com/2197515/85056029-8722a380-b16c-11ea-8500-fb04d3843b47.png">  
+`{{< box color="base" >}} Box with base {{< /box >}}`
+<img width="571" alt="Screen Shot 2020-06-18 at 1 52 25 PM" src="https://user-images.githubusercontent.com/2197515/85055596-cc92a100-b16b-11ea-9165-bbaf6076e44e.png">  
+`{{< box color="base-light" >}} Box with base-light {{< /box >}}`
+<img width="571" alt="Screen Shot 2020-06-18 at 2 02 59 PM" src="https://user-images.githubusercontent.com/2197515/85055994-78d48780-b16c-11ea-91cc-477a31a8ebe0.png">  
+`{{< box color="base-dark" >}} Box with base-dark {{< /box >}}`
+<img width="587" alt="Screen Shot 2020-06-18 at 1 52 09 PM" src="https://user-images.githubusercontent.com/2197515/85055600-cd2b3780-b16b-11ea-8c90-72932e8196de.png">  
