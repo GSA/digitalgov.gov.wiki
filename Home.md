@@ -45,9 +45,9 @@ When communities of practice are properly cultivated, they grow into dynamic and
 
 ---
 ## News
-- Write for us
+- [Write for us](https://digital.gov/about/contribute/)
 - The process
-- Our writing style guide
+- [Our writing style guide](https://digital.gov/style-guide/)
 
 ---
 ## Resources
