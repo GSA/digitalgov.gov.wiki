@@ -9,15 +9,15 @@ bio: "Rayvone \"Ray\" Payton ..."
 ```
 
 ### Bold text
-Use 2 underscores:
-`__bold__`
+Use 2 asterisks:
+`**bold**`
 ### Italic text
-Use the asterisk:
+Use 1 asterisk:
 `*italic*`
 
 ### Bold and italic text
-Use 2 underscores with the asterisk:
-`__*bold and italic*__`
+Use 3 asterisks:
+`***bold and italic***`
 
 ### Force a new line
 To create a line break add 2 spaces after the end of the text.
@@ -35,3 +35,5 @@ Ex.
 ### Dash
 Use `&mdash;` instead of the `-` character.  
 Ex. `Repository (repo) &mdash; a folder in which all files and their version histories are stored.`
+
+Also check out the [Markdown support guide](https://www.markdownguide.org/tools/hugo/) for how to format additional elements.
