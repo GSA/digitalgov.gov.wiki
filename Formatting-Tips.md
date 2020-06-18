@@ -7,3 +7,14 @@ display_name: "Ravoyne \"Ray\" Payton"
 first_name: "Ravoyne \"Ray\""
 bio: "Rayvone \"Ray\" Payton ..."
 ```
+
+### Bold text
+Use 2 underscores:
+`__bold__`
+### Italic text
+Use the asterisk:
+`*italic*`
+
+### Bold and italic text
+Use 2 underscores with the asterisk:
+`__*bold and italic*__`
