@@ -21,3 +21,13 @@ Use 2 underscores with the asterisk:
 
 ### Force a new line
 To create a line break add 2 spaces after the end of the text.
+
+### Bulleted lists
+A bulleted list can be created using the hyphen followed by one space. Be sure to add a space between the title text and the first item in the bulleted list.  
+Ex. 
+```
+**Resources**  
+
+- A guide on how to use GitHub from understanding basic level terminology to understanding more complicated concepts  
+- A resource that explains the basics of GitHub language
+```
