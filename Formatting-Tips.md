@@ -31,3 +31,7 @@ Ex.
 - A guide on how to use GitHub from understanding basic level terminology to understanding more complicated concepts  
 - A resource that explains the basics of GitHub language
 ```
+
+### Dash
+Use `&mdash;` instead of the `-` character.  
+Ex. `Repository (repo) &mdash; a folder in which all files and their version histories are stored.`
