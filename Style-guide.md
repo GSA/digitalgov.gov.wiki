@@ -1,4 +1,5 @@
-# DigitalGov Style Guide (beta)
+# DigitalGov Style Guides
+View the full [DG style guide](https://digital.gov/style-guide/)
 
 ### Interesting Writing Resources
 
