@@ -19,9 +19,10 @@
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Add/Update Services](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
-* [Adding Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
+* [Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+* [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
 
 ### 🎟Creating Event pages
 * [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
