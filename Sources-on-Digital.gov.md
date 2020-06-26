@@ -7,6 +7,7 @@ Digital.gov has 2 content types in the news feed:
 Are used to highlight content from another source without directly re-posting the content. We use this in a few ways.
 1. To link to content outside of digital.gov. This could be an article, video, social media, or really anything with a URL. 
 1. To link to content digital.gov has recently published or updated elsewhere on the site i.e. and new Resource page.  
+
 These should only be links to federal government sources to eliminate any conflict with promoting outside sources.
 
 ### Full blog posts  
@@ -21,12 +22,12 @@ The focus of this page is Sources which are used for short link posts. Each link
 ### Add a new Source
 There are several ways to add a new Source:
 1. Use the [workflow tool](https://workflow.digital.gov/new/sources/) (preferred method)
-1. Create a new markdown file using the following info:
+1. Create a new markdown file using the frontmatter listed below.
 * location: create a new file in the `content/sources` folder
 * filename: name it `source_sourcename.md` Example: `source_digitalgov.md`
 * image: each source needs a logo; see the [Source image logos](source-image-logos) section below
   
-The frontmatter fields below are required for the new Source:  
+The frontmatter fields below are required for a new Source:  
 
 
 `Example: /content/sources/source_digitalgov.md`
