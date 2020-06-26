@@ -6,7 +6,7 @@ Digital.gov has 2 content types in the news feed:
 ### Short link posts  
 Are used to highlight content from another source without directly re-posting the content. We use this in a few ways.
 1. To link to content outside of digital.gov. This could be an article, video, social media, or really anything with a URL. 
-1. To link to content digital.gov has recently published or updated elsewhere on the site i.e. and new Resource page.
+1. To link to content digital.gov has recently published or updated elsewhere on the site i.e. and new Resource page.  
 These should only be links to federal government sources to eliminate any conflict with promoting outside sources.
 
 ### Full blog posts  
