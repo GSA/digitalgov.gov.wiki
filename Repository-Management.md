@@ -13,6 +13,7 @@ This document covers:
   - [Design Review](#design-review)
   - [Merging Pull Requests](#merging-pull-requests)
   - [Closing Pull Requests](#closing-pull-requests)
+- [Releases](#releases)
  - [Deprecating a Repository](#deprecating-a-repository)
 
 ## Issues
@@ -171,6 +172,31 @@ If you’d like a template to follow:
 > I’m closing this pull request because ____. To clarify further, ____.
 >
 > For more details, please see ____ and ____.
+
+## Releases
+For Minor Changes:
+
+Create Release Notes for the project on a monthly basis (at minimum) to document the changes with:
+* the rationale behind the change
+* any research into the reasoning behind the change, if necessary
+* any benefits the user will notice as a result of the change
+* link to the Issue in GitHub (if applicable) for more information, including a simplified way to follow along with the project in GitHub
+* announce a summary of the change in the internal Slack channel of our choice (#digitalgov, #solutions, #general, #innovation, etc), including why TTS’ers should care about this update
+* Submit a summary of the update to the Sol Sentinal internal newsletter
+
+For Major Changes:
+
+Create Release Notes page to document the changes with:
+* the rationale behind the change
+* any research into the reasoning behind the change, if necessary
+* any benefits the user will notice as a result of the change
+* link to the Issue in GitHub (if applicable) for more information, including a simplified way to follow along with the project in GitHub
+* write a blog, linking to the specific Release Notes entry (See #1 above), with any additional context to the problem or interesting information from GitHub
+* add the blog, or link to Release Notes, to our newsletter
+* tweet and add to Facebook, about the blog
+* announce a summary of the change in the internal Slack channel of our choice (#digitalgov, #solutions, #general, #innovation, etc), including why TTS’ers should care about this update
+* submit a summary of update to the GSA Today internal weekly newsletter
+* draft a note to the government-wide Communities of Practice, asking for their input and how they can comment/give feedback
 
 ## Deprecating a repository
 
