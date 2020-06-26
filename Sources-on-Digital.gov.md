@@ -20,7 +20,7 @@ The focus of this page is Sources which are used for short link posts. Each link
 
 ### Add a new Source
 There are several ways to add a new Source:
-1. Use the workflow tool
+1. Use the [workflow tool](https://workflow.digital.gov/new/sources/) (preferred method)
 1. Create a new markdown file using the following info:
 * location: create a new file in the `content/sources` folder
 * filename: name it `source_sourcename.md` Example: `source_digitalgov.md`
@@ -46,8 +46,12 @@ Each source has a logo associated with it. This is displayed along with the cont
 
 Logo files are located in the [`static/logos` folder](https://github.com/GSA/digitalgov.gov/tree/main/static/logos). 
 
+If a source does not have a logo listed, the platform will attempt to use the Favicon that Google stores for the site. This usually does not display well and is not preferred. (The code for that logic is in [card-elsewhere.html](https://github.com/GSA/digitalgov.gov/blob/ae1994352b11cc750e7f16d6cb1bbfbf7b133e8e/themes/digital.gov/layouts/news/card-elsewhere.html))
 #### Use an existing logo
 When creating a new Source, you can use a logo file that is already in this folder. For example, Section508.gov is a GSA property so it uses the GSA logo. In that case, you would use `logo: gsa` in the frontmatter of the source to reference the `gsa_logo.png` file.  
 
 #### Adding a new logo
-### Add a new link post
+Image requirements:
+* image must be 200x200px with a transparent background
+* must be named `source-logo.png`. The `-logo.png` piece is essential as it's hard coded in [card-elsewhere.html](https://github.com/GSA/digitalgov.gov/blob/ae1994352b11cc750e7f16d6cb1bbfbf7b133e8e/themes/digital.gov/layouts/news/card-elsewhere.html).
+* must be added to the `/static/logos/` folder
