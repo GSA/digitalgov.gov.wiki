@@ -7,8 +7,7 @@ So, if you wanted to show a specific author bio on a single event, you would cre
 
 If you wanted to display an author bio for EVERY event, you would create an Author partial and add that to the Event template.
 
-Shortcodes are using in content.
-Partials are for use in templates.  
+Shortcodes are for use in content. Partials are for use in templates.  
 [See Hugo's built-in shortcodes](https://gohugo.io/content-management/shortcodes/)
 
 ### Digital.gov shortcodes
