@@ -43,6 +43,8 @@ Blog News Posts JSON — https://digital.gov/news/index.json
 
 Events JSON — https://digital.gov/events/index.json
 
+Services JSON - https://digital.gov/services/index.json
+
 Sources JSON - https://digital.gov/sources/index.json
 
 Single Community — https://digital.gov/communities/agile-lean/index.json
