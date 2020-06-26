@@ -20,6 +20,7 @@ The focus of this page is Sources which are used for short link posts. Each link
 1. View the [source markdown files in GitHub](https://github.com/GSA/digitalgov.gov/tree/main/content/sources)
 
 ### Add a new Source
+Before adding a new source, check to be sure it doesn't already exist by [viewing the sources list](https://github.com/GSA/digitalgov.gov/tree/main/content/sources).  
 
 There are several ways to add a new Source:
 1. Use the [workflow tool](https://workflow.digital.gov/new/sources/) (preferred method)
@@ -56,7 +57,7 @@ If a source does not have a logo listed, the platform will attempt to use the Fa
 When creating a new Source, you can use a logo file that is already in this folder. For example, Section508.gov is a GSA property so it uses the GSA logo. In that case, you would use `logo: gsa` in the frontmatter of the source to reference the `gsa_logo.png` file.  
 
 #### Adding a new logo
-If you're not using and existing logo file for the Source, you'll want to add a new one. This step should be done before created the new markdown file for the Source.
+Before adding a new logo, check to see if we already have a [logo file](https://github.com/GSA/digitalgov.gov/tree/main/static/logos) for the Source. If you're not using and existing logo file for the Source, you'll want to add a new one. This step should be done before created the new markdown file for the Source.
 
 Image requirements:
 * image must be 200x200px with a transparent background
