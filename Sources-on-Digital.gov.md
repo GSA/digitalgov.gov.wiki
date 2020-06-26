@@ -60,4 +60,4 @@ Image requirements:
 * must be named `source-logo.png`. The `-logo.png` piece is essential as it's hard coded in the display of link posts. See: [card-elsewhere.html](https://github.com/GSA/digitalgov.gov/blob/ae1994352b11cc750e7f16d6cb1bbfbf7b133e8e/themes/digital.gov/layouts/news/card-elsewhere.html).
 * must be added to the `/static/logos/` folder
 
-After the file is added, it can be referenced from the source markdown file. For example, if you uploaded `digitalgov-logo.png` you would add `logo: "digitalgov"` to the frontmatter for your `source_digital.md` file. [See this in the code](https://raw.githubusercontent.com/GSA/digitalgov.gov/main/content/sources/source_digitalgov.md)
+After the logo file is added, it can be referenced in the Source markdown file. For example, if you uploaded `digitalgov-logo.png` you would add `logo: "digitalgov"` to the frontmatter for your `source_digital.md` file. [See this in the code](https://raw.githubusercontent.com/GSA/digitalgov.gov/main/content/sources/source_digitalgov.md)
