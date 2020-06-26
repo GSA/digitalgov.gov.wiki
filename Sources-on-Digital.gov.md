@@ -19,6 +19,35 @@ The focus of this page is Sources which are used for short link posts. Each link
 1. View the [source markdown files in GitHub](https://github.com/GSA/digitalgov.gov/tree/main/content/sources)
 
 ### Add a new Source
+There are several ways to add a new Source:
+1. Use the workflow tool
+1. Create a new markdown file using the following info:
+* location: create a new file in the `content/sources` folder
+* filename: name it `source_sourcename.md` Example: `source_digitalgov.md`
+* image: each source needs a logo; see the [Source image logos](source-image-logos) section below
+  
+The frontmatter fields below are required for the new Source:  
 
 
+`Example: /content/sources/source_digitalgov.md`
+```
+---
+slug: 'digitalgov'
+name: 'Digital.gov'
+summary: 'Guidance on building better digital services in government'
+domain: 'https://digital.gov'
+logo: "digitalgov"
+---
+```
+
+### Source image logos
+Each source has a logo associated with it. This is displayed along with the content.
+<img width="791" alt="Screen Shot 2020-06-26 at 11 38 13 AM" src="https://user-images.githubusercontent.com/2197515/85876734-26b2e800-b7a4-11ea-89a6-9b7558f53e28.png">
+
+Logo files are located in the [`static/logos` folder](https://github.com/GSA/digitalgov.gov/tree/main/static/logos). 
+
+#### Use an existing logo
+When creating a new Source, you can use a logo file that is already in this folder. For example, Section508.gov is a GSA property so it uses the GSA logo. In that case, you would use `logo: gsa` in the frontmatter of the source to reference the `gsa_logo.png` file.  
+
+#### Adding a new logo
 ### Add a new link post
