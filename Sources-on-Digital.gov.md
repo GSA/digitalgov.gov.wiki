@@ -39,6 +39,9 @@ name: 'Digital.gov'
 summary: 'Guidance on building better digital services in government'
 domain: 'https://digital.gov'
 logo: "digitalgov"
+topics: 
+  - content-strategy
+  - ux
 ---
 ```
 
