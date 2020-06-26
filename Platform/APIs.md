@@ -43,6 +43,8 @@ Blog Posts JSON — https://digital.gov/posts/index.json
 
 Events JSON — https://digital.gov/events/index.json
 
+Sources JSON - https://digital.gov/sources/index.json
+
 Single Community — https://digital.gov/communities/agile-lean/index.json
 
 Single Resource — https://digital.gov/resources/omb-memos-circulars-executive-orders-and-other-policies/index.json
