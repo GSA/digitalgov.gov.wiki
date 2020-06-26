@@ -1,9 +1,8 @@
 Digital.gov highlights and free and low-cost services across government for improving your users‘ digital experience.
 
-Services are currently listed on [https://digital.gov/services](https://digital.gov/services). In future releases, they'll also be promoted alongside related blog posts. resource pages, and event pages. See https://demo.digital.gov/services for a preview.
+Services are currently listed on [https://digital.gov/services](https://digital.gov/services). The are also promoted alongside related blog posts. resource pages, and event pages. 
 
-
-## How to add/update a service on Digital.gov
+## How to add/update a Service or Tool on Digital.gov
 
 [**Create a GitHub Issue**](https://github.com/GSA/digitalgov.gov/issues/new) that contains the following information for your service.
 - **Name of Service**
