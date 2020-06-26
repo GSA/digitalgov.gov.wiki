@@ -39,7 +39,7 @@ Communities JSON — https://digital.gov/communities/index.json
 
 Resources JSON — https://digital.gov/resources/index.json
 
-Blog Posts JSON — https://digital.gov/posts/index.json
+Blog News Posts JSON — https://digital.gov/news/index.json
 
 Events JSON — https://digital.gov/events/index.json
 
