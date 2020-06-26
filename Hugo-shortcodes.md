@@ -69,7 +69,7 @@ inner text of what you want to collapse
 ![accordion expanded](https://user-images.githubusercontent.com/2197515/79498084-c14db880-7ff6-11ea-8be2-c591867c18a0.png)
 
 #### Button
-- Ex. {{< button href="https://usdigitalregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}
+- Ex. `{{< button href="https://usdigitalregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}`
 
 #### Note
 Note Shortcode — the following are all the iterations of the "note" shortcode and how to use them.
