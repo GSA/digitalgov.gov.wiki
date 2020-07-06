@@ -26,8 +26,9 @@
     
 
 In daily check-ins
-Team member updates template:
-     * Here’s what I did yesterday
+Team member updates template: 
+ 
+    -  Here’s what I did yesterday
     -  Here’s what I’m doing today
     -  Here are my blockers
 -   Give your work update first, then have discussion “sidebars” after everyone has had a chance to give their updates
