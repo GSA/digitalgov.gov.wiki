@@ -15,6 +15,7 @@
   * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
   * [The team](https://github.com/GSA/digitalgov.gov/wiki/Team)
 * The history
+* [Content governance](https://github.com/GSA/digitalgov.gov/wiki/Content-Governance)
 
 
 ---
