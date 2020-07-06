@@ -9,7 +9,7 @@
 - [**What our readers need »**](https://digital.gov/about/contribute/#what-our-readers-need)
 
 * [Our principles](https://github.com/GSA/digitalgov.gov/wiki/Our-Principles)
-* Communication
+* [Communication](https://github.com/GSA/digitalgov.gov/wiki/Communication)
 * Culture
   * Code of conduct
   * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
