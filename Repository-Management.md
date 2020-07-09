@@ -11,6 +11,7 @@ This document covers:
 - [Pull Requests](#pull-requests)
   - [Code Review](#code-review)
   - [Design Review](#design-review)
+  - [Continuous Integration](#continuous-integration)
   - [Merging Pull Requests](#merging-pull-requests)
   - [Closing Pull Requests](#closing-pull-requests)
 - [Releases](#releases)
@@ -139,6 +140,13 @@ If your pull request impacts the design, you can ask for a designer to review. M
 
 - Anything that changes something visually.
 - If you just want design feedback on an idea or exploration.
+
+### Continuous Integration
+Digital.gov runs a continuous integration script through CircleCI to test each pull request. 
+It includes an automated test for checking the validity of the Hugo generated JSON files used for the API. Currently, it validates authors, images, and topics using the tool jq. If an issue is found with the JSON, jq will return a non-zero exit code causing CircleCI to fail. See the wiki [API](https://github.com/GSA/digitalgov.gov/wiki/APIs) page for fixing API issues.
+
+Future PRs could improve the messaging behind the failures to provide more context about the problem.
+ 
 
 ### Merging Pull Requests
 
