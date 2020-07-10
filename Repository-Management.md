@@ -14,6 +14,7 @@ This document covers:
   - [Continuous Integration](#continuous-integration)
   - [Merging Pull Requests](#merging-pull-requests)
   - [Closing Pull Requests](#closing-pull-requests)
+- [Dependency Updates](#dependency-updates)
 - [Releases](#releases)
  - [Deprecating a Repository](#deprecating-a-repository)
 
@@ -28,8 +29,7 @@ we follow this outline:
     - [ ] Use
     - [ ] Markdown
     - [ ] Checklists
-4. Dependencies (optional): What other issues out there need to be completed
-   before you can do this one? Include links to tickets with the dependency.
+4. Dependencies (optional): What other issues out there need to be completed before you can do this one? Include links to tickets with the dependency.
 5. For development issues, include unknown tasks or dependencies that need
    investigation.
 
@@ -180,6 +180,24 @@ If you’d like a template to follow:
 > I’m closing this pull request because ____. To clarify further, ____.
 >
 > For more details, please see ____ and ____.
+
+## Dependency updates
+
+For patch dependency releases follow these steps:
+1. On your local machine, navigate to the root directory of your project using the terminal
+1. To update all dependencies, run `npm update`
+1. To update a specific package, run `npm update <package-name>`. For example, `npm update uswds`; this will generate a new `package.json` and `package-lock.json` files 
+1. Commit the changes to the `package.json` and `package-lock.json` files and enter a Pull Request
+1. Add a note to the pull request linking to the release notes of any relevant package updates
+
+Digital.gov generally uses caret `^` dependency notation, which means running `npm update` will only bump dependencies that have patch (minor) releases. So in the `package.json` file, we had `uswds 2.6` listed, running `npm update` would bump it to a minor version like `2.6.2` or `2.6.8`. It will not update to the latest minor version release like `uswds 2.7` or a major release like `uswds 3.0`. 
+
+For major/minor dependency releases:
+1. On your local machine, navigate to the root directory of your project using the terminal  
+1. To update a specific package to a major or minor version run `npm install <package@version>`. For example, `npm install uswds@2.8`
+
+Read more about [semantic versioning with major/minor/patch notation](https://semver.org/)
+Read more about [how `npm-update` works](https://docs.npmjs.com/cli/update)
 
 ## Releases
 For Minor Changes:
