@@ -1,6 +1,6 @@
 ## How to upload a PDF
 
-1. Go to https://github.com/GSA/digitalgov.gov/tree/master/static/pdf
+1. Go to https://github.com/GSA/digitalgov.gov/tree/main/static/pdf
 2. Upload your PDF and ensure there are no spaces in your file name _(e.g. bananas-are-great.pdf)_
 3. Create a pull-request that will add the PDF.
 
