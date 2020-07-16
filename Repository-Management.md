@@ -147,6 +147,26 @@ It includes an automated test for checking the validity of the Hugo generated JS
 
 Future PRs could improve the messaging behind the failures to provide more context about the problem.
  
+### Update a Pull Request to the latest production changes
+If a Pull Request has been sitting in the queue a while, or a major update has been released since the Pull Request was started, it's a good idea to update the PR to the latest production release. Follow these steps:
+
+- On the Pull Request page in GitHub, click on `view command line instructions`. This opens the dialog to show you how to Merge a Pull Request via the command line. We're not going to perform a merge to production, but the Step 1 instructions here can be used to update the branch. Click the clipboard icon to copy the instructions for Step 1 here. These will look something like:
+
+<img width="921" alt="Screen Shot 2020-07-16 at 9 23 49 AM" src="https://user-images.githubusercontent.com/2197515/87676150-3dff4880-c746-11ea-970f-f2198c16316b.png">
+
+- Open a terminal on your machine and navigate to the `digitalgov.gov` project folder
+Example: `➜  digitalgov.gov git:` 
+- Paste in the text from Step 1. 
+Ex.
+```
+git fetch origin
+git checkout -b Author-and-Topics-Page-Update origin/Author-and-Topics-Page-Update
+git merge main
+```
+This will get the latest update from GitHub, checkout the branch for the Pull Request you're updating, and incorporate (commit) the latest changes from production `main` to your Pull Request branch.
+This will open a new dialog which allows you to create a commit message for this action. It is not necessary to add or edit a message here. Type `:q` to exit the commit message dialog.
+- The results will be that the latest commits from `main` are added to your Pull Request branch. You can confirm this by typing `git log` to view the git commits on your branch.
+- To send these changes back to GitHub and update your Pull Request, type `git push origin head`. You can confirm this worked by viewing the latest commit on the Pull Request. Example: https://github.com/GSA/digitalgov.gov/pull/2873/commits
 
 ### Merging Pull Requests
 
