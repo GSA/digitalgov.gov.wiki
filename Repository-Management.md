@@ -12,6 +12,7 @@ This document covers:
   - [Code Review](#code-review)
   - [Design Review](#design-review)
   - [Continuous Integration](#continuous-integration)
+  - [Update a Pull Request](#update-a-pull-request-to-the-latest-production-changes)
   - [Merging Pull Requests](#merging-pull-requests)
   - [Closing Pull Requests](#closing-pull-requests)
 - [Dependency Updates](#dependency-updates)
