@@ -124,3 +124,6 @@ Comment —
 <img width="571" alt="Screen Shot 2020-06-18 at 2 02 59 PM" src="https://user-images.githubusercontent.com/2197515/85055994-78d48780-b16c-11ea-91cc-477a31a8ebe0.png">  
 `{{< box color="base-dark" >}} Box with base-dark {{< /box >}}`
 <img width="587" alt="Screen Shot 2020-06-18 at 1 52 09 PM" src="https://user-images.githubusercontent.com/2197515/85055600-cd2b3780-b16b-11ea-8c90-72932e8196de.png">  
+
+#### Footnote
+{{< footnote >}} Some footnote text {{< /footnote >}}
