@@ -23,6 +23,7 @@
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 * [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
+* [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
 
 ### 🎟Creating Event pages
 * [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
