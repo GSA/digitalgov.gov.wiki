@@ -44,6 +44,7 @@
 ---
 
 ### Platform
+- [Contributing](https://github.com/GSA/digitalgov.gov/wiki/Contributing)
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
