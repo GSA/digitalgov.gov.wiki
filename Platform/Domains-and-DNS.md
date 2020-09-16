@@ -9,7 +9,8 @@ Domains are managed in Route 53 in AWS. For the most accurate and up-to-date rec
 - digital.gov
 - www.digital.gov
 - demo.digital.gov
-- workflow.digital.gov
+- digitalgov.gov
+- workflow.digital.gov (retired, now redirects to digital.gov/workflow)
 - designsystem.digital.gov
 - components.designsystem.digital.gov
 - public-sans.digital.gov
@@ -17,6 +18,12 @@ Domains are managed in Route 53 in AWS. For the most accurate and up-to-date rec
 - emerging.digital.gov
 - accessibility.digital.gov
 - demo.accessibility.digital.gov
+- pra.digital.gov
+- demo.pra.digital.gov
+- touchpoints.digital.gov
+- touchpoints.app.digital.gov
+- demo.touchpoints.digital.gov
+- demo-app.touchpoints.digital.gov
 
 ---
 ### digitalgov.gov
