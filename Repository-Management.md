@@ -250,10 +250,12 @@ Create Release Notes page to document the changes with:
 When deprecating a repository, complete the following tasks:
 
 - [ ] Update the README to indicate that the repo has been deprecated
-- [ ] Post and pin a new issue indicating that the repo has been deprecated
+- [ ] Remove any "status" badges from the README file. I.e. build status, maintainability, test coverage, etc.
 - [ ] Close all PRs and issues (and comment pointing people to the new repo if applicable)
+- [ ] Post and pin a new issue indicating that the repo has been deprecated
 - [ ] Update the repo description to indicate that the repo has been deprecated
 - [ ] Remove any webhooks on Slack or other platforms
-- [ ] Add `deprecated` and `archived` tags to the repo
+- [ ] Verify that all access is removed except for the maintaining group account. Use digital-gov and digital-gov-engineering (admin access)
+- [ ] Add `deprecated` and `archived` topic tags to the repo
 - [ ] Archive the repo in the GitHub Settings
 - [ ] [Deprecate the NPM package](https://docs.npmjs.com/deprecating-and-undeprecating-packages-or-package-versions) if applicable 
