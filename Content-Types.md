@@ -1,0 +1,9 @@
+* Author
+* Community
+* Event
+* [Guide](https://github.com/GSA/digitalgov.gov/wiki/Guides-Content-Type)
+* News
+* Resource
+* Topic
+* [Service](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
+* [Source](https://github.com/GSA/digitalgov.gov/wiki/Sources-on-Digital.gov)
