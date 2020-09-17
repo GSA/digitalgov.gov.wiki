@@ -1,0 +1,1 @@
+The Guides content type is used for multi-page presentation of content.
