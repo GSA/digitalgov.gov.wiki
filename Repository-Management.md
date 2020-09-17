@@ -249,6 +249,7 @@ Create Release Notes page to document the changes with:
 
 When deprecating a repository, complete the following tasks:
 
+GitHub:
 - [ ] Update the README to indicate that the repo has been deprecated
 - [ ] Remove any "status" badges from the README file. I.e. build status, maintainability, test coverage, etc.
 - [ ] Close all PRs and issues (and comment pointing people to the new repo if applicable)
@@ -258,4 +259,9 @@ When deprecating a repository, complete the following tasks:
 - [ ] Verify that all access is removed except for the maintaining group account. Use digital-gov and digital-gov-engineering (admin access)
 - [ ] Add `deprecated` and `archived` topic tags to the repo
 - [ ] Archive the repo in the GitHub Settings
-- [ ] [Deprecate the NPM package](https://docs.npmjs.com/deprecating-and-undeprecating-packages-or-package-versions) if applicable 
+
+Other if applicable
+- [ ] [Deprecate the NPM package](https://docs.npmjs.com/deprecating-and-undeprecating-packages-or-package-versions)
+- [ ] Remove the site from Federalist
+- [ ] Request or submit a redirect for the domain
+- [ ] Update the [GSA website spreadsheet](https://docs.google.com/spreadsheets/d/1OBO6g7_OsVBv0vG8WSCI6L2FD_iRh3A7a_6eQWj2zLE/edit#gid=2013137748)
