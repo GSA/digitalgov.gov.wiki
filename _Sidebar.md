@@ -14,10 +14,9 @@
 
 ### 📝Creating & Editing
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
+* [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
 * [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
-* [Add/Update Services](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
-* [Add/Update Sources](https://github.com/GSA/digitalgov.gov/wiki/Sources-on-Digital.gov)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
