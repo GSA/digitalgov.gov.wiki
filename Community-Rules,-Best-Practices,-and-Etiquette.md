@@ -3,6 +3,15 @@ Digital.gov looks to drive conversation and engagement which facilitates inter-a
 ## Membership Recruitment
 Digital.gov can help increase interest, awareness, and membership of existing or new groups. Depending on the topic, our team will help CoP Leads promote a group, especially among other communities, to increase its members. If you are looking to increase membership, please send us an email at digitalgov@gsa.gov.
 
+## Membership Engagement
+Tips from community leads to increase engagement of community members:
+* Keep list of community-related articles in a backlog to help spur discussion in the listserv. 
+* Pose a question to the group related to a shared article. Ex. "How do you negotiate what a plainlanguage review of a document means?" 
+* Use keywords in a message subject line to let readers know right away what time of content you're sharing. Ex. Use “[Discuss]”  to get folks to start a conversation or "[Action]" when you're expecting them to do something.
+* When meeting in person, small groups give you the opportunity to learn more about the attendees. Take the opportunity to a round of introductions to see who's joining you and what they're interested in. A fun ice breaker question like "What's your favorite boardgame?" is great to just get people started talking.
+* If you're seeing a lot of questions around the same topic, lead the group in putting together a resource for it. Gather what's come up so far in conversations and summarize the information to give people a seeded start in contributing.
+
+
 ## LISTSERV Management
 Digital.gov provides LISTSERV as a tool for communities to communicate and share knowledge. Some settings like content and subscriptions approvals will be established as a standard practice.
  
