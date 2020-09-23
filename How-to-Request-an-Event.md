@@ -32,25 +32,26 @@ To request an event, please email us at DigitalGov@gsa.gov with the following in
 * **Who is the host?** Provide the name and agency of the event host(s).
 * **What type of event do you prefer?** We offer: 
 > * <ins>Virtual/online</ins> events using various technologies (e.g., WebEx and Zoom);
-> * In-person events at [GSA’s headquarters](https://goo.gl/maps/HpnEUSAva6FALH9h8); or 
-> * Hybrid events with online and in-person attendance. 
-> * Recording a video is also available virtually or in our studio, if needed. However, most of our events are recorded live and posted online.
+> * <ins>In-person</ins> events at [GSA’s headquarters](https://goo.gl/maps/HpnEUSAva6FALH9h8); or 
+> * <ins>Hybrid</ins> events with online and in-person attendance. 
+> * <ins>Recording</ins> a video is also available virtually or in our studio, if needed. However, most of our events are recorded live and posted online.
 * **When do you want to host your event?** Please provide a few options for possible dates/times and the duration (in hours or mins) of your event.
-* **Are you considering any non-government speakers or highlighting a non-government product/solution?** If yes, please provide some background on how this non-government person or solution might be included in your event, so we can make sure to comply with our non-government speakers process.
-* **How is your event relevant to Digital.gov’s mission/vision, communities, or GSA tools/services?** Please provide a few sentences to support your request, so we know how it might be relevant for our platform. If you are supporting a specific community topic, make sure to note which one as well.
+* **Are you considering any non-government speakers or highlighting a non-government product/solution?** If yes, please provide some background on how this non-government person or solution might be included in your event, so we can make sure to comply with our [non-government speakers](https://handbook.tts.gsa.gov/hosting-non-government-speakers/) process.
+* **How is your event relevant to Digital.gov’s [mission/vision](https://digital.gov/about/), [communities](https://digital.gov/communities/), or GSA [tools/services](https://digital.gov/services/directory/)?** Please provide a few sentences to support your request, so we know how it might be relevant for our platform. If you are supporting a specific community topic, make sure to note which one as well.
 
 ### Digital.gov Review Process
 After receiving the request, Digital.gov will take the following steps:
-Confirm receipt (or request any missing information).
-Review your information with the Digital.gov leads.
-Based on the Digital.gov lead decision, we will:
-(Yes/Maybe) We will ask you to complete our Event Copy Template and/or schedule a meeting with you to gather any final details and discuss next steps.
-(No) Email you explaining why your event may not be right for Digital.gov at this time.
+1. Confirm receipt (or request any missing information).
+1. Review your information with the Digital.gov leads.
+1. Based on the Digital.gov lead decision, we will:
+> * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) and/or schedule a meeting with you to gather any final details and discuss next steps.
+> * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
 
-Our review process can take up to two weeks. We kindly ask that you submitted your request two months in advance of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits.
-Step 3: Schedule Your Event
+_Our review process can take up to two weeks. We kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
+
+## Step 3: Schedule Your Event
 Once your event is approved, we will work with the host to coordinate the schedules of the host, key speakers, and the Digital.gov team. We specifically will offer days/times to the host based on the initial request, and ask the host to coordinate the speakers’ availability.
 
 Most of our events are scheduled Tuesday through Thursday, since a lot of federal employees work an alternative work schedule with Monday and Friday off. We also will look to schedule your event after 11 a.m. ET to accommodate potential attendees in various time zones. 
 
-We generally cannot and do not recommend scheduling an event with less than two weeks’ notice. This timeline often reduces our ability to promote your event, does not allow attendees to get approvals to attend an event, and ultimately results in lower attendance rates.
+_We generally cannot and do not recommend scheduling an event with less than two weeks’ notice. This timeline often reduces our ability to promote your event, does not allow attendees to get approvals to attend an event, and ultimately results in lower attendance rates._
