@@ -34,12 +34,37 @@ The digital.gov team handbook is the central repository for how we run the team.
 
 ---
 ## Communities
-Digital.gov Communities of Practice (CoPs) are designed to help their members reach beyond their agency and other traditional outlets.
+Digital.gov provides a platform for Communities of Practice (CoP) to support the advancement of innovation and various technologies in the federal government. Our Communities offer training, create content, and host discussions so members are more informed and have the support needed to implement new solutions.
 
-CoP members can consult subject-matter experts (SMEs) in government to solve problems, share ideas, develop peer relationships, and build on shared resources. Individual members can fulfill personal and professional goals around a defined topic of interest. Communities of practice allow government to do more with less.
+Digital.gov specifically provides Communities with tools and resources to:
+* Manage discussions and email conversations among members.
+* Host meetings for the community members.
+* Conduct webinars, training, and other events.
+* Gather case studies and implementation examples.
+* Host and distribute content (e.g., playbooks, blogs, and resources).
+* Identify new members and manage existing membership.
+ 
+As a community within our group of communities, community leads and managers also are given the opportunity to share best practices, event notifications, and other information across our various groups.
 
-When communities of practice are properly cultivated, they grow into dynamic and innovative social structures. While agencies and other groups can initially sponsor and set up a community, the members must define and sustain it over time. Most communities consist of volunteer members who determine the goals, structure, and governance of the community.
+* How to Join or Leave a Current Community
+* How to Start a New Community
+> * Step 1: Check Our Requirements
+> * Step 2: Submit Your Request
+> * Step 3: Setting Up the Community
+> * Leadership Requirements
+> * Recommended Engagement Tactics
+* How Digital.gov Supports Communities
+> * Content Creation and Event Management
+> * Start-up and Re-Engagement
+> * Other Support Activities
+* Community Rules, Best Practices, and Etiquette
+> * Membership Recruitment
+> * LISTSERV Management
+> * Community Huddles / Meetings
+> * Communication Channels
+> * Contributors and Speakers
 
+Other Links
 - [Community policies](https://github.com/GSA/digitalgov.gov/wiki/Community-Policies)
 - [Starting up a new community](https://github.com/GSA/digitalgov.gov/wiki/Starting-up-a-new-community)
 - Tips for community leads
