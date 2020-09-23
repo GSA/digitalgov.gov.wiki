@@ -74,8 +74,8 @@ To run a huddle, Digital.gov recommends taking the following steps:
 > * Thank everyone for attending.
 > * Download and save the captioning after the event.
 > * Download and save video, chat transcripts, and presentation into the same folder as the captioning.
-1. Send a follow up note or a re-cap of the event to the Community to continue the discussion. (Try to add a call to action or ask a question to increase engagement.)
-1. Provide Digital.gov with a copy of the recording, captioning, and chat transcripts if you are interested in turning the event into a resource or other piece of content.
+6. Send a follow up note or a re-cap of the event to the Community to continue the discussion. (Try to add a call to action or ask a question to increase engagement.)
+7. Provide Digital.gov with a copy of the recording, captioning, and chat transcripts if you are interested in turning the event into a resource or other piece of content.
 
 ### Digital.gov Huddle Support
 Digital.gov often will help support the first 3-4 huddles for communities, then allow them to set up and manage their own huddles moving forward. We will continue to check-in on the huddles, but the Community Lead(s) will run them moving forward. 
