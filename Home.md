@@ -52,8 +52,8 @@ As a community within our group of communities, community leads and managers als
 > * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-2-submit-your-request)
 > * [Step 3: Setting Up the Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-3-setting-up-the-community)
 > * [Leadership Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#leadership)
-> * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
-* How Digital.gov Supports Communities
+  * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
+* [How Digital.gov Supports Communities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
 > * Content Creation and Event Management
 > * Start-up and Re-Engagement
 > * Other Support Activities
