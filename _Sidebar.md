@@ -24,12 +24,12 @@
 * [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
 * [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
 
-### 🎟 Events
+### 📆 Events
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
 * [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
 * [Our Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
 
-### Communities
+### 👥 Communities
 * [Join or Leave](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
 * [Start a New CoP](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community)
 * [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
