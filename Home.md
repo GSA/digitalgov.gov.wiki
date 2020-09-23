@@ -26,7 +26,7 @@ The digital.gov team handbook is the central repository for how we run the team.
 * Editing this wiki locally
 
 ---
-## Events
+## 📆 Events
 Digital.gov provides free training, events, and networking opportunities to people across the federal government. Our events highlight innovations, case studies, solutions, and resources related to the technologies and innovations that people in government need most. As stated in the [About Digital.gov page](https://digital.gov/about/), our events primarily focus on best practices related to designing, building, and deploying easy-to-use, online customer experiences.
 
 So, why work with Digital.gov to host an event?
@@ -48,7 +48,7 @@ So, why work with Digital.gov to host an event?
   * [Post Event Actions](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#post-event-actions)
 
 ---
-## Communities
+## 👥 Communities
 Digital.gov provides a platform for Communities of Practice (CoP) to support the advancement of innovation and various technologies in the federal government. Our Communities offer training, create content, and host discussions so members are more informed and have the support needed to implement new solutions.
 
 Digital.gov specifically provides Communities with tools and resources to:
