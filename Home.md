@@ -27,6 +27,25 @@ The digital.gov team handbook is the central repository for how we run the team.
 
 ---
 ## Events
+Digital.gov provides free training, events, and networking opportunities to people across the federal government. Our events highlight innovations, case studies, solutions, and resources related to the technologies and innovations that people in government need most. As stated in the [About Digital.gov page](https://digital.gov/about/), our events primarily focus on best practices related to designing, building, and deploying easy-to-use, online customer experiences.
+
+So, why work with Digital.gov to host an event?
+* Digital.gov focuses on building [communities](https://digital.gov/communities/) around specific topics, and these community members often are looking for training and events on relevant topics.
+* Digital.gov uses events and community discussions to create lasting [resources](https://digital.gov/resources/) so infrequent training or discussions can become on-demand content.
+* Our team makes hosting events easier by bringing the experience and technology, so you can focus on building better content.
+
+* How to Request an Event
+> * Step 1: Check Our Requirements
+> * Step 2: Submit Your Request
+> * Step 3: Schedule Your Event
+* Levels of Support
+* Our Typical Event Process
+> * Event Creation
+> * Speaker Selection
+> * Content Development
+> * Pre-Event Dry-Run/Tech Check
+> * Post Event Actions
+
 - Suggest an event
 - Events we host
 - Here's what you can expect
