@@ -7,9 +7,9 @@ We have a few considerations for our events to remain compliant with federal law
 
 ### Digital.gov Requirements
 * **Relevant to Our Mission/Vision.** We want to keep our content relevant to our readers and community members, so any event should have some connection to:
-> * Our [vision and mission](https://digital.gov/about/);
-> * Our [communities](https://digital.gov/communities/); or
-> * Other [GSA tools and services](https://digital.gov/services/directory/).
+  * Our [vision and mission](https://digital.gov/about/);
+  * Our [communities](https://digital.gov/communities/); or
+  * Other [GSA tools and services](https://digital.gov/services/directory/).
 * **Federal Employee Hosts.** The host must be a federal government employee or the event must be sponsored by a federal government employee. We do not accept requests from private entities.
 * **We Are Not Here to Sell.** Digital.gov does not promote fee-based solutions, do pricing comparisons of various tools, conduct demonstrations of products or services, or other events that relate to selling products or services. For acquisition-related events, please contact GSA’s [Office of Customer and Stakeholder Engagement (CASE)](https://www.gsa.gov/about-us/organization/federal-acquisition-service/office-of-customer-and-stakeholder-engagement).
 
@@ -31,10 +31,10 @@ To request an event, please email us at DigitalGov@gsa.gov with the following in
 * **What is your event about?** A simple title (or just a topic if the title is still in the works) with 1-2 sentences on the topic and purpose of the event.
 * **Who is the host?** Provide the name and agency of the event host(s).
 * **What type of event do you prefer?** We offer: 
-> * <ins>Virtual/online</ins> events using various technologies (e.g., WebEx and Zoom);
-> * <ins>In-person</ins> events at [GSA’s headquarters](https://goo.gl/maps/HpnEUSAva6FALH9h8); or 
-> * <ins>Hybrid</ins> events with online and in-person attendance. 
-> * <ins>Recording</ins> a video is also available virtually or in our studio, if needed. However, most of our events are recorded live and posted online.
+  * <ins>Virtual/online</ins> events using various technologies (e.g., WebEx and Zoom);
+  * <ins>In-person</ins> events at [GSA’s headquarters](https://goo.gl/maps/HpnEUSAva6FALH9h8); or 
+  * <ins>Hybrid</ins> events with online and in-person attendance. 
+  * <ins>Recording</ins> a video is also available virtually or in our studio, if needed. However, most of our events are recorded live and posted online.
 * **When do you want to host your event?** Please provide a few options for possible dates/times and the duration (in hours or mins) of your event.
 * **Are you considering any non-government speakers or highlighting a non-government product/solution?** If yes, please provide some background on how this non-government person or solution might be included in your event, so we can make sure to comply with our [non-government speakers](https://handbook.tts.gsa.gov/hosting-non-government-speakers/) process.
 * **How is your event relevant to Digital.gov’s [mission/vision](https://digital.gov/about/), [communities](https://digital.gov/communities/), or GSA [tools/services](https://digital.gov/services/directory/)?** Please provide a few sentences to support your request, so we know how it might be relevant for our platform. If you are supporting a specific community topic, make sure to note which one as well.
@@ -44,8 +44,8 @@ After receiving the request, Digital.gov will take the following steps:
 1. Confirm receipt (or request any missing information).
 1. Review your information with the Digital.gov leads.
 1. Based on the Digital.gov lead decision, we will:
-> * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) and/or schedule a meeting with you to gather any final details and discuss next steps.
-> * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
+  * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) and/or schedule a meeting with you to gather any final details and discuss next steps.
+  * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
 
 _Our review process can take up to two weeks. We kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
 
