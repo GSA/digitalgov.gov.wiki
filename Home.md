@@ -47,12 +47,12 @@ Digital.gov specifically provides Communities with tools and resources to:
 As a community within our group of communities, community leads and managers also are given the opportunity to share best practices, event notifications, and other information across our various groups.
 
 * [How to Join or Leave a Current Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
-* How to Start a New Community
-> * Step 1: Check Our Requirements
-> * Step 2: Submit Your Request
-> * Step 3: Setting Up the Community
-> * Leadership Requirements
-> * Recommended Engagement Tactics
+* [How to Start a New Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community)
+> * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-1-check-our-requirements)
+> * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-2-submit-your-request)
+> * [Step 3: Setting Up the Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-3-setting-up-the-community)
+> * [Leadership Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#leadership)
+> * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
 * How Digital.gov Supports Communities
 > * Content Creation and Event Management
 > * Start-up and Re-Engagement
