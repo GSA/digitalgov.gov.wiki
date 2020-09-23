@@ -40,12 +40,12 @@ So, why work with Digital.gov to host an event?
   * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
   * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
 * [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
-* Our Typical Event Process
-  * Event Creation
-  * Speaker Selection
-  * Content Development
-  * Pre-Event Dry-Run/Tech Check
-  * Post Event Actions
+* [Our Typical Event Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
+  * [Event Creation](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#event-creation)
+  * [Speaker Selection](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#speaker-selection)
+  * [Content Development](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#content-development)
+  * [Pre-Event Dry-Run/Tech Check](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#pre-event-dry-runtech-check)
+  * [Post Event Actions](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#post-event-actions)
 
 ---
 ## Communities
