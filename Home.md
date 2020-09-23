@@ -63,11 +63,7 @@ As a community within our group of communities, community leads and managers als
 > * Community Huddles / Meetings
 > * Communication Channels
 > * Contributors and Speakers
-
-Other Links
-- [Community policies](https://github.com/GSA/digitalgov.gov/wiki/Community-Policies)
-- [Starting up a new community](https://github.com/GSA/digitalgov.gov/wiki/Starting-up-a-new-community)
-- Tips for community leads
+* [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Community-Policies)
 
 ---
 ## News
