@@ -47,11 +47,6 @@ So, why work with Digital.gov to host an event?
 > * Pre-Event Dry-Run/Tech Check
 > * Post Event Actions
 
-Suggest an event
-Events we host
-Here's what you can expect
-[Speaker Policy](https://github.com/GSA/digitalgov.gov/wiki/speaker-policy)
-
 ---
 ## Communities
 Digital.gov provides a platform for Communities of Practice (CoP) to support the advancement of innovation and various technologies in the federal government. Our Communities offer training, create content, and host discussions so members are more informed and have the support needed to implement new solutions.
