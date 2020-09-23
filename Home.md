@@ -75,7 +75,7 @@ As a community within our group of communities, community leads and managers als
   * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
 * [Community Rules, Best Practices, and Etiquette](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette)
   * [Membership Recruitment](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-recruitment)
-* [Membership Engagement](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-engagement)
+  * [Membership Engagement](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-engagement)
   * [LISTSERV Management](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#listserv-management)
   * [Community Huddles / Meetings](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#community-huddles--meetings)
   * [Communication Channels](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#communication-channels)
