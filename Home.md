@@ -1,5 +1,5 @@
 
-<h1><img src="https://digital.gov/img/digitalgov-logo.svg" width="40px" align="top" alt="Digital.gov Logo"> Digital.gov</h1>
+<h1><img src="https://digital.gov/img/digitalgov-logo.svg" width="225px" align="top" alt="Digital.gov Logo"> Wiki</h1>
 
 ### Guidance on building better digital services in government
 
