@@ -36,16 +36,16 @@ So, why work with Digital.gov to host an event?
 
 **For more information, check out...**
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
-> * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
-> * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
-> * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
+  * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
+  * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
+  * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
 * Levels of Support
 * Our Typical Event Process
-> * Event Creation
-> * Speaker Selection
-> * Content Development
-> * Pre-Event Dry-Run/Tech Check
-> * Post Event Actions
+  * Event Creation
+  * Speaker Selection
+  * Content Development
+  * Pre-Event Dry-Run/Tech Check
+  * Post Event Actions
 
 ---
 ## Communities
@@ -64,21 +64,21 @@ As a community within our group of communities, community leads and managers als
 **For more information, check out...**
 * [How to Join or Leave a Current Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
 * [How to Start a New Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community)
-> * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-1-check-our-requirements)
-> * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-2-submit-your-request)
-> * [Step 3: Setting Up the Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-3-setting-up-the-community)
-> * [Leadership Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#leadership)
-> * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
+  * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-1-check-our-requirements)
+  * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-2-submit-your-request)
+  * [Step 3: Setting Up the Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-3-setting-up-the-community)
+  * [Leadership Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#leadership)
+  * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
 * [How Digital.gov Supports Communities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
-> * [Content Creation and Event Management](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#content-creation-and-event-management)
-> * [Start-up and Re-Engagement](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#start-up-and-re-engagement)
-> * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
+  * [Content Creation and Event Management](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#content-creation-and-event-management)
+  * [Start-up and Re-Engagement](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#start-up-and-re-engagement)
+  * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
 * [Community Rules, Best Practices, and Etiquette](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette)
-> * [Membership Recruitment](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-recruitment)
-> * [LISTSERV Management](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#listserv-management)
-> * [Community Huddles / Meetings](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#community-huddles--meetings)
-> * [Communication Channels](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#communication-channels)
-> * [Contributors and Speakers](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#contributors-and-speakers)
+  * [Membership Recruitment](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-recruitment)
+  * [LISTSERV Management](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#listserv-management)
+  * [Community Huddles / Meetings](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#community-huddles--meetings)
+  * [Communication Channels](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#communication-channels)
+  * [Contributors and Speakers](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#contributors-and-speakers)
 * [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ---
