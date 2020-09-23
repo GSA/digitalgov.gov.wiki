@@ -44,8 +44,8 @@ After receiving the request, Digital.gov will take the following steps:
 1. Confirm receipt (or request any missing information).
 1. Review your information with the Digital.gov leads.
 1. Based on the Digital.gov lead decision, we will:
-  * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) and/or schedule a meeting with you to gather any final details and discuss next steps.
-  * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
+> * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) and/or schedule a meeting with you to gather any final details and discuss next steps.
+> * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
 
 _Our review process can take up to two weeks. We kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
 
