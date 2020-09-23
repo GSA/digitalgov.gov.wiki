@@ -46,10 +46,10 @@ So, why work with Digital.gov to host an event?
 > * Pre-Event Dry-Run/Tech Check
 > * Post Event Actions
 
-- Suggest an event
-- Events we host
-- Here's what you can expect
-- [Speaker Policy](https://github.com/GSA/digitalgov.gov/wiki/speaker-policy)
+Suggest an event
+Events we host
+Here's what you can expect
+[Speaker Policy](https://github.com/GSA/digitalgov.gov/wiki/speaker-policy)
 
 ---
 ## Communities
