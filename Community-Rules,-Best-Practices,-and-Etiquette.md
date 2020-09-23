@@ -45,7 +45,7 @@ Approve/Reject in the LISTSERV web portal
 Digital.gov is run by GSA Technology Transformation Service (TTS), so our channels and any communications sent by community members must comply with the [TTS Code of Conduct](https://18f.gsa.gov/code-of-conduct/). In addition to the Code of Conduct, community leads should consider: 
 * **Is this content relevant or interesting for my members?** If no, then don't share the information.
 * **Does this content attempt to sell or promote a fee-based or commercial product?** If yes, then don't share this information.
-* * Are my members likely going to engage or reply to this content? If no, then don't share the information.
+* **Are my members likely going to engage or reply to this content?** If no, then don't share the information.
 
 ## Community Huddles / Meetings
 Some communities hold regular community meetings or “huddles” to improve connections, increase knowledge-sharing, and gather inputs from members. These meetings are on a monthly or quarterly basis with a limited agenda focused on letting the community members discuss their work, challenges, a news topic, or ask questions among the group.
