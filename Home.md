@@ -29,7 +29,7 @@ The digital.gov team handbook is the central repository for how we run the team.
 ## 📆 Events
 Digital.gov provides free training, events, and networking opportunities to people across the federal government. Our events highlight innovations, case studies, solutions, and resources related to the technologies and innovations that people in government need most. As stated in the [About Digital.gov page](https://digital.gov/about/), our events primarily focus on best practices related to designing, building, and deploying easy-to-use, online customer experiences.
 
-So, why work with Digital.gov to host an event?
+**So, why work with Digital.gov to host an event?**
 * Digital.gov focuses on building [communities](https://digital.gov/communities/) around specific topics, and these community members often are looking for training and events on relevant topics.
 * Digital.gov uses events and community discussions to create lasting [resources](https://digital.gov/resources/) so infrequent training or discussions can become on-demand content.
 * Our team makes hosting events easier by bringing the experience and technology, so you can focus on building better content.
@@ -51,7 +51,7 @@ So, why work with Digital.gov to host an event?
 ## 👥 Communities
 Digital.gov provides a platform for Communities of Practice (CoP) to support the advancement of innovation and various technologies in the federal government. Our Communities offer training, create content, and host discussions so members are more informed and have the support needed to implement new solutions.
 
-Digital.gov specifically provides Communities with tools and resources to:
+**Digital.gov specifically provides Communities with tools and resources to:**
 * Manage discussions and email conversations among members.
 * Host meetings for the community members.
 * Conduct webinars, training, and other events.
