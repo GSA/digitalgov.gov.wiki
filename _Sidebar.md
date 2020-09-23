@@ -12,7 +12,7 @@
 
 ---
 
-### 📝Creating & Editing
+### 📝 Content
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
 * [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
@@ -24,12 +24,18 @@
 * [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
 * [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
 
-### 🎟Creating Event pages
-* [**Create a new event page »**](https://github.com/GSA/digitalgov.gov/wiki/Create-a-new-digital.gov-event)
-  * [EventBrite](https://github.com/GSA/digitalgov.gov/wiki/New-EventBrite-Registration-Page)
-  * [YouTube LIVE](https://github.com/GSA/digitalgov.gov/wiki/Add-a-new-YouTube-LIVE)
-  * [Event Email Templates](https://github.com/GSA/digitalgov.gov/wiki/Event-Email-Templates)
-  * [Event Checklist](https://github.com/GSA/digitalgov.gov/wiki/DGU-event-tasks)
+### 🎟 Events
+* [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
+* [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
+* [Our Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
+
+### Communities
+* [Join or Leave](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
+* [Start a New CoP](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community)
+* [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
+* [Rules and Best Practices](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette)
+* [Engagement](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-engagement)
+* [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ---
 
