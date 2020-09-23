@@ -50,7 +50,7 @@ Digital.gov is run by GSA Technology Transformation Service (TTS), so our channe
 ## Community Huddles / Meetings
 Some communities hold regular community meetings or “huddles” to improve connections, increase knowledge-sharing, and gather inputs from members. These meetings are on a monthly or quarterly basis with a limited agenda focused on letting the community members discuss their work, challenges, a news topic, or ask questions among the group.
 
-_Please note that **any Huddles or Meetings that communities want to turn into Digital.gov resources** must follow our Event Process guidelines._
+_Please note that **any Huddles or Meetings that communities want to turn into Digital.gov resources** must follow our [Event Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process) guidelines._
 
 ### Types of Huddles
 Below are a few types of huddles: 
