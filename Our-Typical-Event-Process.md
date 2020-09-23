@@ -4,61 +4,63 @@ Once the event has been approved by Digital.gov, we will need the event host to 
 After the Event Copy Template has been completed, Digital.gov will do the following for all event types:
 * Confirm if the event is virtual, hybrid or an in-person event.
 * Create the registration page (which serves as a gating function for potential attendees) that will be published on the Digital.gov event page.
-* Create the Digital.gov Event page.
+* Create the [Digital.gov Event page](https://digital.gov/events/).
 * Schedule all technical aspects of the event, including the:
    * Conferencing technology or event space;
    * Live captioning to improve accessibility of the event; 
    * Reminder and informational emails for potential attendees; and 
-   * Post-event feedback survey to be distributed to event participants at the end of the event to collect metrics.
+   * [Post-event feedback survey](https://feedback.gsa.gov/jfe/form/SV_9nwucZnx6K4R4c5) to be distributed to event participants at the end of the event to collect metrics.
 * Coordinate with the event host to schedule dry-runs or tech checks for potential speakers.
 
 ## Speaker Selection
 Digital.gov strives to bring informative content for the attendees by producing events with experienced subject matter experts. If needed, Digital.gov will work with you to identify a speaker by connecting you with a subject matter expert.
 
-Please review the guidelines for speaking at events, provided by the GSA Office of General Counsel (OGC) and TTS’ Outreach team. If the requestor would like to have a non-Federal Government speaker present at the event, they must inform the Digital.gov team at the time of requesting the event to ensure there is enough time to get the speaker approved.
+Please review the [guidelines for speaking at events](https://handbook.tts.gsa.gov/fas-speaker-guide/#accepting-invitations), provided by the GSA Office of General Counsel (OGC) and TTS’ Outreach team. If the requestor would like to have a non-Federal Government speaker present at the event, they must inform the Digital.gov team at the time of requesting the event to ensure there is enough time to get the speaker approved.
 
-Digital.gov and event hosts must follow the GSA Office of General Counsel (OGC) and TTS’ Outreach Team additional guidance regarding steps to mitigate any concerns regarding contributors, speakers or presenters that are not federal employees. This information has been posted in the TTS Handbook for your reference.
+Digital.gov and event hosts must follow the GSA Office of General Counsel (OGC) and TTS’ Outreach Team additional guidance regarding steps to mitigate any concerns regarding contributors, speakers or presenters that are not federal employees. This information has been posted in the [TTS Handbook](https://handbook.tts.gsa.gov/hosting-non-government-speakers/) for your reference.
 
 Finally, we ask our event host to consider diverse speakers and inclusive panels, so attendees hear from a variety of perspectives and cultures.
-Content Development
-Agenda-Setting
+
+## Content Development
+### Agenda-Setting
 To ensure the success of your event, Digital.gov recommends the following durations and cadence for events:
 Online or virtual events (one hour or less): 
-Introduction / Housekeeping: 2-3 minutes
-Content: 40-45 minutes
-Q&A (Pulling questions from the chat): 10-15 minutes
-Event conclusion: 1-2 minutes
-In-Person or hybrid events (less than 2.5 hours)
-Opening Remarks / Welcome: 3-5 minutes 
-Keynotes: 20 minutes
-Panel Discussions: 30 minutes 
-Breakout Sessions: 30-40 minutes
-Q&A (live or in the chat): 10-15 minutes
-Closing Remarks: 5 minutes
+* Introduction / Housekeeping: 2-3 minutes
+   * Content: 40-45 minutes
+   * Q&A (Pulling questions from the chat): 10-15 minutes
+   * Event conclusion: 1-2 minutes
+* In-Person or hybrid events (less than 2.5 hours)
+   * Opening Remarks / Welcome: 3-5 minutes 
+   * Keynotes: 20 minutes
+   * Panel Discussions: 30 minutes 
+   * Breakout Sessions: 30-40 minutes
+   * Q&A (live or in the chat): 10-15 minutes
+   * Closing Remarks: 5 minutes
 
 In addition, presentations should try to:
-Avoid complicated visuals that require extensive reading by audience members.
-Make sure your presentation is representative of what was promoted to the attendees in the presentation description.
-Develop your presentation based on accessibility standards, so it is available to all attendees. Additional resources are available below.
-Use inclusive language. 
+* Avoid complicated visuals that require extensive reading by audience members.
+* Make sure your presentation is representative of what was promoted to the attendees in the presentation description.
+* Develop your presentation based on [accessibility](https://www.section508.gov/create/presentations) standards, so it is available to all attendees. Additional resources are available below.
+* Use inclusive language. 
 
-Scheduling and Duration
+### Scheduling and Duration
 Digital.gov is committed to providing logistical support to produce high quality events that are highly attended by both our government and public attendees. 
 
 Below are high level guidelines for how we structure our event calendar: 
-Events are held on Tuesdays, Wednesdays, and Thursdays 
-AWS employees typically are out of the office on Fridays or Mondays and our team has had lower turnout on those days compared to events held mid-week.
-Event start times are typically 1 p.m., 1:30 p.m., 2 p.m., 2:30 p.m., or 3:00 p.m. (East coast time zone) and are typically 45 minutes to 1 hour in duration. 
-To accommodate our West coast and Mountain time zone attendees, we recommend that all webinars begin after 11 a.m. ET.
-This webinar session time caps ensure that audience members stay engaged and focused on the presentations without growing over-tired or screen fatigued. 
-Larger workshops and training events, as well as Summitts and awards ceremonies, are typically kept under 3 hours and are not recommended for a group to do more than two times a year.
-Digital.gov typically limits the number of events that we do per week. 
-This ensures that our team can fully support the end to end event process. 
-While exceptions may be made, our team will often hold less events the following week to ensure all post event activities are completed in a reasonable time. 
-Digital.gov is committed to a 100% event execution rate. In the event that inclement Weather or presenter/facilitator last minute absence occurs, procedures are below: 
-Digital.gov Inclement Weather Procedures
-Cancelling, Postponing, and Rescheduling Events
-How to Make Your Presentation Accessible
+* Events are held on Tuesdays, Wednesdays, and Thursdays 
+   * AWS employees typically are out of the office on Fridays or Mondays and our team has had lower turnout on those days compared to events held mid-week.
+* Event start times are typically 1 p.m., 1:30 p.m., 2 p.m., 2:30 p.m., or 3:00 p.m. (East coast time zone) and are typically 45 minutes to 1 hour in duration. 
+   * To accommodate our West coast and Mountain time zone attendees, we recommend that all webinars begin after 11 a.m. ET.
+   * This webinar session time caps ensure that audience members stay engaged and focused on the presentations without growing over-tired or screen fatigued. 
+   * Larger workshops and training events, as well as Summits and awards ceremonies, are typically kept under 3 hours and are not recommended for a group to do more than two times a year.
+* Digital.gov typically limits the number of events that we do per week. 
+   * This ensures that our team can fully support the end to end event process. 
+   * While exceptions may be made, our team will often hold less events the following week to ensure all post event activities are completed in a reasonable time. 
+* Digital.gov is committed to a 100% event execution rate. In the event that inclement Weather or presenter/facilitator last minute absence occurs, procedures are below: 
+   * [Digital.gov Inclement Weather Procedures](https://docs.google.com/document/d/16CMoU_27tohBoQ8l6jm_mnMJeZoIiIhyEs2RmsoiwOU/edit)
+   * [Cancelling, Postponing, and Rescheduling Events](https://docs.google.com/document/d/17DohX9Z5tSuFefkD2B9zUXsK_lzie5UzmhQUcBgP9Z8/edit)
+
+### How to Make Your Presentation Accessible
 Digital.gov strives to make an accessible space for all meeting attendees. Therefore your presentation will not be posted to Digital.gov unless it adheres to accessibility standards.
 
 Below are some resources on how to provide an accessible presentation:
