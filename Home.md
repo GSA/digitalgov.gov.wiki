@@ -35,7 +35,7 @@ So, why work with Digital.gov to host an event?
 * Our team makes hosting events easier by bringing the experience and technology, so you can focus on building better content.
 
 **For more information, check out...**
-* How to Request an Event
+* [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
 > * Step 1: Check Our Requirements
 > * Step 2: Submit Your Request
 > * Step 3: Schedule Your Event
