@@ -34,6 +34,7 @@ So, why work with Digital.gov to host an event?
 * Digital.gov uses events and community discussions to create lasting [resources](https://digital.gov/resources/) so infrequent training or discussions can become on-demand content.
 * Our team makes hosting events easier by bringing the experience and technology, so you can focus on building better content.
 
+**For more information, check out...**
 * How to Request an Event
 > * Step 1: Check Our Requirements
 > * Step 2: Submit Your Request
@@ -65,6 +66,7 @@ Digital.gov specifically provides Communities with tools and resources to:
  
 As a community within our group of communities, community leads and managers also are given the opportunity to share best practices, event notifications, and other information across our various groups.
 
+**For more information, check out...**
 * [How to Join or Leave a Current Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
 * [How to Start a New Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community)
 > * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-1-check-our-requirements)
