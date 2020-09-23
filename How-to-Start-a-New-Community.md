@@ -8,13 +8,13 @@ To become a Digital.gov Community, your group should be:
 * Led by a federal government employee (preferably with at least one co-lead and leadership from different agencies).
 * Seeking to provide best practices on designing, building, and deploying easy-to-use solutions.
 * Focus on [technologies or implementation/management approaches](https://docs.google.com/document/d/10Y3K96BvAzOd_uNIBtE7Y8KF0bqgTmb5V11_JsxEbaY/edit) that can improve online customer experiences, such as:
-* Public experience
-* Public participation
-* Content design
-* Measuring impact
-* Governance & operations
-* Technology infrastructure
-* Other emerging technologies
+  * Public experience
+  * Public participation
+  * Content design
+  * Measuring impact
+  * Governance & operations
+  * Technology infrastructure
+  * Other emerging technologies
 * Formulated around a topic that is relevant to several federal agencies and their strategic initiatives.
 * Unique compared to our current list of communities.
 * Product agnostic and open to promoting a range of solutions.
@@ -75,10 +75,10 @@ Below is an example of responsibility areas or possible committee assignments:
 * **Co-Chair** supports the Chair and leads meetings in Chair’s absence.
 * **Marketing Coordinator** manages social media, event/content promotion, and membership recruitment.
 * **Content Coordinator** develops and manages a content schedule, including contacts potential authors, reviews submissions, and coordinates with Marketing Coordinator to promote content. Some communities also have specific roles for different content types:
-> * **Events Coordinator** coordinates and plans training, workshops, and other events during the year.
-> * **Case Study Coordinator** solicits use cases or case studies of implementations from the community on a quarterly basis, which may be used for website or event content.
-> * **Research Coordinator** tracks new research or does surveys among the community members to promote new findings that may be relevant to the community.
-> * **Post Coordinator** develops a schedule (or sometimes a regular newsletter) to send content or pose questions to engage the community. This person also may manage the approvals for any posts that community members want sent out in coordination with the Administrative Coordinator, , if the LISTSERV manages content.
+  * **Events Coordinator** coordinates and plans training, workshops, and other events during the year.
+  * **Case Study Coordinator** solicits use cases or case studies of implementations from the community on a quarterly basis, which may be used for website or event content.
+  * **Research Coordinator** tracks new research or does surveys among the community members to promote new findings that may be relevant to the community.
+  * **Post Coordinator** develops a schedule (or sometimes a regular newsletter) to send content or pose questions to engage the community. This person also may manage the approvals for any posts that community members want sent out in coordination with the Administrative Coordinator, , if the LISTSERV manages content.
 * **Working Group Coordinator** organizes sub groups around specific topic areas within the community.
 * **Administrative Coordinator** schedules community huddles/meetings, manages the LISTSERV requests/approvals, and supports other administrative details.
 
@@ -87,22 +87,22 @@ To keep our community members active and engaged, Leads typically engage with th
 
 ### Weekly
 * Write to the LISTSERV to demonstrate consistent communications. These simple emails to your community can focus on a variety of items, such as:
-> * Recent news articles that might be relevant or interesting with a prompt to start a conversation among community members.
-> * Updates about policy, legislation, or other regulatory changes which might impact your community on the topic of interest.
-> * Recognition of an implementation or case study being completed.
-> * Reminders about upcoming events, notifications of new content, or distribution of past event materials.
-> * Philosophical or specific questions to the community on your topic area to start a conversation. 
-> * Weekly job postings to further career development in the community.
+  * Recent news articles that might be relevant or interesting with a prompt to start a conversation among community members.
+  * Updates about policy, legislation, or other regulatory changes which might impact your community on the topic of interest.
+  * Recognition of an implementation or case study being completed.
+  * Reminders about upcoming events, notifications of new content, or distribution of past event materials.
+  * Philosophical or specific questions to the community on your topic area to start a conversation. 
+  * Weekly job postings to further career development in the community.
 * Check-in with co-leads, key contributors, IP support team on recent news, upcoming events/training, and potential content.
 
 ### Monthly
 * Host a training, event, series, collaboration session, or huddle/meeting. These events can include various discussions, such as:
-> * Case studies with an implementation of an approach or solution (ex. [USA.gov Journey Mapping](https://digital.gov/2015/08/12/journey-mapping-the-customer-experience-a-usa-gov-case-study/)).
-> * Overviews of new approaches or methodologies (ex. [Agile Series](https://digital.gov/event/2019/11/04/foundations-agile-i/)).
-> * Networking, mentorship, or leadership talks (ex. [Women in IT](https://digital.gov/event/2020/08/06/women-in-federal-it-cyber/)).
-> * Training to improve compliance with federal regulations or best practices (ex. [Navigating the Complex World of Digital Policy](https://digital.gov/event/2019/09/18/how-navigate-complex-world-federal-digital-policy/)).
-> * Talks from experts about a specific approach or concept (ex. [Ginny Reddish](https://digital.gov/event/2019/11/13/ginny-redish-how-collaborate-on-strategies/)).
-> * How to manage or use potential solutions in the government (ex. [Intro to Github](https://digital.gov/resources/an-introduction-github/)).
+  * Case studies with an implementation of an approach or solution (ex. [USA.gov Journey Mapping](https://digital.gov/2015/08/12/journey-mapping-the-customer-experience-a-usa-gov-case-study/)).
+  * Overviews of new approaches or methodologies (ex. [Agile Series](https://digital.gov/event/2019/11/04/foundations-agile-i/)).
+  * Networking, mentorship, or leadership talks (ex. [Women in IT](https://digital.gov/event/2020/08/06/women-in-federal-it-cyber/)).
+  * Training to improve compliance with federal regulations or best practices (ex. [Navigating the Complex World of Digital Policy](https://digital.gov/event/2019/09/18/how-navigate-complex-world-federal-digital-policy/)).
+  * Talks from experts about a specific approach or concept (ex. [Ginny Reddish](https://digital.gov/event/2019/11/13/ginny-redish-how-collaborate-on-strategies/)).
+  * How to manage or use potential solutions in the government (ex. [Intro to Github](https://digital.gov/resources/an-introduction-github/)).
 * Produce a form of written content for the Digital.gov website based on your topic area (ex. [This Week’s IDEA](https://digital.gov/topics/this-weeks-idea/)).
 * Work with the Digital.gov team to review recent community discussions, and identify/publish evergreen content pieces to provide broader exposure to the topic.
 
