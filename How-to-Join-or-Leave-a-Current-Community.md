@@ -1,7 +1,8 @@
-# How to Join or Leave a Current Community
 Digital.gov uses LISTSERV software (procured by GSA) to manage its list of members and communication among community members.
+
 ## Subscribe
 To join a community, you will need to go to one of our community pages, click the “Join by email” button, and follow the steps provided.
+
 ## List Types
 Please note that Digital.gov Communities mostly include members of the federal government; however, some communities may allow membership across broader audiences.
  
