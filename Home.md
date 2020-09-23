@@ -39,7 +39,7 @@ So, why work with Digital.gov to host an event?
   * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
   * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
   * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
-* Levels of Support
+* [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
 * Our Typical Event Process
   * Event Creation
   * Speaker Selection
