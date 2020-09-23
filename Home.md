@@ -54,9 +54,9 @@ As a community within our group of communities, community leads and managers als
 > * [Leadership Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#leadership)
 > * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
 * [How Digital.gov Supports Communities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
-> * Content Creation and Event Management
-> * Start-up and Re-Engagement
-> * Other Support Activities
+> * [Content Creation and Event Management](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#content-creation-and-event-management)
+> * [Start-up and Re-Engagement](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#start-up-and-re-engagement)
+> * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
 * Community Rules, Best Practices, and Etiquette
 > * Membership Recruitment
 > * LISTSERV Management
