@@ -96,7 +96,7 @@ Digital.gov manages several channels for communities to share news, resources, g
 
 In addition to to the website, we also provide share information via: 
 * **Digital.gov Newsletter.** Subscribe to receive this newsletter once a week. We include a feature article with links and promote upcoming events, recent content, open opportunities and more.
-* **Social Media** (:twitter:[@Digital_Gov](https://twitter.com/Digital_Gov) or [@DigitalGov](https://www.facebook.com/digitalgov/)). Follow us to get updates about upcoming events or recent content. We sometimes share links about other federal agency technologies, implementations or success stories.
+* **Social Media** (🐦 [@Digital_Gov](https://twitter.com/Digital_Gov) or 👤 [@DigitalGov](https://www.facebook.com/digitalgov/)). Follow us to get updates about upcoming events or recent content. We sometimes share links about other federal agency technologies, implementations or success stories.
 * **Internal LISTSERVs.** Digital.gov can share notices or messages across our various communities, or directly with all of our CoP Leads and Co-Leads.
 
 ## Contributors and Speakers
