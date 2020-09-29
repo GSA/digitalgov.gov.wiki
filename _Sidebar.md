@@ -52,7 +52,7 @@
 - [Contributing](https://github.com/GSA/digitalgov.gov/wiki/Contributing)
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
-- [Digial.gov Ecosystem](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-platform-ecosystem)
+- [Digital.gov Ecosystem](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-platform-ecosystem)
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
 - [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
 - [Terminal (linux) command cheat sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
