@@ -13,8 +13,9 @@
 ---
 
 ### 📝 Content
-* [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
+* [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
+* [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
 * [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
