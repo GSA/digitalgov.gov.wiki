@@ -1,5 +1,5 @@
 **The digital.gov team manages several website platforms:**
-* accessibility.digtal.gov
+* accessibility.digital.gov
 * digital.gov
 * plainlanguage.gov
 * pra.digital.gov
