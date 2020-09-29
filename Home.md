@@ -6,14 +6,6 @@
 #### We provide people in the federal government with the tools, methods, practices, and policy guidance they need to deliver effective and accessible digital services.
 
 - [**Digital.gov »**](https://digital.gov/)
-- [**What our readers need »**](https://digital.gov/about/contribute/#what-our-readers-need)
-
-* [Our principles](https://github.com/GSA/digitalgov.gov/wiki/Our-Principles)
-* [Communication](https://github.com/GSA/digitalgov.gov/wiki/Communication)
-
-* The history
-* [Content governance](https://github.com/GSA/digitalgov.gov/wiki/Content-Governance)
-
 
 ---
 ## Team Handbook
