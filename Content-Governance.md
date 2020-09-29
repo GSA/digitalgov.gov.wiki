@@ -2,7 +2,7 @@
 * Content production workflow
 * Content standards policy
 * Content evaluation plan
-* Content lifecycle & schedule
+* [Content lifecycle & schedule](#content-lifecycle--schedule)
 * Content inventory
 * New content policy
 * Style guide
