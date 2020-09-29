@@ -5,7 +5,7 @@
 
 #### We provide people in the federal government with the tools, methods, practices, and policy guidance they need to deliver effective and accessible digital services.
 
-- [**Digital.gov »**](https://digital.gov/)
+Visit [**Digital.gov »**](https://digital.gov/)
 
 ---
 ## Team Handbook
