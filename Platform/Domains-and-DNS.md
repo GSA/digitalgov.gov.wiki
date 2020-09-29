@@ -60,11 +60,5 @@ https://gsa-tts.slack.com/archives/C04KL9ZN2/p1525219245000260
 ---
 
 
-**The Digital.gov team is responsible for:**
-* technical expertise regarding the development, operation, and maintenance
-* hosting a GSA-owned subdomain of digital.gov
-* funding decisions regarding costs for the development, operations, and maintenance
-* merging new changes/edits into GitHub repositories
-* the design and layout of the sites
-* providing metrics and insights
+
 
