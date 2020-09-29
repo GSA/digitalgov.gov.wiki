@@ -10,10 +10,7 @@
 
 * [Our principles](https://github.com/GSA/digitalgov.gov/wiki/Our-Principles)
 * [Communication](https://github.com/GSA/digitalgov.gov/wiki/Communication)
-* Culture
-  * Code of conduct
-  * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
-  * [The team](https://github.com/GSA/digitalgov.gov/wiki/Team)
+
 * The history
 * [Content governance](https://github.com/GSA/digitalgov.gov/wiki/Content-Governance)
 
@@ -26,29 +23,13 @@ The digital.gov team handbook is the central repository for how we run the team.
 * Editing this wiki locally
 
 ---
-## 📆 Events
-Digital.gov provides free training, events, and networking opportunities to people across the federal government. Our events highlight innovations, case studies, solutions, and resources related to the technologies and innovations that people in government need most. As stated in the [About Digital.gov page](https://digital.gov/about/), our events primarily focus on best practices related to designing, building, and deploying easy-to-use, online customer experiences.
+## 👥 Culture
+  * [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
+  * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
+  * [The team](https://github.com/GSA/digitalgov.gov/wiki/Team)
 
-**So, why work with Digital.gov to host an event?**
-* Digital.gov focuses on building [communities](https://digital.gov/communities/) around specific topics, and these community members often are looking for training and events on relevant topics.
-* Digital.gov uses events and community discussions to create lasting [resources](https://digital.gov/resources/) so infrequent training or discussions can become on-demand content.
-* Our team makes hosting events easier by bringing the experience and technology, so you can focus on building better content.
 
-**For more information, check out...**
-* [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
-  * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
-  * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
-  * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
-* [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
-* [Our Typical Event Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
-  * [Event Creation](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#event-creation)
-  * [Speaker Selection](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#speaker-selection)
-  * [Content Development](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#content-development)
-  * [Pre-Event Dry-Run/Tech Check](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#pre-event-dry-runtech-check)
-  * [Post Event Actions](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#post-event-actions)
-
----
-## 👥 Communities
+## 💬 Communities
 Digital.gov provides a platform for Communities of Practice (CoP) to support the advancement of innovation and various technologies in the federal government. Our Communities offer training, create content, and host discussions so members are more informed and have the support needed to implement new solutions.
 
 **Digital.gov specifically provides Communities with tools and resources to:**
@@ -82,19 +63,43 @@ As a community within our group of communities, community leads and managers als
   * [Contributors and Speakers](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#contributors-and-speakers)
 * [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
----
-## News
-- [Write for us](https://digital.gov/about/contribute/)
-- The process
-- [Our writing style guide](https://digital.gov/style-guide/)
 
----
-## Resources
-- Purpose of guides
-- How guides are different than news posts
+## 📝 Content
+* [Write for us](https://digital.gov/about/contribute/)
+* [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
+* [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
+* [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
+* [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
+* [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
+* [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+* [Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
+* [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
+* [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+* [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
+* [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
 
----
-## Platform
+## 📆 Events
+Digital.gov provides free training, events, and networking opportunities to people across the federal government. Our events highlight innovations, case studies, solutions, and resources related to the technologies and innovations that people in government need most. As stated in the [About Digital.gov page](https://digital.gov/about/), our events primarily focus on best practices related to designing, building, and deploying easy-to-use, online customer experiences.
+
+**So, why work with Digital.gov to host an event?**
+* Digital.gov focuses on building [communities](https://digital.gov/communities/) around specific topics, and these community members often are looking for training and events on relevant topics.
+* Digital.gov uses events and community discussions to create lasting [resources](https://digital.gov/resources/) so infrequent training or discussions can become on-demand content.
+* Our team makes hosting events easier by bringing the experience and technology, so you can focus on building better content.
+
+**For more information, check out...**
+* [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
+  * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
+  * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
+  * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
+* [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
+* [Our Typical Event Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
+  * [Event Creation](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#event-creation)
+  * [Speaker Selection](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#speaker-selection)
+  * [Content Development](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#content-development)
+  * [Pre-Event Dry-Run/Tech Check](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#pre-event-dry-runtech-check)
+  * [Post Event Actions](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#post-event-actions)
+
+## 🖥️ Platform
 - [Tech stack](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-Platform)
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [Release Management](https://github.com/GSA/digitalgov.gov/wiki/Release-Management)
