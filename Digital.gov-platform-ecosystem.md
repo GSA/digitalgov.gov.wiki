@@ -1,10 +1,12 @@
-The digital.gov team manages several website platforms:
+**The digital.gov team manages several website platforms:**
 * accessibility.digtal.gov
 * digital.gov
 * plainlanguage.gov
 * pra.digital.gov
 * touchpoints.digital.gov
 * usability.gov
+
+Detail domain DNS information can be found on the [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS) page.
 
 **For these sites, the team is responsible for:**
 * technical expertise regarding the development, operation, and maintenance
@@ -14,7 +16,7 @@ The digital.gov team manages several website platforms:
 * the design and layout of the sites
 * providing metrics and insights
 
-As part of this the team completes several regular reviews/updates:
+**As part of this the team completes several regular reviews/updates:**
 * dependency updates as needed/identified
 * quarterly accessibility scanning/review
 * remediation of identified accessibility issues within 14 business days
