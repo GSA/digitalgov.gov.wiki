@@ -261,6 +261,7 @@ GitHub:
 - [ ] Archive the repo in the GitHub Settings
 
 Other if applicable
+- [ ] Initiate process to [decommission a production system](https://before-you-ship.18f.gov/infrastructure/decommissioning/)
 - [ ] [Deprecate the NPM package](https://docs.npmjs.com/deprecating-and-undeprecating-packages-or-package-versions)
 - [ ] Remove the site from Federalist
 - [ ] Request or submit a redirect for the [domain](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
