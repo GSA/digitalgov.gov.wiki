@@ -263,5 +263,5 @@ GitHub:
 Other if applicable
 - [ ] [Deprecate the NPM package](https://docs.npmjs.com/deprecating-and-undeprecating-packages-or-package-versions)
 - [ ] Remove the site from Federalist
-- [ ] Request or submit a redirect for the domain
+- [ ] Request or submit a redirect for the [domain](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
 - [ ] Update the [GSA website spreadsheet](https://docs.google.com/spreadsheets/d/1OBO6g7_OsVBv0vG8WSCI6L2FD_iRh3A7a_6eQWj2zLE/edit#gid=2013137748)
