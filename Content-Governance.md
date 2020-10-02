@@ -26,7 +26,9 @@ We strongly advise that in reviewing content, if you are wavering between archiv
 
 ### Archiving Process
 The editorial team will be responsible for this process. When it is determined a page, article, or event has significantly outdated information that is not worth updating, the page will be set to expired.
-Before setting the page to expired, an internal link check must be performed, to see what other digital.gov pages are linking to it (so we don’t create broken links). The easiest way to perform this check is to search in Google by typing: site:[digital.gov](http://digital.gov/)  [http://digital.gov/whatever](http://digital.gov/whatever)`
+Before setting the page to expired, an internal link check must be performed, to see what other digital.gov pages are linking to it (so we don’t create broken links). The easiest way to perform this check is to search in Google by typing: site:[digital.gov](http://digital.gov/)  [http://digital.gov/whatever](http://digital.gov/whatever)`.
+
+Pages that are automatically generated, like `topic` or `author` lists, do not need any action taken. When the page is archived, it will no longer show on these auto-generated lists.
   
 Once this is done and links have been removed, you can set the page to draft and follow these archiving procedures:
 
