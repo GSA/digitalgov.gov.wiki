@@ -36,4 +36,11 @@ Ex.
 Use `&mdash;` instead of the `-` character.  
 Ex. `Repository (repo) &mdash; a folder in which all files and their version histories are stored.`
 
+
+### Numbering
+Markdown will automatically number items for you. Start each item with the number 1.
+
+1. a thing
+1. another thing
+
 Also check out the [Markdown support guide](https://www.markdownguide.org/tools/hugo/) for how to format additional elements.
