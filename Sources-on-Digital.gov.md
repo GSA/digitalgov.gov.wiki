@@ -16,7 +16,7 @@ Are generally used as content marketing to post original content which leads the
 ### View the Sources we have on digital.gov
 The focus of this page is Sources which are used for short link posts. Each link post needs to have a source created before we can post content from that source. You can view the list of our current sources in several ways:
 1. Using the [Sources API](https://digital.gov/sources/index.json)
-1. Use the digital.gov [workflow tool](https://workflow.digital.gov/sources/)
+1. Use the digital.gov [workflow tool](https://digital.gov/workflow/#/collections/sources)
 1. View the [source markdown files in GitHub](https://github.com/GSA/digitalgov.gov/tree/main/content/sources)
 
 ### Add a new Source
