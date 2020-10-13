@@ -26,7 +26,7 @@ There are several ways to add a new Source:
 1. Use the [workflow tool](https://digital.gov/workflow/#/collections/sources) (preferred method)
 1. Create a new markdown file using the front matter listed below.
 * location: create a new file in the `content/sources` folder
-* filename: name it `source_sourcename.md` Example: `source_digitalgov.md`
+* filename: name it `source_sourcename.md` Example: `source_digitalgov.md`. The filename is used for the `source:` frontmatter, not the slug. For DAP, the filename is `source_dap.md` so you would use `dap` as the `source` in link posts. If the filename were `source_digital-analytics-program.md` then you would use `digital-analytics-program` as the `source:` in link posts.
 * image: each source needs a logo; see the [Source image logos](source-image-logos) section below. If you're adding a new logo for the Source, do that step first!
   
 The frontmatter fields below are required for a new Source:  
