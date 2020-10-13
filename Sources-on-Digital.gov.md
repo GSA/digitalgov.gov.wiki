@@ -23,8 +23,8 @@ The focus of this page is Sources which are used for short link posts. Each link
 Before adding a new source, check to be sure it doesn't already exist by [viewing the sources list](https://github.com/GSA/digitalgov.gov/tree/main/content/sources).  
 
 There are several ways to add a new Source:
-1. Use the [workflow tool](https://workflow.digital.gov/new/sources/) (preferred method)
-1. Create a new markdown file using the frontmatter listed below.
+1. Use the [workflow tool](https://digital.gov/workflow/#/collections/sources) (preferred method)
+1. Create a new markdown file using the front matter listed below.
 * location: create a new file in the `content/sources` folder
 * filename: name it `source_sourcename.md` Example: `source_digitalgov.md`
 * image: each source needs a logo; see the [Source image logos](source-image-logos) section below. If you're adding a new logo for the Source, do that step first!
