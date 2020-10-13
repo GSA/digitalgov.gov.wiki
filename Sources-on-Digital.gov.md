@@ -10,6 +10,10 @@ Are used to highlight content from another source without directly re-posting th
 
 These should only be links to federal government sources to eliminate any conflict with promoting outside sources.
 
+An example short link post:
+<img width="1060" alt="Screen Shot 2020-10-13 at 11 05 58 AM" src="https://user-images.githubusercontent.com/2197515/95879243-21be7800-0d44-11eb-838e-e12961dfc627.png">
+
+
 ### Full blog posts  
 Are generally used as content marketing to post original content which leads the reader to raise awareness of a program, resource, service, or topic.
 
