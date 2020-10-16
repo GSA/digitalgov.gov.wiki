@@ -16,7 +16,7 @@ We have a few considerations for our events to remain compliant with federal law
 * **Non-Government Speakers.** If the federal government host wants to bring in a non-government speaker, they must adhere to these [requirements](https://handbook.tts.gsa.gov/hosting-non-government-speakers/). Please note that this policy also limits mentions of non-government products in presentations. All speakers must complete the TTS process before being listed in a digital.gov event.
 * **Copyright Laws.** Presentations and materials cannot contain copyrighted material without appropriate approvals or acknowledgments.
 * **In-Person Event Approval Process.** In-person events require additional forms and approvals at GSA. Digital.gov will help you work through the TTS Handbook [event approval process](https://handbook.tts.gsa.gov/conferences-events-training/), but federal employees may need to directly get certain approvals. **NOTE**: Digital.gov is not currently approving an in-person events.
-* **Linking Policy.** You may only include links to sites hosted by the government. Any non-government sites, including non-profits, linked or highlighted in a presentation undergo additional review to make sure you comply with the [GSA Linking Policy](https://www.gsa.gov/website-information/website-policies#linking).
+* **Linking Policy.** You may only include links to sites hosted by the government. Any non-government sites, including non-profits, linked or highlighted in a presentation must undergo additional review to make sure you comply with the [GSA Linking Policy](https://www.gsa.gov/website-information/website-policies#linking).
 
 ### Other Important Deadlines
 To ensure your event is a success, Digital.gov requests the following information in a timely manner:
