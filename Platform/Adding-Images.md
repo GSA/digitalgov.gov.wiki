@@ -10,7 +10,7 @@ You'll need:
 
 First, check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) locally to your computer and follow the [Installation instructions](https://github.com/GSA/digitalgov.gov#installation) to setup the project.
 
-## Processing Images
+## Processing Images Locally
 Starting in the git branch for your change:
 1. Start the site build by running `npm start`
 1. Find the image you want to upload and name it properly before moving it to the images folder
@@ -20,11 +20,24 @@ Starting in the git branch for your change:
     * the image *.yml data file which contains info on the image (in the `data/images` folder)
     * a low-resolution copy of the image used for faster page load (located in the `static/img/proxy` folder)
 1. Open the files in your text editor and add the `caption` and `alt` information to the `.yml` file for each image. An `alt ` tag is always needed. A `caption` is sometimes needed.
-1. You can then update the Front M                         atter in a site page or post to include the image using one of the [hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+1. You can then update the Front Matter in a site page or post to include the image using one of the [hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
     * The `UID` for the image is taken from the image `yml` data file
 1. Commit the changes and submit a new Pull Request based on the [digital.gov Pull Request workflow](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management#pull-requests).
 
 Once the new image files are submitted and merged into master using a Pull Request, the [digital.gov/images](https://digital.gov/images/) page will upload to show the available images.
+
+
+## Processing Images via the Workflow Tool and GitHub [edit this text]
+1. create your content page in the workflow tool
+1. select your new branch in GitHub
+1. add the images to the folder
+1. commit those changes
+1. edit the .yml to add the alt text
+1. use shortcode from the .yml file to insert the image in your page
+1. do that by editing the page in the branch
+
+
+
 
 ## How it Works
 
