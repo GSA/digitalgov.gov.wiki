@@ -29,6 +29,7 @@
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
 * [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
 * [Our Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
+* [Event Best Practices](https://github.com/GSA/digitalgov.gov/wiki/Event-Best-Practices)
 
 ### 👥 Communities
 * [Join or Leave](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
