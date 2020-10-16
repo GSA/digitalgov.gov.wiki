@@ -62,4 +62,4 @@ In addition to being accessible and inclusive, presentations should:
 * Make sure your presentation is representative of what was promoted to the attendees in the presentation description.
 * Use plain language to make the presentation succinct and easy to understand across multiple audiences.
 * Avoid use of copyrighted material or provide author credits.
-* You may include links to government sites only. Links or references to any non-government sites, including non-profits, must undergo additional review to ensure they comply with the [GSA Linking Policy](https://www.gsa.gov/website-information/website-policies#linking).
+* Link to government websites. Links to non-government sites must follow the [GSA Linking Policy](https://www.gsa.gov/website-information/website-policies#linking) and require additional review.
