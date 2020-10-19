@@ -62,6 +62,8 @@ As a community within our group of communities, community leads and managers als
 
 
 ## 📝 Content
+Digital.gov provides content to support the needs of its community members. We welcome contributions from any federal agency.
+* [What our readers need](https://digital.gov/about/contribute/#what-our-readers-need)
 * [Write for us](https://digital.gov/about/contribute/)
 * [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
