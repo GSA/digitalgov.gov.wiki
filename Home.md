@@ -9,7 +9,7 @@ Visit [**Digital.gov »**](https://digital.gov/)
 
 ---
 ## Team Handbook
-The digital.gov team handbook is the central repository for how we run the team. As part of our value of being transparent the handbook is open to the world, and we welcome feedback. Please make a [contribution](https://github.com/GSA/digitalgov.gov/blob/master/CONTRIBUTING.md) to suggest improvements or add clarifications. Please use [issues](https://github.com/GSA/digitalgov.gov/issues) to ask questions.
+The digital.gov team handbook is the central repository for how this team operates. As part of our value of being transparent, the handbook is open to the world, and we welcome feedback. Please use [issues](https://github.com/GSA/digitalgov.gov/issues) to ask questions, suggest improvements, or add clarifications. 
 
 * Using the handbook
 * Editing this wiki locally
