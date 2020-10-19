@@ -1,3 +1,5 @@
+Here's what we do
+
 * Author
 * Community
 * Event
@@ -7,3 +9,8 @@
 * Topic
 * [Service](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
 * [Source](https://github.com/GSA/digitalgov.gov/wiki/Sources-on-Digital.gov)
+
+Here's what we don't do
+* Brochures, internal org sites
+* Add a few more
+* Selling stuff
