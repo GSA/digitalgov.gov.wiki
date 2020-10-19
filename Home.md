@@ -3,7 +3,7 @@
 
 ### Empowering federal agencies to create deeper connections with the public they serve.
 
-Digital.gov delivers knowledge-as-a-service to transform government interactions with the public through community connections, education, and collaboration. We achieve this by convening communities of practice from around Government to discuss and plan approaches to address the most critical issues facing Federal digital managers. Top-notch technical expertise is spread throughout Government, and digital.gov plays a key role in bringing together the best minds to solve our greatest challenges.
+Digital.gov delivers knowledge-as-a-service to transform government interactions with the public through community connections, education, and collaboration. **We achieve this by convening and cultivating communities of practice** from around Government to discuss and plan approaches to address the most critical issues facing Federal digital managers. Top-notch technical expertise is spread throughout Government, and digital.gov plays a key role in bringing together the best minds to solve our greatest challenges.
 
 Visit [**digital.gov »**](https://digital.gov/)  
 Learn more about the [**digital.gov ecosystem »**](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-platform-ecosystem)
