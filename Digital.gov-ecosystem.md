@@ -1,3 +1,7 @@
+**The digital.gov team manages [28 Communities of Practice (CoPs)](https://digital.gov/communities/).**  
+Digital.gov supports its communities by serving as a platform to host content, creating new content relevant to members, and conducting events that increase collaboration or knowledge among its members. In addition, we monitor and start some discussions on the LISTSERVs to get member feedback and increase engagement, as well as identify new community leads when needed and look for opportunities to create new content.
+
+
 **The digital.gov team manages several website platforms:**
 * accessibility.digital.gov
 * digital.gov
