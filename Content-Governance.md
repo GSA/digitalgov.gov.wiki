@@ -33,6 +33,7 @@ Pages that are automatically generated, like `topic` or `author` lists, do not n
 Once this is done and links have been removed, you can set the page to draft and follow these archiving procedures:
 
 1.  Set `expiryDate` in the page front matter to the current date
+1.  Add an `alias` to redirect the page
 
 ## Content inventory
 ## New content policy
