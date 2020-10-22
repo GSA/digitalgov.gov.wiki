@@ -39,6 +39,7 @@
 * [Engagement](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-engagement)
 * [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
+### 💡 Tips and Tricks for Community Leads 
 ---
 
 <h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
