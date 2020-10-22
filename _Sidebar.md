@@ -40,6 +40,8 @@
 * [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ### 💡 Tips and Tricks for Community Leads 
+* [How to request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
+
 ---
 
 <h3><img src="https://demo.digital.gov/img/digit-red.png" width="20px" align="top" alt="Digital.gov Logo"> Digital.gov Production Assistants</h3>
