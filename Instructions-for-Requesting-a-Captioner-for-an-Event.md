@@ -45,7 +45,7 @@
 
 # Next steps 
 
-1. Check your email inbox for your link. **You must click on the link to get the entire URL. The link is cut off in the email body.**
+1. Check your email inbox for your link. **You must click on the link to get the entire URL. The link is cut off in the email body**
 1. Distribute the link to your Community both before your meeting and during your meeting
 1. At the time of scheduled event/caption service, use the URL to confirm that captioner has arrived and captioning is working
 1. Download/save file at the conclusion of the scheduled event
