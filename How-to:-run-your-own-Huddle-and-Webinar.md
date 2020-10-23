@@ -28,4 +28,12 @@ When running your own meeting, you want to reach the most people possible and us
 
 You have some options including **Zoom for Government**, **Webex** and **Google Meet**. Each will provide you with a platform and a phone number (for those who cannot access the platform). Use Zoom for Government or Webex to reach the most participants.
 
-  
+* While **Google Meet** remains the enterprise standard for all GSA web meetings with under 250 participants, **Zoom for Government** and **Webex** host licenses are made available to those who routinely host meetings that are not well suited for Google Meetings. 
+  * We recommend using Google Meet: 
+     * For events that are internal, for GSA employees and GSA contractors only.
+  * We recommend using Zoom for Gov Meetings:  
+     * For virtual and hybrid events for medium scale events (up to 500 participants).
+  * We recommend using Zoom for Gov Webinars: 
+     * For virtual and hybrid webinar events for large scale events (up to 3000 participants).
+  * We recommend using Webex: 
+     * For large scale meetings that will have attendance numbers of more than 500 participants and less than 1000 participants.   
