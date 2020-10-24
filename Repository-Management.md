@@ -16,6 +16,7 @@ This document covers:
   - [Merging Pull Requests](#merging-pull-requests)
   - [Closing Pull Requests](#closing-pull-requests)
 - [Dependency Updates](#dependency-updates)
+- [GitHub Actions](#github-actions)
 - [Releases](#releases)
  - [Deprecating a Repository](#deprecating-a-repository)
 
@@ -118,7 +119,10 @@ Along with this process, there are a few important points to mention:
 * Does the code reduce any of our baseline measures in accessibility, performance, or SEO?
 * Do any tests need added?
 
-
+### GitHub Actions
+We have 2 GitHub Actions that run checks on each Pull Request. 
+* [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
+* [Close Stale Issues](https://github.com/actions/stale)
 
 ### Code Review
 First, review the TTS Engineering Practice [code review guide](https://engineering.18f.gov/code-review/).
