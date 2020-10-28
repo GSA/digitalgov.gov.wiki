@@ -1,0 +1,1 @@
+Each content piece on digital.gov can have one or more Author. In order to be added as an Author, the person must first have an Author page created. The best way to do that is by using the Netlify Workflow at digital.gov/workflow.
