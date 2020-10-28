@@ -3,7 +3,7 @@ Upcoming content themes:
 | Month | General Theme                                                                 |
 |-------|-------------------------------------------------------------------------------|
 | Oct   | Public Experience                                                             |
-| Nov   | Public Participation / Usability                                              |
+| Nov   | Usability                                              |
 | Dec   | Measuring Impact                                                              |
 | Jan   | Emerging Technologies                                                         |
 | Feb   | Governance & Operations                                                       |
