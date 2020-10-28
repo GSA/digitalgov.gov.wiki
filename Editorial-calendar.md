@@ -11,6 +11,6 @@ Upcoming content themes:
 | Apr   | Website Testing                                                               |
 | May   | Accessibility                                                                 |
 | Jun   | Content Design                                                                |
-| Jul   | Strategic Investments in Innovation/Tech  |
+| Jul   | Strategic Investments in Innovation  |
 | Aug   | Technology Infrastructure                                                     |
 | Sep   | Analytics                                                                     |
