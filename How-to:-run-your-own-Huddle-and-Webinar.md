@@ -47,3 +47,16 @@ You have some options including **Zoom for Government**, **Webex** and **Google 
 >      * [Zoom for Government Video Tutorial](https://support.zoom.us/hc/en-us/articles/206618765-Zoom-Video-Tutorials)(for short videos on specific topics)
 >      * [Zoom for Government](https://insite.gsa.gov/employee-resources/information-technology/do-it-yourself-self-help/virtual-and-online-meetings/zoom-for-government?term=zoom) & [Webex](https://insite.gsa.gov/employee-resources/information-technology/do-it-yourself-self-help/virtual-and-online-meetings/webex) InSite Pages
 >   * Additional questions? Write to webmeetings@gsa.gov. 
+
+#### For Non-GSA CoP Managers
+
+Contact your administrator to learn what platforms you have access to host with. Having trouble? Write to [digitalgov@gsa.gov](mailto:digitalgov@gsa.gov) and we can help you out. 
+
+### Step 3: Select appropriate online platform settings 
+
+Want to make sure you run a smooth meeting? Reviewing the resources in Step 2 above will get you in a great spot. Additionally, review the Digital.gov team setting recommendations table here with Zoom for Government  and Webex (to come after further GSA approval) recommendations. Check back for recommendations for Google Meet as it continues to upgrade its functionality. 
+
+### Step 4: Schedule captioning! 
+
+Did you know that Approximately 15% of the U.S. population has some difficulty hearing [according to the U.S. Department of Health and Human Services](https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing)? Solution - schedule captioning for both your huddles and your webinars. 
+ 
