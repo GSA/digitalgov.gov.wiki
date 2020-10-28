@@ -46,3 +46,6 @@ Some things to note:
 * the bio should only be a single paragraph and should be kept to only a few sentences
 * the author avatar is pulled in from a linked github account
 * social media accounts need only to include the username, not the full profile URL
+
+All Authors can be viewed at [digital.gov/authors](https://digital.gov/authors/).
+
