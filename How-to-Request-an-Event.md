@@ -7,8 +7,8 @@ We have a few considerations for our events to remain compliant with federal law
 
 ### Digital.gov Requirements
 * **Relevant** We want to keep our content relevant to our readers and community members, so any event must have some connection to:
-  * Our [vision and mission](https://digital.gov/about/);
-  * Our [communities](https://digital.gov/communities/);
+  * Our [vision and mission](https://digital.gov/about/)
+  * Our [communities](https://digital.gov/communities/)
   * Our [editorial content calendar](https://github.com/GSA/digitalgov.gov/wiki/Editorial-calendar)
 * **Federal Employee Hosts.** The host must be a federal government employee or the event must be sponsored by a federal government employee. We do not accept requests from private entities.
 * **We Are Not Here to Sell.** Digital.gov does not promote fee-based solutions, do pricing comparisons of various tools, conduct demonstrations of products or services, or other events that relate to selling products or services. For acquisition-related events, please contact GSA’s [Office of Customer and Stakeholder Engagement (CASE)](https://www.gsa.gov/about-us/organization/federal-acquisition-service/office-of-customer-and-stakeholder-engagement).
