@@ -1,6 +1,6 @@
 Here's what we do
 
-* Author
+* [Author](https://github.com/GSA/digitalgov.gov/wiki/Author-Content-Type)
 * Community
 * Event
 * [Guide](https://github.com/GSA/digitalgov.gov/wiki/Guides-Content-Type)
