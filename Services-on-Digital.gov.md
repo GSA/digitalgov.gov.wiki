@@ -11,7 +11,7 @@ Services are currently listed on [https://digital.gov/services](https://digital.
 - **A logo or image to use** — Images need to be at least `200 x 200 px`, and saved as a `.png` with a transparent background. If you don't have that, we'll  take a `.eps` vector file of your artwork and create the image for you.
 - **5 keywords** that describe your service _(e.g., Cloud, Content Management, Accessibility, Design, Chocolate)_
 - **Contacts.** At least one persona point of contact for the service and team email address if available.
-- A like to the **logo image** to use
+- A link to the **logo image** to use
 
 We'll work with you to update that service.
 
