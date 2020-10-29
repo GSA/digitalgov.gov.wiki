@@ -28,9 +28,9 @@ Feedback to Zoom | Off
 Co-host | On
 Always show meeting control toolbar | On
 Show Zoom windows during screen share | Off
-Screen sharing | On. Host only for all options.
-Content in the first column | Content in the second column
-Content in the first column | Content in the second column
-Content in the first column | Content in the second column
+Screen sharing | On / host only for all options
+Disable desktop/screen share for users | Off
+Annotation | Off
+Whiteboard | Off
 Content in the first column | Content in the second column
 Content in the first column | Content in the second column
