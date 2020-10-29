@@ -62,7 +62,7 @@ Want to make sure you run a smooth meeting? Reviewing the resources in Step 2 ab
 
 Did you know that Approximately 15% of the U.S. population has some difficulty hearing [according to the U.S. Department of Health and Human Services](https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing)? Solution - schedule captioning for both your huddles and your webinars. 
  
-When hosting any Community meeting, it is vital that you order captioning. Follow these instructions. 
+When hosting any Community meeting, it is vital that you order captioning. Follow [these instructions ](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event). 
 
 ### Step 5: Execute
 
