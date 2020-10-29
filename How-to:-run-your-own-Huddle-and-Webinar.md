@@ -38,7 +38,7 @@ You have some options including **Zoom for Government**, **Webex** and **Google 
   * We recommend using Webex: 
      * For large scale meetings that will have attendance numbers of more than 500 participants and less than 1000 participants.   
 
-* **For more information** regarding webinar platform options check out our Digital.gov Webinar Platform Options document.
+* **For more information** regarding webinar platform options check out our [Digital.gov Webinar Platforms page](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-Web-Platforms).
 * **To get a Zoom for Government or Webex license**, submit a Service Catalog Request, or write to webmeetings@gsa.gov.
 * **Zoom for Government** allows up to 500 participants per meeting, and 3000 participants for a broadcast. **Webex** allows up to 1000 participants per meeting or broadcast.
 
