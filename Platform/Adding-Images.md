@@ -27,7 +27,7 @@ Starting in the git branch for your change:
 Once the new image files are submitted and merged into master using a Pull Request, the [digital.gov/images](https://digital.gov/images/) page will upload to show the available images.
 
 
-## Processing Images via the Workflow Tool and GitHub [edit this text]
+## Processing Images via the Workflow Tool and GitHub [this needs more info]
 1. create your content page in the workflow tool
 1. select your new branch in GitHub
 1. add the images to the folder
