@@ -15,4 +15,4 @@ Upcoming content themes for FY21:
 | Aug   | Technology Infrastructure                                                     |
 | Sep   | Analytics                                                                     |
 
-In addition to these themes, digital.gov is always looking to add content related to 21st Century IDEA and digital public experience.
+In addition to these themes, digital.gov is always looking to add content related to [21st Century IDEA](https://digital.gov/topics/21st-century-idea/) principles and digital public experience.
