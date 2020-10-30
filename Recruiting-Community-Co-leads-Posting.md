@@ -21,8 +21,9 @@ Below is an example of a co-lead position to flush out in the advertisement:
 * **Administrative Coordinator** schedules community huddles/meetings, manages the LISTSERV requests/approvals, and supports other administrative details.
 
 
-## Time Commitment
-We estimate that the co-lead will need to dedicate [INSERT XX hours/week, or XX hours/month]. 
+## Requirements
+* We estimate that the co-lead will need to dedicate [INSERT XX hours/week, or XX hours/month]. 
+* Any applications must be Federal full-time employees.
 
 ## Application
 Please reply to [INSERT CoP Lead email] (don’t be shy) or someone else by the end of [INSERT day and time] answering the email below.
