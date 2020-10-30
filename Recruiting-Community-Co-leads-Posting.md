@@ -25,7 +25,7 @@ Below is an example of a co-lead position to flush out in the advertisement:
 We estimate that the co-lead will need to dedicate [INSERT XX hours/week, or XX hours/month]. 
 
 ## Application
-Please replay to [INSERT CoP Lead email] (don’t be shy) or someone else by the end of [INSERT day and time] answering the email below.
+Please reply to [INSERT CoP Lead email] (don’t be shy) or someone else by the end of [INSERT day and time] answering the email below.
 
 > Tell us about yourself and why you'd like to be involved in [INSERT CoP topic or more specific CoP position language from above]
 
