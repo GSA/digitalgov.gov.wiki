@@ -16,7 +16,7 @@ Below is an example of a co-lead position to flush out in the advertisement:
   * **Events Coordinator** coordinates and plans training, workshops, and other events during the year.
   * **Case Study Coordinator** solicits use cases or case studies of implementations from the community on a quarterly basis, which may be used for website or event content.
   * **Research Coordinator** tracks new research or does surveys among the community members to promote new findings that may be relevant to the community.
-  * **Post Coordinator** develops a schedule (or sometimes a regular newsletter) to send content or pose questions to engage the community. This person also may manage the approvals for any posts that community members want sent out in coordination with the Administrative Coordinator, , if the LISTSERV manages content.
+  * **Post Coordinator** develops a schedule (or sometimes a regular newsletter) to send content or pose questions to engage the community. This person also may manage the approvals for any posts that community members want sent out in coordination with the Administrative Coordinator, if the LISTSERV manages content.
 * **Working Group Coordinator** organizes sub groups around specific topic areas within the community.
 * **Administrative Coordinator** schedules community huddles/meetings, manages the LISTSERV requests/approvals, and supports other administrative details.
 
