@@ -32,5 +32,42 @@ Screen sharing | On / host only for all options
 Disable desktop/screen share for users | Off
 Annotation | Off
 Whiteboard | Off
-Content in the first column | Content in the second column
-Content in the first column | Content in the second column
+Remote control | Off
+Nonverbal feedback | On
+Meeting reactions | On
+Allow removed participants to rejoin | Off
+Allow participants to rename themselves | Off
+Hide participant profile pictures in a meeting | On
+Report participants to Zoom | On
+Breakout room| On. Allow host to assign participants to breakout rooms when scheduling
+Remote support | Off
+Closed captioning | On
+Save Captions | On
+Language Interpretation | Off
+Far end camera control | Off
+Group HD video | Off
+Virtual background | Off
+Video filters | On
+Identify guest participants in the meeting/webinar | On
+Auto-answer group in chat | Off
+Only show default email when sending email invites | Off
+Use HTML format email for Outlook plugin | Off
+Allow users to select stereo audio in their client settings | Off
+Allow users to select original sound in their client settings | Off
+Show a "Join from your browser" link | On
+Allow live streaming meetings | Off
+Show disclaimer when starting or joining a meeting | Off
+Request permission to unmute | Off
+When a cloud recording is available | On. Send a copy to the person who scheduled the meeting/webinar for the host
+When attendees join meeting before host | On
+When a meeting is cancelled | On
+When an alternative host is set or removed from a meeting | On
+When someone scheduled a meeting for a host | On
+When the cloud recording is going to be permanently deleted from trash | Off
+Blur snapshot on iOS task switcher | On
+Direct call a room system | On
+Invitation Email | English
+Schedule Privilege | Add other users with verified accounts
+
+
+
