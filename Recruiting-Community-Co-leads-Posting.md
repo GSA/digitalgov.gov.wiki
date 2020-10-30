@@ -24,6 +24,7 @@ Below is an example of a co-lead position to flush out in the advertisement:
 ## Requirements
 * We estimate that the co-lead will need to dedicate [INSERT XX hours/week, or XX hours/month]. 
 * Any applications must be Federal full-time employees.
+* Must get supervisor approval.
 
 ## Application
 Please reply to [INSERT CoP Lead email] (don’t be shy) or someone else by the end of [INSERT day and time] answering the email below.
