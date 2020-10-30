@@ -56,7 +56,7 @@ Contact your administrator to learn what platforms you have access to host with.
 
 ### Step 3: Select appropriate online platform settings 
 
-Want to make sure you run a smooth meeting? Reviewing the resources in Step 2 above will get you in a great spot. Additionally, review the Digital.gov team setting recommendations table here with Zoom for Government  and Webex (to come after further GSA approval) recommendations. Check back for recommendations for Google Meet as it continues to upgrade its functionality. 
+Want to make sure you run a smooth meeting? Reviewing the resources in Step 2 above will get you in a great spot. Additionally, review the Digital.gov team setting [recommendations table here](https://github.com/GSA/digitalgov.gov/wiki/Zoom-for-Government-Settings) with Zoom for Government and Webex (to come after further GSA approval) recommendations. Check back for recommendations for Google Meet as it continues to upgrade its functionality. 
 
 ### Step 4: Schedule captioning! 
 
