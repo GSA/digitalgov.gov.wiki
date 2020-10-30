@@ -6,7 +6,7 @@ _Below is an example of a co-lead job posting to be customized and sent out the 
 The [INSERT CoP Name] is looking for a new co-lead to work with [INSERT CoP Lead Name] (Office | Location | Pronouns ) to help organize the CoP on the items outlined below. The selected co-lead can come from any federal government agency. The co-lead cannot be a contractor.
 
 ## Skills needed
-The [INSERT CoP Name] is a an active CoP, producing XX resources and XX webinars per year. The co-lead does should want to contribute, participate, and have a desire to help improve the federal government.
+The [INSERT CoP Name] is a an active CoP, producing XX resources and XX webinars per year. The co-lead does should want to contribute, participate, and have a desire to help improve the federal government. The co-lead does not necessarily need to be an expert in [INSERT CoP Subject].
 
 Below is an example of a co-lead position to flush out in the advertisement:
 * **Chair** set priorities and goals for the committee, making decisions regarding the strategic direction of the community and coordinating across the various areas.
