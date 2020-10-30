@@ -42,7 +42,7 @@
 
 ### 💡 Tips and Tricks for Community Leads 
 * [How to request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
-* [How to: run your own Huddle and Webinar ]https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar
+* [How to: run your own Huddle and Webinar ](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
 
 ---
 
