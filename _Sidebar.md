@@ -40,9 +40,10 @@
 * [Engagement](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-engagement)
 * [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
-### 💡 Tips and Tricks for Community Leads 
+### 💡 Tips and Trainings for Community Leads 
 * [How to: request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
-* [How to: run your own Huddle and Webinar ](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
+* [How to: run your own Huddle and Webinar](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
+* [How to: recruiting community co-leads Posting]https://github.com/GSA/digitalgov.gov/wiki/Recruiting-Community-Co-leads-Posting
 
 ---
 
