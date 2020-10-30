@@ -1,6 +1,8 @@
 # [INSERT CoP Name] Co-Lead Position Description
 _Below is an example of a co-lead job posting to be customized and sent out the CoP, or other places, to recruit a co-lead or someone for a special project_
 
+***
+
 The [INSERT CoP Name] is looking for a new co-lead to work with [INSERT CoP Lead Name] (Office | Location | Pronouns ) to help organize the CoP on the items outlined below. The selected co-lead can come from any federal government agency. The co-lead cannot be a contractor.
 
 ## Skills needed
