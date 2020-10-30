@@ -1,6 +1,6 @@
 # [INSERT CoP Name] Co-Lead Position Description
 
-The [INSERT CoP Name] is looking for a new co-lead to work with [INSERT CoP Lead Name] (Office | Location | Pronouns ) to help organize the CoP on the items outlined below. The selected co-lead can come from any federal government agency and cannot be a contractor.
+The [INSERT CoP Name] is looking for a new co-lead to work with [INSERT CoP Lead Name] (Office | Location | Pronouns ) to help organize the CoP on the items outlined below. The selected co-lead can come from any federal government agency. The co-lead cannot be a contractor.
 
 ## Skills needed
 The [INSERT CoP Name] is a an active CoP, producing XX resources and XX webinars per year. As such, the co-lead does not need to be an expert in the areas of [INSERT CoP Topic], rather they should want to contribute, participate, and have a desire to help improve the federal government.
