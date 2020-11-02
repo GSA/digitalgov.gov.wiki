@@ -15,3 +15,12 @@ Services are currently listed on [https://digital.gov/services](https://digital.
 
 We'll work with you to update that service.
 
+
+***
+Service Weights:
+# The `weight` field controls how a Service page appears across the site
+# 0 -- hides this service from all pages, but URL is still public
+# 1 -- will appear on the [main tools and services page](https://digital.gov/services/), and all related topic pages
+# 2 -- will appear in the [Full Directory](https://digital.gov/services/directory/) and as related service (ADs) on blog posts and event pages
+***
+
