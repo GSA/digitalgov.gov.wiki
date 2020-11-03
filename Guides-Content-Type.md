@@ -40,3 +40,7 @@ nav:
   path     : '/guides/public-participation/establish-goals.md'
 - title    : 'Understand the Playing Field'
 ```
+
+
+## Displaying a guide on a topics page list
+Guides do not automatically display on the appropriate Topic Tag page after being published. In order to do this, a new resource needs to be created which points to the Guide. Example: The [Eight Principles of Mobile-Friendliness](Eight Principles of Mobile-Friendliness) Guide shows on the [Mobile Topic Tag](https://digital.gov/topics/mobile/) because it was added as a [resource page](https://raw.githubusercontent.com/GSA/digitalgov.gov/main/content/resources/eight-principles-mobile-friendliness.md) which points to the guide as a Source.
