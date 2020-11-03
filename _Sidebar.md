@@ -20,6 +20,7 @@
 * [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
+* [Adding PDFs](https://github.com/GSA/digitalgov.gov/wiki/PDFs)
 * [Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
 * [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
