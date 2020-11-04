@@ -38,7 +38,7 @@ To request an event, please email us at DigitalGov@gsa.gov with the following in
   * <ins>Recording</ins> a video is also available virtually or in our studio, if needed. However, most of our events are recorded live and posted online.
 * **When do you want to host your event?** Please provide a few options for possible dates/times and the duration (in hours or mins) of your event.
 * **Are you considering any non-government speakers or highlighting a non-government product/solution?** If yes, please provide some background on how this non-government person or solution might be included in your event, so we can make sure to comply with our [non-government speakers](https://handbook.tts.gsa.gov/hosting-non-government-speakers/) process.
-* **How is your event relevant to Digital.gov’s [mission/vision](https://digital.gov/about/) or [communities](https://digital.gov/communities/). Please provide a few sentences to support your request, so we know how it might be relevant for our platform. If you are supporting a specific community topic, make sure to note which one as well.
+* **How is your event relevant to Digital.gov’s [mission/vision](https://digital.gov/about/) or [communities](https://digital.gov/communities/)?** Please provide a few sentences to support your request, so we know how it might be relevant for our platform. If you are supporting a specific community topic, make sure to note which one as well.
 
 ### Digital.gov Review Process
 After receiving the request, Digital.gov will take the following steps:
