@@ -28,7 +28,7 @@ To ensure your event is a success, Digital.gov requests the following informatio
 _To ensure your event complies with these requirements, we kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
 
 ## Step 2: Submit Your Request
-To request an event, please email us at DigitalGov@gsa.gov with the following information about your event:
+To request an event, please email us at DigitalGov@gsa.gov with information requested in Step 2 of our [Event Copy Template](https://docs.google.com/document/d/19nWpoa-v61MrqXWjI7U1aNdm0e7d1MPNEHhRx6TRJ2s/edit?usp=sharing), or email us the following information about your event:
 * **What is your event about?** A simple title (or just a topic if the title is still in the works) with 1-2 sentences on the topic and purpose of the event.
 * **Who is the host?** Provide the name and agency of the event host(s).
 * **What type of event do you prefer?** We offer: 
@@ -45,7 +45,7 @@ After receiving the request, Digital.gov will take the following steps:
 1. Confirm receipt (or request any missing information).
 1. Review your information with the Digital.gov leads.
 1. Based on the Digital.gov lead decision, we will:
-> * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) and/or schedule a meeting with you to gather any final details and discuss next steps.
+> * **(Yes/Maybe)** We will ask you to complete the our [Event Copy Template](https://docs.google.com/document/d/19nWpoa-v61MrqXWjI7U1aNdm0e7d1MPNEHhRx6TRJ2s/edit?usp=sharing) and/or schedule a meeting with you to gather any final details and discuss next steps.
 > * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
 
 _Our review process can take up to two weeks. We kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
