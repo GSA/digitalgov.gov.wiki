@@ -26,7 +26,7 @@ When running your own meeting, you want to reach the most people possible and us
 
 #### For GSA CoP Managers
 
-You have some options including **Zoom for Government**, **Webex** and **Google Meet**. Each will provide you with a platform and a phone number (for those who cannot access the platform). Use Zoom for Government or Webex to reach the most participants.
+You have some options including **Zoom for Government**, **Webex** and **Google Meet**. Each will provide you with a platform and a phone number (for those who cannot access the platform). Use Zoom for Government or Webex to reach the most participants. Check out the [TTS Handbook](https://handbook.tts.gsa.gov/zoom/) for more information on Zoom.
 
 * While **Google Meet** remains the enterprise standard for all GSA web meetings with under 250 participants, **Zoom for Government** and **Webex** host licenses are made available to those who routinely host meetings that are not well suited for Google Meetings. 
   * We recommend using Google Meet: 
@@ -43,7 +43,7 @@ You have some options including **Zoom for Government**, **Webex** and **Google 
 * **Zoom for Government** allows up to 500 participants per meeting, and 3000 participants for a broadcast. **Webex** allows up to 1000 participants per meeting or broadcast.
 
 > Educate yourself: 
->   * **There is a team directly responsible for helping you manage your platforms**. Use them! Follow the GSA Web Conference Transition Team [Chatter Group](https://gsa.my.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9t0000000H7wz) and review the training tutorials they have for both Zoom for Government and Webex. Or, check out the TTS Handbook on Zoom [here](https://handbook.tts.gsa.gov/zoom/).
+>   * **There is a team directly responsible for helping you manage your platforms**. Use them! Follow the GSA Web Conference Transition Team [Chatter Group](https://gsa.my.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9t0000000H7wz) and review the training tutorials they have for both Zoom for Government and Webex.
 >   * In addition to those recorded trainings review the following additional information 
 >      * [Daily Live & Interactive Zoom for Government  Webinars](https://support.zoom.us/hc/en-us/articles/360029527911)
 >      * [Zoom for Government Video Tutorial](https://support.zoom.us/hc/en-us/articles/206618765-Zoom-Video-Tutorials)(for short videos on specific topics)
