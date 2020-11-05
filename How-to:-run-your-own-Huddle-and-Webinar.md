@@ -43,7 +43,7 @@ You have some options including **Zoom for Government**, **Webex** and **Google 
 * **Zoom for Government** allows up to 500 participants per meeting, and 3000 participants for a broadcast. **Webex** allows up to 1000 participants per meeting or broadcast.
 
 > Educate yourself: 
->   * **There is a team directly responsible for helping you manage your platforms**. Use them! Follow the GSA Web Conference Transition Team [Chatter Group](https://gsa.my.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9t0000000H7wz) and review the training tutorials they have for both Zoom for Government and Webex.  
+>   * **There is a team directly responsible for helping you manage your platforms**. Use them! Follow the GSA Web Conference Transition Team [Chatter Group](https://gsa.my.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9t0000000H7wz) and review the training tutorials they have for both Zoom for Government and Webex. Or, check out the TTS Handbook on Zoom [here](https://handbook.tts.gsa.gov/zoom/).
 >   * In addition to those recorded trainings review the following additional information 
 >      * [Daily Live & Interactive Zoom for Government  Webinars](https://support.zoom.us/hc/en-us/articles/360029527911)
 >      * [Zoom for Government Video Tutorial](https://support.zoom.us/hc/en-us/articles/206618765-Zoom-Video-Tutorials)(for short videos on specific topics)
@@ -56,7 +56,7 @@ Contact your administrator to learn what platforms you have access to host with.
 
 ### Step 3: Select appropriate online platform settings 
 
-Want to make sure you run a smooth meeting? Reviewing the resources in Step 2 above will get you in a great spot. Additionally, review the Digital.gov team setting [recommendations table here](https://github.com/GSA/digitalgov.gov/wiki/Zoom-for-Government-Settings) with Zoom for Government and Webex (to come after further GSA approval) recommendations. Check back for recommendations for Google Meet as it continues to upgrade its functionality. 
+Want to make sure you run a smooth meeting? Reviewing the resources in Step 2 above will get you in a great spot. Additionally, review the Digital.gov team setting [recommendations table here](https://github.com/GSA/digitalgov.gov/wiki/Zoom-for-Government-Settings) with Zoom for Government and Webex (to come after further GSA approval) recommendations. Check back for recommendations for Google Meet as it continues to upgrade its functionality.
 
 ### Step 4: Schedule captioning! 
 
