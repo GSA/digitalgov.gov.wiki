@@ -1,4 +1,3 @@
-# How to: run your own Huddle and Webinar
 
 ## Introduction 
 
