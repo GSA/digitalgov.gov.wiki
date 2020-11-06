@@ -44,7 +44,7 @@
 ### 💡 Tips and Trainings for Community Leads 
 * [How to: request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
 * [How to: run your own Huddle and Webinar](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
-* [Recruit community co-leads posting](https://github.com/GSA/digitalgov.gov/wiki/Recruiting-Community-Co-leads-Posting)
+* [Recruit community co-leads posting](https://github.com/GSA/digitalgov.gov/wiki/Recruiting-Community-Co-leads)
 
 ---
 
