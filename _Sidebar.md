@@ -13,7 +13,7 @@
 ---
 
 ### 📝 Content
-* [Content Calendar](https://github.com/GSA/digitalgov.gov/wiki/Editorial-calendar)
+* [Content Calendar](https://github.com/GSA/digitalgov.gov/wiki/Content-calendar)
 * [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
