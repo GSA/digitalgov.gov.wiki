@@ -15,7 +15,7 @@ Tips from community leads to increase engagement of community members:
 ## LISTSERV Management
 Digital.gov provides LISTSERV as a tool for communities to communicate and share knowledge. Some settings like content and subscriptions approvals will be established as a standard practice.
  
-If you want to know more about the settings and how to manage the LISTSERV, check out the [LISTSERV manual](http://lsoft.com/resources/manuals-download.asp?id=104&format=PDF).
+If you want to know more about the settings and how to manage the LISTSERV, check out the [LISTSERV manual](http://lsoft.com/resources/manuals-download.asp?id=104&format=PDF). You can also directly contact our administrator, Mark Kaprow at mark.kaprow@gsa.gov.  
 
 ### How to Approve Content
 Community Leads and Co-Leads may need to approve content based on their LISTSERV settings. To review and approve or reject content, you can:
@@ -23,7 +23,7 @@ Community Leads and Co-Leads may need to approve content based on their LISTSERV
 Approve via email (there is no email disapproval mechanism)
 1. List owners and moderators will receive an email notification when new content is posted to the LISTSERV.
 1. Click the link provided in the confirmation email or else reply back to listserv@listserv.gsa.gov with just the two characters, OK. Case does not matter.
-1. Make sure to delete your signature block to prevent the LISTSERV from replying back that it does not understand what you are trying to tell it with your signature.
+1. Make sure to delete your signature block, and all other text in the email, to prevent the LISTSERV from replying back that it does not understand your command.
 
 Approve/Reject in the LISTSERV web portal 
 1. Go to https://listserv.gsa.gov/cgi-bin/wa.exe?LOGON=INDEX.
@@ -65,29 +65,29 @@ _Please note that **any Huddles or Meetings that communities want to turn into D
 Below are a few types of huddles: 
 * **Open forums** where just a topic is provided to members to discuss.
 * **Use case discussion** which allows 2-3 projects to explain how they implemented or approached a problem and members can discuss.
-* **Information gathering** which is focused on asking members for their feedback or inputs regarding a specific topic, piece of content, or ideas for future content/events.
+* **Information gathering** which is focused on asking members for their feedback or inputs regarding a specific topic, piece of content, working group, or ideas for future content/events.
 
 ### Running a Huddle
 To run a huddle, Digital.gov recommends taking the following steps:
 1. Try to identify a good day and time that’s repeatable for the Community Leads and Co-Leads (e.g., second Tuesday of the month). Considering coordinating this time with Digital.gov resources as well.
 1. Set up a recurring calendar hold for your huddle and distribute it to your community members. (Do not provide recurring web conferencing details in case you need to alter them later or change the password to a meeting.)
 1. [Schedule captioning](https://handbook.tts.gsa.gov/deaf-hoh/) for the huddle. (Approximately 15% of the U.S. population has some difficulty hearing [according to the U.S. Department of Health and Human Services](https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing).)
-1. Send a reminder and details about the focus of the meeting roughly 1-2 weeks prior to the event. (You also can do other promotions or send another reminder the day before and day of the event, but it’s not always necessary.)
+1. Send a reminder and details about the focus of the meeting roughly 1-2 weeks prior to it. (You also can do other promotions or send another reminder the day before and day of the huddle, but it’s not always necessary.)
 1. Host the meeting.
 > * Turn off your notifications and phones.
 > * Make sure participants can mute/unmute as needed.
-> * Record the event (if appropriate).
+> * Record the huddle (if appropriate).
 > * Provide the captioning link in the chat.
 > * Set the ground rules for the meeting and remind them of the topic.
 > * Have some staged questions or transitions between topics or speakers.
 > * Thank everyone for attending.
-> * Download and save the captioning after the event.
+> * Download and save the captioning after the huddle.
 > * Download and save video, chat transcripts, and presentation into the same folder as the captioning.
-6. Send a follow up note or a re-cap of the event to the Community to continue the discussion. (Try to add a call to action or ask a question to increase engagement.)
-7. Provide Digital.gov with a copy of the recording, captioning, and chat transcripts if you are interested in turning the event into a resource or other piece of content.
+6. Send a follow up note or a re-cap of the huddle to the Community to continue the discussion. (Try to add a call to action or ask a question to increase engagement.)
+7. Provide Digital.gov with a copy of the recording, captioning, and chat transcripts if you are interested in turning the huddle into a resource or other piece of content.
 
 ### Digital.gov Huddle Support
-Digital.gov often will help support the first 3-4 huddles for communities, then allow them to set up and manage their own huddles moving forward. We will continue to check-in on the huddles, but the Community Lead(s) will run them moving forward. 
+Digital.gov often will help support the first 3-4 huddles for communities, then allow them to set up and manage their own huddles moving forward. We will continue to check-in on the huddles, but the Community Lead(s) will be responsible for organizing and running them. 
 
 If any huddle is recorded and might have valuable content to post on Digital.gov, please email us at digitalgov@gsa.gov and we’ll review to see if we can make it into a resource, news post, or find another means to distribute it to your community.
 
