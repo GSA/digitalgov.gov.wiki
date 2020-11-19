@@ -58,16 +58,18 @@ Once the new image files are submitted and merged into master using a Pull Reque
 ## Via GitHub and CircleCI
 1. create your content page (in the workflow tool, on GitHub, or locally) and commit/push changes to GitHub
 1. select your new branch in GitHub
-1. add the images to the folder
+1. add the images to the `/content/images/_inbox/` folder
 1. commit those changes
 1. edit the .yml to add the alt text
-1. use the shortcode from the .yml file to insert the image in your page
-1. do that by editing the page in the branch
+1. use the shortcode from the .yml file to insert the image into your page (by editing the page in the branch)
 
 ## Via the Workflow Tool
 1. `Upload`
 1. `Add Selected`
-1. `Save` (this creates a new Pull Request in GitHub)  
+1. `Save` (this creates a new Pull Request in GitHub)   
+  a. in the Files Changed list of your PR, you should see your image file(s) and  a markdown, `.md`, file
+1. WAIT for the CircleCI job on the PR to finish; this runs the Gulp automation to process the image files
+1. Merge your changes  
   a. if you already have a branch started in GitHub with the associated content, then you can merge this new branch into your content branch  
   b. if you have not yet started a branch in GitHub for your new content, then merge this image branch to production (`main`) before starting the content branch so the image will be available in the workflow tool to add to your new content
 
