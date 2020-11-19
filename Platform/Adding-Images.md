@@ -1,7 +1,36 @@
+Ways to add images to the digital.gov site:
+1. [Process images locally on your machine](#processing-images-locally)
+1. [Via the Workflow tool](Via-the-Workflow-tool)
+1. [Via GitHub and CircleCi](#Via-GitHub-and-CircleCI)
 
-At the moment, images are difficult to add into the site. Mostly because we still need to build in the image upload process through another means.
+## How it Works
 
-## Getting started
+The platform uses an automation ran by the tool Gulp to process images. Gulp runs a series of actions on the images which cleans the file names, creates responsive image variants, uploads the images to the Amazon S3 bucket, and creates the data files that will be used in the templates. The files for these gulp actions are in the `config/gulp` folder.
+
+This image processing automation is kicked off when the tool detects files in the `/content/images/_inbox/` folder. 
+
+When the automation is ran, it creates 2 new files:
+1. A low fidelity version of the image which is uploaded as a .jpeg to the `static/img/` folder
+1. A YAML file which includes information about the image. This is where you must add the Alt text information
+
+
+## Known Issues
+
+Processing of .jpg files seems to cause errors. If giving a .jpg file, follow these steps to convert it to .png:
+* Save the image file to your computer
+* Open it in a photo editor (Preview if you're on a Mac)
+* Export the file to .png
+* Then add the .png file to the `inbox` folder and follow the regular steps for uploading the image
+
+## Image file naming
+
+Follow these criteria to name your image
+- all letters should be lower case (use `selfie-sara-cope` not `selfie-Sara-Cope`and not `selfieSaraCope`)
+- do not include spaces between words (use `my-image-file` not `my image file`)
+
+
+## Processing Images Locally
+### Getting started
 
 You'll need:
 - Local development environment
@@ -10,7 +39,6 @@ You'll need:
 
 First, check out [the digital.gov repo](https://github.com/GSA/digitalgov.gov/) locally to your computer and follow the [Installation instructions](https://github.com/GSA/digitalgov.gov#installation) to setup the project.
 
-## Processing Images Locally
 Starting in the git branch for your change:
 1. Start the site build by running `npm start`
 1. Find the image you want to upload and name it properly before moving it to the images folder
@@ -27,29 +55,23 @@ Starting in the git branch for your change:
 Once the new image files are submitted and merged into master using a Pull Request, the [digital.gov/images](https://digital.gov/images/) page will upload to show the available images.
 
 
-## Processing Images via the Workflow Tool and GitHub [this needs more info]
-1. create your content page in the workflow tool
+## Via GitHub and CircleCI
+1. create your content page (in the workflow tool, on GitHub, or locally) and commit/push changes to GitHub
 1. select your new branch in GitHub
 1. add the images to the folder
 1. commit those changes
 1. edit the .yml to add the alt text
-1. use shortcode from the .yml file to insert the image in your page
+1. use the shortcode from the .yml file to insert the image in your page
 1. do that by editing the page in the branch
 
+## Via the Workflow Tool
+1. `Upload`
+1. `Add Selected`
+1. `Save` (this creates a new Pull Request in GitHub)  
+  a. if you already have a branch started in GitHub with the associated content, then you can merge this new branch into your content branch  
+  b. if you have not yet started a branch in GitHub for your new content, then merge this image branch to production (`main`) before starting the content branch so the image will be available in the workflow tool to add to your new content
 
 
-
-## How it Works
-
-Gulp runs a series of actions on the images which clean the file names, create responsive image variants, uploads the images to the Amazon S3 bucket, and creates the data files that will be used in the templates. The files for these gulp actions are in the `config/gulp` folder.
-
-## Known Issues
-
-Processing of .jpg files seems to cause errors. If giving a .jpg file, follow these steps to convert it to .png:
-* Save the file to your computer
-* Open it in a photo editor (Preview if you're on a Mac)
-* Export the file to .png
-* Then add the .png file to the `inbox` folder and follow the regular steps for uploading the image
 
 ### _Sample output from running `gulp img':_
 
