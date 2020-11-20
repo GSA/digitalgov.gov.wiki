@@ -1,7 +1,7 @@
 Our editors use a combination of tools to edit pages on Digital.gov.
 
 ## Common tools we use
-- [New post/page generator](https://digital.gov/new-post/)
+- [New post/page generator](https://digital.gov/workflow/)
 
 Free, open Markdown editors for converting rich text to markdown:
 - [Pandao](https://pandao.github.io/editor.md/en.html)
