@@ -5,11 +5,12 @@ Follow these criteria to name your files:
 
 - All letters should be lower case (use `selfie-sara-cope` not `selfie-Sara-Cope` and not `selfieSaraCope`)
 - Do not include spaces between words (use `my-image-file` not `my image file`)
+- Do not use any special characters like `&` or `#` in the filename (regular numbers are fine)
 
 ### Stage 1: Add the .pdf(s)
 1. Create a new branch 
 1. Go to https://github.com/GSA/digitalgov.gov/tree/main/static/pdf (open in a new tab)
-1. Select `Add File` -> `Upload File` and upload your PDF. **Note:** ensure there are no spaces or characters in your file name _(e.g. bananas-are-great.pdf)_
+1. Select `Add File` -> `Upload File` and upload your PDF
 1. Commit the change in your own branch that you created
 1. Create a pull request (PR) to add the PDF(s)
 1. Request that the PR be reviewed and merged
