@@ -1,5 +1,11 @@
 ## How to upload a PDF
 
+### File naming
+Follow these criteria to name your files:
+
+- All letters should be lower case (use `selfie-sara-cope` not `selfie-Sara-Cope` and not `selfieSaraCope`)
+- Do not include spaces between words (use `my-image-file` not `my image file`)
+
 ### Stage 1: Add the .pdf(s)
 1. Create a new branch 
 1. Go to https://github.com/GSA/digitalgov.gov/tree/main/static/pdf (open in a new tab)
