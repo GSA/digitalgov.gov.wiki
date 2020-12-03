@@ -37,3 +37,5 @@ The repositories below are all used to maintain [digital.gov:](https://digital.g
 - [Front Matter](https://gohugo.io/content-management/front-matter#readout) - The top of each page/post includes keywords within `---` tags. This is meta data that helps Hugo build the site, but you can also use it to pass custom variables.
 - [U.S. Web Design System v 2.0](https://v2.designsystem.digital.gov) - the design system used in digital.gov.
 - [Gulp](https://gulpjs.com/) - the asset pipeline.
+- GitHub Actions
+- CircleCI
