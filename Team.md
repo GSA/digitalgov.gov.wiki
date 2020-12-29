@@ -4,7 +4,9 @@ For all questions, comments about Digital.gov please send an email to [digitalgo
 - **Sara Cope** [sara.cope@gsa.gov](mailto:sara.cope@gsa.gov) / @saracope  
 - **Toni Bonitto** [toni.bonitto@gsa.gov](mailto:toni.bonitto@gsa.gov) / @tonibonittoGSA
 - **Rhett Skelton** [rhett.skelton@gsa.gov](mailto:rhett.skelton@gsa.gov) / @RhettSkelton  
-- **Alex Schulte**
+- **Alex Schulte** [alexander.schulte@gsa.gov](mailto:alexander.schulte@gsa.gov) / @Schultea 
+- **Gabrielle Fratanduono** [gabrielle.fratanduono@gsa.gov](mailto:gabrielle.fratanduono@gsa.gov) / @Gabr1elleKING
+- **Mara Goldberg** [mara.goldberg@gsa.gov](mailto:mara.goldberg@gsa.gov) / @mara-goldberg
 
 Alumni:
 - **Daniel Pino** [daniel.pino@gsa.gov](mailto:daniel.pino@gsa.gov)/ @DanielJPino-ux
