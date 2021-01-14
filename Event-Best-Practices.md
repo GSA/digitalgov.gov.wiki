@@ -52,7 +52,7 @@ Below are some resources on how to provide an accessible presentation:
 ### How to Make Your Presentation Inclusive
 Digital.gov strives to create an inclusive space for all meeting attendees and presenters. Inclusive language is language that is free from words, phrases or tones that reflect prejudiced, stereotyped or discriminatory views of particular people or groups. 
 Below are some best practices on how to be inclusive while presenting:
-* Renaming yourself to the following format during an event: First / Last Name - (she/her or he/him). 
+* Renaming yourself to the following format during an event: First / Last Name - (she/her or he/him or they/them). 
 * Avoid Gender and Sex. Instead of opening your presentation with “Hey guys”, try “Welcome everyone.”
 * Avoid idioms, jargons or acronyms
 
