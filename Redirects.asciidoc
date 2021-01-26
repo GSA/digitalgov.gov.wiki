@@ -1,4 +1,4 @@
-### How to add a redirect within digitalgov.gov
+### How to add a redirect within digital.gov
 
 1. Find the page (file) that you are going to redirect to.
 2. Add the following snippet to the front-matter of your new page (file) and enter in the old URLs you'll be redirecting from.
