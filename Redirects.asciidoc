@@ -1,5 +1,8 @@
-### How to add a redirect within digital.gov
+## How to add a redirect within digital.gov
 
+There are 2 types of page redirects: Internal and External. An Internal redirect will send a page visitor to another page on digital.gov. And External redirect will send the visitor to a page outside of digital.gov. Both are used in the Frontmatter of a page.
+
+### Internal Redirect
 1. Find the page (file) that you are going to redirect to.
 2. Add the following snippet to the front-matter of your new page (file) and enter in the old URLs you'll be redirecting from.
 
@@ -33,7 +36,7 @@ aliases:
 
 ---
 
-## How to redirect a page to another site
+### External Redirect
 
 If you have a page that now lives on another site, you can use `redirectto`:
 
