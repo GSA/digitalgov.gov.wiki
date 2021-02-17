@@ -64,6 +64,7 @@ Digital.gov provides content to support the needs of its community members. We w
 * [Write for us](https://digital.gov/about/contribute/)
 * [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
+* [Archiving Content](https://github.com/GSA/digitalgov.gov/wiki/Archiving-content-on-digital.gov)
 * [Style Guide](https://digital.gov/style-guide/)
 * [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
