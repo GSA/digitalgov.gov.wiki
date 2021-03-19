@@ -1,6 +1,6 @@
 ### Hugo Shortcodes vs. Partials
-Shortcodes are for displaying content on a page.
-Partials are for displaying content in a template.
+Shortcodes are for displaying content on a page and can be dropped in on any page as needed.
+Partials are for displaying content in a template and would show up on every instance of that page.
 
 
 So, if you wanted to show a specific author bio on a single event, you would create and use an Author shortcode.
@@ -127,3 +127,18 @@ Comment —
 
 #### Footnote
 {{< footnote >}} Some footnote text {{< /footnote >}}
+
+#### Author bio
+`{{< authors-bio "authors-id" >}}`
+ eg - `{{< authors-bio "kelley-holden" >}}`  
+This will display the Author Display Name as a level H3 heading along with their agency if one exists. The bio is displayed in a `<p>` (paragraph) element.  
+If the Author does not have a bio then this component will not display.  
+The component does not include a heading such as 'About the Author' or 'About the Speaker' so it is up to you to add this as appropriate. When adding the heading use an H2 level to maintain the correct document outline for accessibility.  Example:  
+
+`## About the Speaker`  
+`{{< author-bio "dan-williams" >}}`  
+<img width="713" alt="Screen Shot 2021-03-18 at 12 15 04 PM" src="https://user-images.githubusercontent.com/2197515/111789192-41c80980-8897-11eb-9fc7-70b17785977b.png">  
+`## _About the Author_`  
+`{{< author-bio "julia-elman" >}}`  
+
+<img width="889" alt="Screen Shot 2021-03-18 at 8 51 35 PM" src="https://user-images.githubusercontent.com/2197515/111789209-442a6380-8897-11eb-91e3-6c6ef7591471.png">
