@@ -1,5 +1,5 @@
 # DigitalGov Style Guides
-View the full [DG style guide](https://digital.gov/style-guide/)
+View the full [Digital.gov style guide](https://digital.gov/style-guide/)
 
 ### Interesting Writing Resources
 
