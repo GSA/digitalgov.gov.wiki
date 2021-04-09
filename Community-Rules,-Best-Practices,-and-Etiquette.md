@@ -62,9 +62,9 @@ Monitoring LISTSRV email errors is a joint effort between CoP leads and Digital.
 
 1. CoP Managers will monitor notifications of email rejections.
 1. When a CoP Manager identifies an issue with several potential auto-deletes from the same agency, the CoP Manager will:
-> Use the template email below to alert the subscriber about the issue
-> Include all individual emails in the BCC line of the email
-> Include DigitalGov@gsa.gov in the CC line of the email, so we can track cross-CoP issues or look at the issue across other CoPs
+> * Use the template email below to alert the subscriber about the issue
+> * Include all individual emails in the BCC line of the email
+> * Include DigitalGov@gsa.gov in the CC line of the email, so we can track cross-CoP issues or look at the issue across other CoPs
 1. Digital.gov will take action to look at the issue across other CoPs and alert individuals in the same agency experiencing the issue. Digital.gov will also work with the GSA LISTSERV administrator to try to address errors that are occurring at specific agencies.  
 
 Below is an email template to use to encourage individuals to make an effort to stay signed up for your community, and to report the issue to their IT department.
