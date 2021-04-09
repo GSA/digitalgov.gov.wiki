@@ -1,5 +1,7 @@
-* You may start to see emails noting that some email addresses have failed to send to recipients.
-* You might see some of these issues faster than us and be able to alert the subscribers sooner.
+While we have historically seen these on some lists and acted when many people from the same agency/domain are not receiving our emails, the recent CoP Office Hours discussion made it clear that you might see some of these issues faster than us and be able to alert the subscribers sooner.
+
+For example, Social Security Administration email addresses have recently been rejecting LISTSERV messages on various lists. We only saw the issue on a few lists, but you brought it to our attention.
+
 
 Based on this discussion and your feedback, we are proposing the following:
 
