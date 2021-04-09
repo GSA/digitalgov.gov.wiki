@@ -58,7 +58,7 @@ Digital.gov is run by GSA Technology Transformation Service (TTS), so our channe
 
 ### LISTSERV Subscriber Error Management
 
-Monitoring LISTSRV email errors is a joint effort between CoP leads and Digital.gov. Below is a list of roles and responsibilities and a distribution template for CoP leads and Digital.gov management to use. 
+Monitoring LISTSRV email errors is a joint effort between CoP leads and Digital.gov. Below is a list of responsibilities and a distribution template for CoP leads and Digital.gov management to use. 
 
 1. CoP Managers will monitor notifications of email rejections.
 1. When a CoP Manager identifies an issue with several potential auto-deletes from the same agency, the CoP Manager will:
