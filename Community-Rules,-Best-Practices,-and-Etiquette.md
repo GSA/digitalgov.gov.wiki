@@ -69,34 +69,35 @@ Monitoring LISTSRV email errors is a joint effort between CoP leads and Digital.
 
 Below is an email template to use to encourage individuals to make an effort to stay signed up for your community, and to report the issue to their IT department.
 
-> SUBJECT: Don’t Miss Out on the [ENTER CoP NAME] LISTSERV
+```
+SUBJECT: Don’t Miss Out on the [ENTER CoP NAME] LISTSERV
 
-> Hello,
+Hello,
 
-> We received a notification that your email isn’t accepting emails from our [ENTER CoP NAME] LISTSERV. 
+We received a notification that your email isn’t accepting emails from our [ENTER CoP NAME] LISTSERV. 
 
-> Unfortunately, this notification likely means that the email server at [ENTER AGENCY] is rejecting our LISTSERV emails, especially since we’ve seen a few other notifications from your agency.
+Unfortunately, this notification likely means that the email server at [ENTER AGENCY] is rejecting our LISTSERV emails, especially since we’ve seen a few other notifications from your agency.
 
-> _**Please report this issue to your IT department as soon as possible. If this issue isn’t resolved promptly, our LISTSERV platform may automatically remove your account after three unsuccessful probe messages.  **_
+_**Please report this issue to your IT department as soon as possible. If this issue isn’t resolved promptly, our LISTSERV platform may automatically remove your account after three unsuccessful probe messages.  **_
 
-> To determine if you have been removed from the LISTSERV, send the following command to LISTSERV@LISTSERV.GSA.GOV in the body of the email with nothing in the subject line: 
+To determine if you have been removed from the LISTSERV, send the following command to LISTSERV@LISTSERV.GSA.GOV in the body of the email with nothing in the subject line: 
 
-> CONFIRM [ENTER LISTSERV NAME] 
+CONFIRM [ENTER LISTSERV NAME] 
 
-> For example, for the A/B Testing Community, it would be: “CONFIRM ABTEST”
+For example, for the A/B Testing Community, it would be: “CONFIRM ABTEST”
 
-> This will tell LISTSERV that your account works and that you still want to receive mail from the [ENTER CoP NAME] list.
+This will tell LISTSERV that your account works and that you still want to receive mail from the [ENTER CoP NAME] list.
 
-> If you receive notification that you are not subscribed to the LISTSERV, sign up again for the Community of Practice.
+If you receive notification that you are not subscribed to the LISTSERV, sign up again for the Community of Practice.
 
-> While the CONFIRM command will solve your immediate problem, it could be a matter of time until you find yourself in the same situation again. Errors should be reported to your computer or network support staff as soon as possible so they can be corrected.
+While the CONFIRM command will solve your immediate problem, it could be a matter of time until you find yourself in the same situation again. Errors should be reported to your computer or network support staff as soon as possible so they can be corrected.
 
-> Thank you again for your interest in the Digital.gov Communities of Practice. We hope to keep you updated on the latest innovations and knowledge-sharing related to your topics of interest.
+Thank you again for your interest in the Digital.gov Communities of Practice. We hope to keep you updated on the latest innovations and knowledge-sharing related to your topics of interest.
 
-> Thank you,
+Thank you,
 
-> [CoP Lead Name]
-
+[CoP Lead Name]
+```
 
 ## Community Huddles / Meetings
 Some communities hold regular community meetings or “huddles” to improve connections, increase knowledge-sharing, and gather inputs from members. These meetings are on a monthly or quarterly basis with a limited agenda focused on letting the community members discuss their work, challenges, a news topic, or ask questions among the group.
