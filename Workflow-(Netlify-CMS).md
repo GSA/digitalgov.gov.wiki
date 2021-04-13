@@ -33,3 +33,5 @@ All files related to the Netlify CMS can be found in the [themes/digital.gov/sta
   - Adds the `slug` value to the generated markdown file (Netlify CMS does not do this out of the box)
   - Integrates custom Hugo shortcode widgets for use with the Netlify CMS markdown editor. The configuration files for each shortcode widget can be found in the `js/editorComponents` folder.
 
+This page has a good overview of the different configuration options: https://www.netlifycms.org/docs/add-to-your-site/
+
