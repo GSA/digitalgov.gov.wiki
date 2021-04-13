@@ -1,8 +1,8 @@
 # Workflow (Netlify CMS)
-https://digital.gov/workflow/
+Content on digital.gov can be added/edited in a visual editor using the digital.gov [Workflow tool](https://digital.gov/workflow/). This is built as an implementation of Netlify CMS with authentication managed by Federalist.
 
 ## About
-Netlify CMS is an open source content management system used by Digital.gov to provide editors with a friendly UI and intuitive workflow.
+Netlify CMS is an open source content management system used by digital.gov to provide editors with a friendly UI and intuitive workflow.
 
 Learn more about Netlify CMS:
 - https://www.netlifycms.org/docs/intro/
@@ -29,7 +29,7 @@ The following actions can be taken within the Netlify CMS UI when adding or upda
 All files related to the Netlify CMS can be found in the [themes/digital.gov/static/workflow](https://github.com/GSA/digitalgov.gov/tree/main/themes/digital.gov/static/workflow) folder. Within that folder there are several important files:
 - `config.yml` - this contains all of the global and collection specific configuration options. Refer to the [Netlify CMS docs](https://www.netlifycms.org/docs/intro/) for more information on what the various options control.
 - `styles.css` - this stylesheet has a handful of visual customizations that could not be achieved with `config.yml`
-- `index.html` - this is the main entry point for the CMS, it also contains several event listeners that:
+- `index.html` - this is the main entry point for the CMS, it imports Netlify CMS via script. It also contains several event listeners that:
   - Adds the `slug` value to the generated markdown file (Netlify CMS does not do this out of the box)
   - Integrates custom Hugo shortcode widgets for use with the Netlify CMS markdown editor. The configuration files for each shortcode widget can be found in the `js/editorComponents` folder.
 
