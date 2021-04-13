@@ -78,7 +78,7 @@ We received a notification that your email isn’t accepting emails from our [EN
 
 Unfortunately, this notification likely means that the email server at [ENTER AGENCY] is rejecting our LISTSERV emails, especially since we’ve seen a few other notifications from your agency.
 
-_**Please report this issue to your IT department as soon as possible. If this issue isn’t resolved promptly, our LISTSERV platform may automatically remove your account after three unsuccessful probe messages.  **_
+_**Please report this issue to your IT department as soon as possible. If this issue isn’t resolved promptly, our LISTSERV platform may automatically remove your account after three unsuccessful probe messages.**_
 
 To determine if you have been removed from the LISTSERV, send the following command to LISTSERV@LISTSERV.GSA.GOV in the body of the email with nothing in the subject line: 
 
