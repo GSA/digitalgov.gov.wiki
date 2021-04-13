@@ -27,7 +27,7 @@ The following actions can be taken within the Netlify CMS UI when adding or upda
 
 ## Developers
 All files related to the Netlify CMS can be found in the [themes/digital.gov/static/workflow](https://github.com/GSA/digitalgov.gov/tree/main/themes/digital.gov/static/workflow) folder. Within that folder there are several important files:
-- `config.yml` - this contains all of the global and collection specific configuration options. Refer to the [Netlify CMS docs](https://www.netlifycms.org/docs/intro/) for more information on what the various options control.
+- `config.yml` - this contains all of the global and collection-specific configuration options. Refer to the [Netlify CMS docs](https://www.netlifycms.org/docs/intro/) for more information on what the various options control.
 - `styles.css` - this stylesheet has a handful of visual customizations that could not be achieved with `config.yml`
 - `index.html` - this is the main entry point for the CMS, it imports Netlify CMS via script. It also contains several event listeners that:
   - Adds the `slug` value to the generated markdown file (Netlify CMS does not do this out of the box)
@@ -36,3 +36,6 @@ All files related to the Netlify CMS can be found in the [themes/digital.gov/sta
 This page has a good overview of the different configuration options: https://www.netlifycms.org/docs/add-to-your-site/
 For Netlify CMS support/questions, check out their community page: https://www.netlifycms.org/community/
 
+### Custom Widget
+Our Netlify CMS config uses the `async-select` custom widget to display the Topic tags. Documentation for this package can be found at: https://github.com/chrisboustead/netlify-cms-widget-async-select.
+The package is imported into the Workflow tool [`index.html` file](https://github.com/GSA/digitalgov.gov/blob/main/themes/digital.gov/static/workflow/index.html) and the custom widget is declared in the same file.
