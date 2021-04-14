@@ -78,7 +78,7 @@ We received a notification that your email isn’t accepting emails from our [EN
 
 Unfortunately, this notification likely means that the email server at [ENTER AGENCY] is rejecting our LISTSERV emails, especially since we’ve seen a few other notifications from your agency.
 
-_**Please report this issue to your IT department as soon as possible. If this issue isn’t resolved promptly, our LISTSERV platform may automatically remove your account after three unsuccessful probe messages.**_
+Please report this issue to your IT department as soon as possible. If this issue isn’t resolved promptly, our LISTSERV platform may automatically remove your account after three unsuccessful probe messages.
 
 To determine if you have been removed from the LISTSERV, send the following command to LISTSERV@LISTSERV.GSA.GOV in the body of the email with nothing in the subject line: 
 
@@ -88,7 +88,7 @@ For example, for the A/B Testing Community, it would be: “CONFIRM ABTEST”
 
 This will tell LISTSERV that your account works and that you still want to receive mail from the [ENTER CoP NAME] list.
 
-If you receive notification that you are not subscribed to the LISTSERV, sign up again for the [Community of Practice](https://digital.gov/communities/).
+If you receive notification that you are not subscribed to the LISTSERV, sign up again for the Community of Practice at https://digital.gov/communities/.
 
 While the CONFIRM command will solve your immediate problem, it could be a matter of time until you find yourself in the same situation again. Errors should be reported to your computer or network support staff as soon as possible so they can be corrected.
 
