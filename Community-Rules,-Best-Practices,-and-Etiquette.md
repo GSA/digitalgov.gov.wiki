@@ -74,7 +74,7 @@ SUBJECT: Don’t Miss Out on the [ENTER CoP NAME] LISTSERV
 
 Hello,
 
-We received a notification that your email isn’t accepting emails from our [ENTER CoP NAME] LISTSERV. 
+We received a notification that your email address isn’t accepting emails from our [ENTER CoP NAME] LISTSERV. 
 
 Unfortunately, this notification likely means that the email server at [ENTER AGENCY] is rejecting our LISTSERV emails, especially since we’ve seen a few other notifications from your agency.
 
