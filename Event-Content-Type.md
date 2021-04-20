@@ -2,7 +2,7 @@ Fields:
 * Title - Title of the event.
 * Kicker - The kicker is the short descriptive text displayed above the title. Ex. "DAP LEARNING SERIES, 10X, OR VIDEO (video is the default once a youtube_id is added).
 * Deck - Subtitle on the actual post. Doesn’t usually have punctuation. 
-* Summary - Shows on the event list page and on social media posts. The Summary is also used when generating a calendar invite via the Add To Calendar button. Summary should have sentence punctuation.
+* Summary - Shows on the event list page (if there is no Deck) and on social media posts. The Summary is also used when generating a calendar invite via the Add To Calendar button. Summary should have sentence punctuation.
 * Primary images - Shows on social media cards when posting on other platforms like Facebook and Twitter.
 * Weight - In general, weight determines the visibility of the page on the platform. This behaves differently for each content type.
 For events, adding a weight isn't needed. Events will display without a weight of 1. In fact, adding a weight of 1 to the events will actually cause some unwanted side effects where the event will appear at the end of the upcoming list instead of correct chronological order on the Events page.
