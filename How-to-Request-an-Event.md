@@ -27,7 +27,7 @@ To ensure your event is a success, Digital.gov requests the following informatio
 * Event details must be provided three weeks before the event date.
 * Presentations, videos, and other materials presented/distributed as part of the event must be submitted one week before the event to verify that they meet our requirements.
 
-_To ensure your event complies with these requirements, we kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
+_To ensure your event complies with these requirements, we kindly ask that you **submit your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
 
 ## Step 2: Submit Your Request
 To request an event, please email us at DigitalGov@gsa.gov with information requested in Step 2 of our [Event Copy Template](https://docs.google.com/document/d/19nWpoa-v61MrqXWjI7U1aNdm0e7d1MPNEHhRx6TRJ2s/edit?usp=sharing), or email us the following information about your event:
@@ -50,7 +50,7 @@ After receiving the request, Digital.gov will take the following steps:
 > * **(Yes/Maybe)** We will ask you to complete the our [Event Copy Template](https://docs.google.com/document/d/19nWpoa-v61MrqXWjI7U1aNdm0e7d1MPNEHhRx6TRJ2s/edit?usp=sharing) and/or schedule a meeting with you to gather any final details and discuss next steps.
 > * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
 
-_Our review process can take up to two weeks. We kindly ask that you **submitted your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
+_Our review process can take up to two weeks. We kindly ask that you **submit your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
 
 ## Step 3: Schedule Your Event
 Once your event is approved, we will work with the host to coordinate the schedules of the host, key speakers, and the Digital.gov team. We specifically will offer days/times to the host based on the initial request, and ask the host to coordinate the speakers’ availability.
