@@ -47,13 +47,13 @@ After receiving the request, Digital.gov will take the following steps:
 1. Confirm receipt (or request any missing information).
 1. Review your information with the Digital.gov leads.
 1. Based on the Digital.gov lead decision, we will:
-> * **(Yes/Maybe)** We will ask you to complete the our [Event Copy Template](https://docs.google.com/document/d/19nWpoa-v61MrqXWjI7U1aNdm0e7d1MPNEHhRx6TRJ2s/edit?usp=sharing) and/or schedule a meeting with you to gather any final details and discuss next steps.
+> * **(Yes/Maybe)** We will ask you to complete our [Event Copy Template](https://docs.google.com/document/d/19nWpoa-v61MrqXWjI7U1aNdm0e7d1MPNEHhRx6TRJ2s/edit?usp=sharing) and/or schedule a meeting with you to gather any final details and discuss next steps.
 > * **(No)** Email you explaining why your event may not be right for Digital.gov at this time.
 
 _Our review process can take up to two weeks. We kindly ask that you **submit your request two months in advance** of your ideal event date. If you need an event sooner, we’ll try to accommodate it if our schedule permits._
 
 ## Step 3: Schedule Your Event
-Once your event is approved, we will work with the host to coordinate the schedules of the host, key speakers, and the Digital.gov team. We specifically will offer days/times to the host based on the initial request, and ask the host to coordinate the speakers’ availability.
+Once your event is approved, we will work with the host to coordinate the schedules of the host, key speakers, and the Digital.gov team. We will offer days/times to the host based on the initial request, and ask the host to coordinate the speakers’ availability.
 
 Most of our events are scheduled Tuesday through Thursday since a lot of federal employees work an alternative work schedule with Monday and Friday off. We also will look to schedule your event after 11 a.m. ET to accommodate potential attendees in various time zones. 
 
