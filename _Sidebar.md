@@ -8,6 +8,7 @@
 ### :octocat: GitHub Basics 
 - [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 - [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
+- [Content Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 - [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 
 ---
@@ -17,7 +18,6 @@
 * [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
 * [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
-* [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [Uploading Files](https://github.com/GSA/digitalgov.gov/wiki/Uploading-Files)
