@@ -118,8 +118,6 @@ Digital.gov provides free training, events, and networking opportunities to peop
 - **DEMO site** — https://demo.digital.gov  
 - **GitHub Repo** — https://github.com/GSA/digitalgov.gov/  
 - **Federalist Admin** — https://federalist.18f.gov  
-- **YouTube Page** — http://youtube.com/digitalgov  
-- **Twitter** — https://twitter.com/digital_gov/  
-- **Facebook** — https://www.facebook.com/digitalgov  
+- **[Communication Channels](https://github.com/GSA/digitalgov.gov/wiki/Communication-Channels)** 
 - **RSS** — https://digital.gov/posts/index.xml  
 - **APIs** — https://github.com/GSA/digitalgov.gov/wiki/APIs  
