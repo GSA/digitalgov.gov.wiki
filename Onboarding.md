@@ -1,3 +1,6 @@
+## Platform access
+* Setup your [GitHub account](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
+
 
 ## Accounts and Services
 
