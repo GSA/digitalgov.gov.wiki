@@ -15,20 +15,8 @@ This is needed to manage the platform build processes. The currently primary tec
 
 After you are added to the Federalist org in GitHub, you will need to manually add each site you'd like to manage in the [Federalist app](https://federalist.18f.gov/sites/).  
  
-### 5. Add your name to our Wiki
+### 4. Add your name to our Wiki
 We have a Wiki where we document the processes that we use to get things done as a team.
 Please add your name to the [TEAM section on the homepage of the Wiki](https://github.com/GSA/digitalgov.gov/wiki).
-
-
-### 6. Get added to the GSA Github org (GSA Employees only)
-The Digital.gov team will send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org once all the other steps are complete 
-
----
-
-## The short list of rules about the Wiki:
-
-1. **Make it better for the people you work with**. You don't need to ask permission to make it better and more clear for others.
-
----
 
 Check out our in-depth [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow), it covers quite a lot.
