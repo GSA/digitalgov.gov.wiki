@@ -1,5 +1,8 @@
 ## Platform access
 * Setup your [GitHub account](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
+* Digital.gov platform local install instructions are in the [README.md](https://github.com/GSA/digitalgov.gov/blob/main/readme.md) file in GH
+* Always check the [TTS Handbook](https://handbook.tts.gsa.gov/) before reaching out to other teams with questions (especially the Tech Portfolio)
+* For sure read the [GitHub admin rules](https://handbook.tts.gsa.gov/github/) in the TTS handbook
 
 
 ## Accounts and Services
