@@ -1,0 +1,1 @@
+Events are facilitated discussion around a specific case study or topic of interest for communities of practice.
