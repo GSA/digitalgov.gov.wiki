@@ -4,7 +4,7 @@ Here's what we do
 * Community
 * Event
 * [Guide](https://github.com/GSA/digitalgov.gov/wiki/Guides-Content-Type)
-* News
+* [News](https://github.com/GSA/digitalgov.gov/wiki/Content-Type---News)
 * Resource
 * Topic
 * [Service](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
