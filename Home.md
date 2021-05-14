@@ -16,6 +16,11 @@ For information about other GSA Technology Transformation Services offices see [
 ## Team Handbook
 The digital.gov team handbook is the central repository for how this team operates. As part of our value of being transparent, the handbook is open to the world, and we welcome feedback. Please use [issues](https://github.com/GSA/digitalgov.gov/issues) to ask questions, suggest improvements, or add clarifications. 
 
+
+
+## The shortlist of rules about the Wiki:
+**Make it better for the people you work with**. You don't need to ask permission to make it better and more clear for others.
+
 ---
 ## 👥 Culture
   * [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
