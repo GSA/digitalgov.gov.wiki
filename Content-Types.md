@@ -6,7 +6,7 @@ Here's what we do
 * [Guide](https://github.com/GSA/digitalgov.gov/wiki/Guides-Content-Type)
 * [News](https://github.com/GSA/digitalgov.gov/wiki/Content-Type---News)
 * Resource
-* Topic
+* [Topic](https://github.com/GSA/digitalgov.gov/wiki/Content-type---Topics)
 * [Service](https://github.com/GSA/digitalgov.gov/wiki/Services-on-Digital.gov)
 * [Source](https://github.com/GSA/digitalgov.gov/wiki/Sources-on-Digital.gov)
 
