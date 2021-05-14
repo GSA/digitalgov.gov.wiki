@@ -103,9 +103,10 @@ Digital.gov provides free training, events, and networking opportunities to peop
 
 ## 🖥️ Platform
 - [Tech stack](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-Platform)
+- [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
+- [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [Release Management](https://github.com/GSA/digitalgov.gov/wiki/Release-Management)
-- [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 - [Digital.gov product evolution map](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-product-evolution-map)
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
