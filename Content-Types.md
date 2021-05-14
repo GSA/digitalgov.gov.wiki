@@ -2,7 +2,7 @@ Here's what we do
 
 * [Author](https://github.com/GSA/digitalgov.gov/wiki/Author-Content-Type)
 * Community
-* Event
+* [Event](https://github.com/GSA/digitalgov.gov/wiki/Content-Type----Events)
 * [Guide](https://github.com/GSA/digitalgov.gov/wiki/Guides-Content-Type)
 * [News](https://github.com/GSA/digitalgov.gov/wiki/Content-Type---News)
 * [Resource](https://github.com/GSA/digitalgov.gov/wiki/Content-type---Resources)
