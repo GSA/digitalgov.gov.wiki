@@ -22,7 +22,7 @@ The digital.gov team handbook is the central repository for how this team operat
 **Make it better for the people you work with**. You don't need to ask permission to make it better and more clear for others.
 
 ---
-## 👥 Culture
+## 👥 About US
   * [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
   * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
   * [The team](https://github.com/GSA/digitalgov.gov/wiki/Team)
