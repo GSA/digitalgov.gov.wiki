@@ -1,6 +1,6 @@
 Ways to add images to the digital.gov site:
 1. [Process images locally on your machine](#processing-images-locally)
-1. [Via the Workflow tool](Via-the-Workflow-tool)
+1. [Via the Workflow tool](#via-the-workflow-tool)
 1. [Via GitHub and CircleCi](#Via-GitHub-and-CircleCI)
 
 ## How it Works
