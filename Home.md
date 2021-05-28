@@ -22,7 +22,7 @@ The digital.gov team handbook is the central repository for how this team operat
 **Make it better for the people you work with**. You don't need to ask permission to make it better and more clear for others.
 
 ---
-## 👥 About Us
+## 👥 Culture
   * [Digital.gov ecosystem](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-ecosystem)
   * [Team](https://github.com/GSA/digitalgov.gov/wiki/Team)
   * [Onboarding](https://github.com/GSA/digitalgov.gov/wiki/Onboarding)
