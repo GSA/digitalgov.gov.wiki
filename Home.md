@@ -26,6 +26,13 @@ The digital.gov team handbook is the central repository for how this team operat
   * [Digital.gov ecosystem](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-ecosystem)
   * [Team](https://github.com/GSA/digitalgov.gov/wiki/Team)
   * [Onboarding](https://github.com/GSA/digitalgov.gov/wiki/Onboarding)
+  * [Communication](https://github.com/GSA/digitalgov.gov/wiki/Communication)
+  * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
+  * [Our Principles](https://github.com/GSA/digitalgov.gov/wiki/Our-Principles)
+  * [Content Technologists](https://github.com/GSA/digitalgov.gov/wiki/Content-Technologists)
+  * [Contributing](https://github.com/GSA/digitalgov.gov/wiki/Contributing)
+  * [Identifying Issues](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
+  * [digital.gov product evolution map](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-product-evolution-map)
   * [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
   * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
 
