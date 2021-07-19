@@ -41,6 +41,7 @@
 * [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ### 💡 Tips and Trainings for Community Leads 
+* [June 2021 Manager Meeting](https://github.com/GSA/digitalgov.gov/wiki/June-2021-Manager-Meeting)
 * [How to: request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
 * [How to: run your own Huddle and Webinar](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
 * [Event best practices](https://github.com/GSA/digitalgov.gov/wiki/Event-Best-Practices)
