@@ -23,6 +23,7 @@ This month we were joined by special guests Andrew Nielson from GSA’s Governme
 * Run the PowerPoint accessibility checker before submitting your slides for an event -- and correct any deficiencies.  
  
 **Key Takeaway**
+
 It is far easier and much less time consuming to create events and presentations with accessibility in mind -- from the start. Typically, communities do not have the resources to redo an audio recording, add captions after the fact, etc., to make an event accessible after it is held.
  
 For more information, visit:
