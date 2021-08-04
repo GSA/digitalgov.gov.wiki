@@ -110,6 +110,7 @@ Digital.gov provides free training, events, and networking opportunities to peop
   * [Content Development](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#content-development)
   * [Pre-Event Dry-Run/Tech Check](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#pre-event-dry-runtech-check)
   * [Post Event Actions](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#post-event-actions)
+* [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
 
 ## 🖥️ Platform
 - [Tech stack](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-Platform)
