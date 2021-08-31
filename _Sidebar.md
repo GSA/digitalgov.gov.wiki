@@ -42,6 +42,7 @@
 
 ### 💡 Tips and Trainings for Community Leads 
 * [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
+* [August 2021 Manager Meeting](https://github.com/GSA/digitalgov.gov/wiki/August-2021-Manager-Meeting)
 * [July 2021 Manager Meeting](https://github.com/GSA/digitalgov.gov/wiki/July-2021-Manager-Meeting)
 * [June 2021 Manager Meeting](https://github.com/GSA/digitalgov.gov/wiki/June-2021-Manager-Meeting)
 * [How to: request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
