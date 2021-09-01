@@ -14,13 +14,13 @@ During the meeting, we looked at event management processes before, during, and 
 
 * We have found that conducting Q&A _after_ presentations are completed works best to keep events within time limits. Community managers are often best equipped to facilitate Q&A. 
 * A panel discussion event tends to be a lighter lift in terms of planning as slides aren’t necessary. (On the flip side, we heard from one community that they’re a heavier lift.)
-* To meet [Section 508](https://www.section508.gov/manage/laws-and-policies) requirements for accessibility, speakers need to provide “audio descriptions” throughout their presentations. Read these tips on how to [create accessible multimedia content](https://www.section508.gov/create/synchronized-media#audio-description) and make audio descriptions for more information. This means speakers must:
- * Announce slide numbers as they are presenting
- * Say their name each time they begin to speak
- * Describe images on the slides
- * Speak to the text on the slides
- * We’re “building the descriptions into the video” of our live events instead of making another video or adding a separate audio track.
- * If audio descriptions are not adequate, we won’t be able to post the event video as it doesn’t conform with the Section 508 requirements. [Section 508: Create Accessible Video, Audio and Social Media](https://www.section508.gov/create/video-social) for more information on creating accessible videos. 
+* To meet [Section 508](https://www.section508.gov/manage/laws-and-policies) requirements for accessibility, speakers need to provide “audio descriptions” throughout their presentations. Read these tips on how to [create accessible multimedia content](https://www.section508.gov/create/synchronized-media#audio-description) and make audio descriptions for informative. This means speakers must:
+     * Announce slide numbers as they are presenting
+     * Say their name each time they begin to speak
+     * Describe images on the slides
+     * Speak to the text on the slides
+* We’re “building the descriptions into the video” of our live events instead of making another video or adding a separate audio track. 
+* If audio descriptions are not adequate, we won’t be able to post the event video as it doesn’t conform with the Section 508 requirements. [Section 508: Create Accessible Video, Audio and Social Media](https://www.section508.gov/create/video-social) for more information on creating accessible videos. 
 
 **Post-event**
 
