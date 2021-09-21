@@ -16,7 +16,8 @@ Follow these criteria to name your files:
 1. Create a pull request (PR) to add the file(s)
 1. Request that the PR be reviewed and merged
 
-After that pull request is merged, your PDF will be available at: **https://digital.gov/pdf/FILENAME.pdf** or files will be available at **https://digital.gov/files/FILENAME.pdf**
+After that pull request is merged, your PDF will be available at: **https://digital.gov/pdf/FILENAME.pdf**.<br />
+Other files will be available at: **https://digital.gov/files/FILENAME.pptx** (or whatever the file extension is; .doc, .xlsx, etc.)
 
 ### Stage 2: Linking to the file(s)
 1. Find the page you want to add your file to
