@@ -2,8 +2,8 @@ Our new event brief is streamlined in a way to make planning an event with Digit
  
 **Q&A**: Below are questions that were asked during the meeting, but we ran out of time to fully answer! 
  
-**Q**: _When will this new template be rolled out? We were recently given version 2.2, and it looks like this is even more updated, version 3.0_.
-**A**: We are using the new version 3.0 now.  
+1. **Q**: _When will this new template be rolled out? We were recently given version 2.2, and it looks like this is even more updated, version 3.0_.
+1. **A**: We are using the new version 3.0 now.  
 **Q**: _One suggestion I have for the "event page" creation table of elements, it would be great if you could provide a sample event page screenshot with all the requested elements blocked out/identified._
 **A**: Great idea. We’ve added examples to the instruction link in the event brief as well as the link to the actual [event page](https://digital.gov/events/) for easy reference to a live or past event page. 
 **Q**: _Would a session on 508/accessible PPTS/slides/etc. specifically for the COP managers work? _
