@@ -24,7 +24,7 @@ Our new event brief is streamlined in a way to make planning an event with Digit
 
 **Q**: _Maybe a recorded video (on 508/accessible PPTS/slides) that we could share would work?_
 
-**A**: We recommend sharing this video series, [How to Author and Test Microsoft PowerPoint Presentations for Accessibility].(https://www.section508.gov/create/presentations/training-videos/).
+**A**: We recommend sharing this video series, [How to Author and Test Microsoft PowerPoint Presentations for Accessibility](https://www.section508.gov/create/presentations/training-videos/).
 
 ***
   
