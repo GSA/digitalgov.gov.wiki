@@ -64,4 +64,5 @@ Our new event brief is streamlined in a way to make planning an event with Digit
 ***
    
 **Q**: _Can we do a “Save the Date” type page on Digital.gov if our event copy is not yet finalized?_
+
 **A**: Yes, we have done this in the past for larger, multi-day summits. 
