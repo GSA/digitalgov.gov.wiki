@@ -1,6 +1,6 @@
 Our new event brief is streamlined in a way to make planning an event with Digital.gov more seamless. The event brief is used for all Digital.gov events, from summits to panel discussions to one hour webinars. If you are a community lead who keeps a copy of the old brief in your files, please contact us at [digitalgov@gsa.gov](mailto:digitalgov@gsa.gov) to get the latest version of the brief when planning your next event. When using the new brief, please provide us with feedback on what you like about it, what could be better, and changes you would like the Digital.gov team to consider. 
- 
-**Q&A**: Below are questions that were asked during the meeting, but we ran out of time to fully answer! 
+
+**Q&A: Below are questions that were asked during the meeting, but we ran out of time to fully answer!**
  
 **Q**: _When will this new template be rolled out? We were recently given version 2.2, and it looks like this is even more updated, version 3.0_.
 
@@ -10,7 +10,11 @@ Our new event brief is streamlined in a way to make planning an event with Digit
 
 
 **Q**: _One suggestion I have for the "event page" creation table of elements, it would be great if you could provide a sample event page screenshot with all the requested elements blocked out/identified._
+
 **A**: Great idea. We’ve added examples to the instruction link in the event brief as well as the link to the actual [event page](https://digital.gov/events/) for easy reference to a live or past event page. 
+
+***
+
 **Q**: _Would a session on 508/accessible PPTS/slides/etc. specifically for the COP managers work? _
 **A**: Yes! We did a similar session in [June](https://github.com/GSA/digitalgov.gov/wiki/June-2021-Manager-Meeting) and can do another one more focused on PowerPoint slide accessibility. In the meantime, the online resource [Make your PowerPoint presentations accessible to people with disabilities](https://support.microsoft.com/en-us/office/make-your-powerpoint-presentations-accessible-to-people-with-disabilities-6f7772b2-2f33-4bd2-8ca7-dae3b2b3ef25) has great tips.
 **Q**: _Maybe a recorded video (on 508/accessible PPTS/slides) that we could share would work? _
