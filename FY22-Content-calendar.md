@@ -1,5 +1,3 @@
-Upcoming content themes for FY21:
-
 | Month | General Theme                                                                 |
 |-------|-------------------------------------------------------------------------------|
 | Oct   | **Plain Language**. Hispanic Heritage Month. Disability Employment Awareness Month. International Plain Language Day. Cybersecurity Month.                                                            |
