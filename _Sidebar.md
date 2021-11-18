@@ -41,6 +41,7 @@
 * [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ### 💡 Tips and Trainings for Community Leads
+* [November 2021 Manager Meeting: Community Communication and Listserv](https://github.com/GSA/digitalgov.gov/wiki/November-Manager-Meeting:-Community-Communication-and-Listserv)
 * [October 2021 Manager Meeting: Research on Community Best Practices](https://github.com/GSA/digitalgov.gov/wiki/October-2021-Manager-Meeting:-Research-on-Community-Best-Practices)
 * [September 2021 Manager Meeting: New Event Brief](https://github.com/GSA/digitalgov.gov/wiki/September-2021-Manager-Meeting:-New-Event-Brief)
 * [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
