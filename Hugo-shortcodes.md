@@ -34,8 +34,8 @@ Shortcodes are for use in content. Partials are for use in templates.
 - example with hidden caption: `{{< instagram BWNjjyYFxVx hidecaption >}}`
 
 #### Tweet
-- `{{< tweet TWEET_ID >}}`
-- example: `{{< tweet 877500564405444608 >}}`
+- `{{< tweet USER TWEET_ID >}}`
+- example: `{{< tweet user="Digital_Gov" id="1484206760823042055" >}}`
 
 #### Internal link
 - `{{< ref "DESTINATION" >}}`
