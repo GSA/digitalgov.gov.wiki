@@ -20,7 +20,7 @@
 
 ## Next steps: 
 
-1. Check your inbox for the confirmation email from which will include the request number
+1. Check your inbox for the confirmation email from biscoord@bisworld.com which will include the request number
 1. Save and file the confirmation email
 1. When the captioner has been secured, you will receive another email with the following information: 
 1. Reservation number (ex: G22-690 GSA-GF)	
