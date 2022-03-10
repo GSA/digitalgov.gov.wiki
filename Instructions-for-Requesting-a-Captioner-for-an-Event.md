@@ -1,8 +1,8 @@
 
-# How to request Communication Access Realtime Translation (CART) for meetings, events, or presentations:
+## How to Request Communication Access Realtime Translation (CART) for Meetings, Events, or Presentations
 
 
-## Steps: 
+### Steps: 
  
 1. Compose a new email and write in the subject line, “New Captioning Request for Event: (insert event name, date, time)”
 1. Send (to:biscoord@bisworld.com) with the following information:
@@ -18,7 +18,7 @@
 > 1. URL and passcode for the Writer / Captioner to connect
 3. Review the information provided above for accuracy, and send.
 
-## Next steps: 
+### Next Steps: 
 
 1. Check your inbox for the confirmation email from biscoord@bisworld.com which will include the request number
 1. Save and file the confirmation email
