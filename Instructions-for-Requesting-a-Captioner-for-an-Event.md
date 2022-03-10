@@ -1,54 +1,35 @@
-# Initial Steps: 
 
-1. To book a captioner, go to the [Federal RCC](https://www.sprintrelay.com/federal) and fill out the request.
-
-1. Fill out the information under the Federal RCC Contact Information section as follows:
-
-    1. **First Name**
-       1. Enter name
-    1. **Last Name**
-       1. Enter name
-    1. **Email**
-       1. Enter email address
-    1. **Check both boxes that have * next to them**
-    1. **Phone**
-       1. Enter personal phone number 
-    1. **Alternative Contact Information**
-       1. Use your “@.gov” email address
-
-1. Fill out the information under the Event Information section as follows:
-
-    1. **Teleconference Phone Number**
-       1. Enter number. NOTE: Use 000-000-0000 if you won’t have a dial-in # 
-    1. **Access Code**
-       1. Enter codes. NOTE: Copy from your online platform’s ACCESS CODE AND PASSWORD 
-    1. **Web Conference URL**
-       1. Enter URL
-    1. **Event Title or Subject Matter**
-       1. Enter meeting title 
-    1. **Federal Agency**
-       1. Find your agency in the dropdown
-    1. **Event Notes**
-       1. Paste the following: Please join 15 minutes before the event begins. We also kindly request that you join the webinar AND dial-in using the conference line provided for optimal audio quality. Thank you!
-
-1. Fill out the information under the Date and Time of Event section as follows:
-
-    1. **Put actual start time of event**
-    1. **Language**
-       1. √ English
-    1. **Transcript options**
-       1. √ Retain copy of the transcript on server 
-    1. **Participant options**
-       1. √ Allow participants to view & save transcript
-
-1. Submit Order.
-
-# Next steps 
-
-1. Check your email inbox for your link. **You must click on the link to get the entire URL. The link is cut off in the email body**
-1. Distribute the link to your Community both before your meeting and during your meeting
-1. At the time of scheduled event/caption service, use the URL to confirm that captioner has arrived and captioning is working
-1. Download/save file at the conclusion of the scheduled event
+# How to request Communication Access Realtime Translation (CART) for meetings, events, or presentations:
 
 
+## Steps: 
+ 
+1. Compose a new email and write in the subject line, “New Captioning Request for Event: (insert event name, date, time)”
+1. Send (to:biscoord@bisworld.com) with the following information:
+> 1. Requestor’s Name
+> 1. Event Title
+> 1. Point of Contact for the Event (technical issues/difficulties- who to contact)
+> 1. Phone number and PIN for meeting room
+> 1. Date for the event
+> 1. Start and End time of Request (including time zone)
+> 1. Names of the speakers / panelist / participants that are going to present on the event
+> 1. Prep materials (acronyms, agenda, PowerPoint, documents) anything that will help the Writer/Captioner to prepare for the call
+> 1. Platform the Captioning will utilize
+> 1. URL and passcode for the Writer / Captioner to connect
+3. Review the information provided above for accuracy, and send.
 
+## Next steps: 
+
+1. Check your inbox for the confirmation email from which will include the request number
+1. Save and file the confirmation email
+1. When the captioner has been secured, you will receive another email with the following information: 
+1. Reservation number (ex: G22-690 GSA-GF)	
+1. Confirmation of date and start/ end time (ex: 3/9/22, 2:00-3:00 PM ET)	
+1. Confirmation of the event title (ex:Plain language and compassion to meet moments of crisis)
+1. Captioner’s Information including: 
+> * Full Name 
+> * Email
+> * Phone 
+> * Captioning link (ex: https://www.streamtext.net/player?event=BIS-GSA-GF) 
+8. At the time of scheduled event/caption service, use the URL to confirm that captioner has arrived and captioning is working
+9. Download/save file at the conclusion of the scheduled event
