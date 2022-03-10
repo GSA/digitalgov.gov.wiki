@@ -23,13 +23,13 @@
 1. Check your inbox for the confirmation email from biscoord@bisworld.com which will include the request number
 1. Save and file the confirmation email
 1. When the captioner has been secured, you will receive another email with the following information: 
-1. Reservation number (ex: G22-690 GSA-GF)	
-1. Confirmation of date and start/ end time (ex: 3/9/22, 2:00-3:00 PM ET)	
-1. Confirmation of the event title (ex:Plain language and compassion to meet moments of crisis)
-1. Captioner’s Information including: 
-> * Full Name 
-> * Email
-> * Phone 
-> * Captioning link (ex: https://www.streamtext.net/player?event=BIS-GSA-GF) 
-8. At the time of scheduled event/caption service, use the URL to confirm that captioner has arrived and captioning is working
-9. Download/save file at the conclusion of the scheduled event
+> * Reservation number (ex: G22-690 GSA-GF)	
+> * Confirmation of date and start/ end time (ex: 3/9/22, 2:00-3:00 PM ET)	
+> * Confirmation of the event title (ex:Plain language and compassion to meet moments of crisis)
+> * Captioner’s Information including: 
+> > * Full Name 
+> > * Email
+> > * Phone 
+> > * Captioning link (ex: https://www.streamtext.net/player?event=BIS-GSA-GF) 
+4. At the time of scheduled event/caption service, use the URL to confirm that captioner has arrived and captioning is working
+5. Download/save file at the conclusion of the scheduled event
