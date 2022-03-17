@@ -5,7 +5,7 @@ Before setting the page to expired, an internal link check must be performed, to
 * Remove any references to the post in any other content
     * Use Atom (or similar) to search your local copy of the website for the post slug to find these references. They will look like: `{{< ref "2015-03-12-the-new-fedramp-gov-is-here.md" >}}`
     * If these references don’t get removed, the Hugo build will fail
-* Add an `expirydate` in the post front matter. Ex. `expirydate: "2020-09-02"`
+* Add an `expirydate` in the post front matter. Ex. `expirydate: "2020-09-15"`
 * Add an alias to [redirect the page](https://github.com/GSA/digitalgov.gov/wiki/Redirects) to another piece of content if needed
 
 See this [PR](https://github.com/GSA/digitalgov.gov/pull/3258/files) as an example.
