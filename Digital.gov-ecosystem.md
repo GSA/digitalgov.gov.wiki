@@ -3,12 +3,12 @@ Digital.gov supports its communities by serving as a platform to host content, c
 
 
 **The digital.gov team manages several website platforms:**
-* accessibility.digital.gov
-* digital.gov
+* accessibility.digital.gov (https://github.com/GSA/accessibility-for-teams)
+* digital.gov (https://github.com/GSA/digitalgov.gov)
 * plainlanguage.gov (https://github.com/GSA/plainlanguage.gov)
-* pra.digital.gov
-* touchpoints.digital.gov
-* usability.gov
+* pra.digital.gov (https://github.com/GSA/digitalgov-pra)
+* touchpoints.digital.gov (https://github.com/GSA/touchpoints-site)
+* usability.gov (https://github.com/GSA/digitalgov-usability)
 
 Detail domain DNS information can be found on the [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS) page.
 
