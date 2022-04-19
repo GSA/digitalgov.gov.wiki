@@ -5,7 +5,7 @@ Digital.gov supports its communities by serving as a platform to host content, c
 **The digital.gov team manages several website platforms:**
 * accessibility.digital.gov
 * digital.gov
-* plainlanguage.gov
+* plainlanguage.gov (https://github.com/GSA/plainlanguage.gov)
 * pra.digital.gov
 * touchpoints.digital.gov
 * usability.gov
