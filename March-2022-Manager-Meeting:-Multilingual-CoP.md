@@ -1,0 +1,7 @@
+Hello Community Leads, 
+ 
+On March 24th, we held our monthly Community Manager Meeting – 12 leads joined, representing 10 communities of practice. [Fedora Braverman](https://digital.gov/authors/fedora-braverman/) presented information on the Multilingual Community of Practice. She discussed the need for communities in government, why the [Multilingual Community of Practice](https://digital.gov/communities/multilingual/) exists, and the challenges in government that the community helps to address. Please email us for the slide deck we used to guide the conversation.
+ 
+The Multilingual Community supports [Executive Order 13166, “Improving Access to Services for People with Limited English Proficiency”](https://digital.gov/resources/improving-access-to-services-for-people-with-limited-english-proficiency-e-o-13166/). This EO requires federal, state, and local agencies that administer federal benefits to provide meaningful access to information to people with limited English proficiency. 
+ 
+Fedora, and her co-lead [Laura Godfrey](https://digital.gov/authors/lgodfrey/), facilitate a community that creates impact by reducing silos across agencies, promoting diversity, providing guidelines, and more. The Community addresses challenges such as the ever growing demand for government information and services in other languages, and the lack of best practices across government. Check out the community’s latest resources at [https://digital.gov/topics/multilingual/](https://digital.gov/topics/multilingual/). 
