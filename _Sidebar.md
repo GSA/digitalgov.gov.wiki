@@ -41,6 +41,7 @@
 * [Other](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ### 💡 Tips and Trainings for Community Leads
+* [April 2022 Manager Meeting: Annual Planning Part II](https://github.com/GSA/digitalgov.gov/wiki/April-2022-Manager-Meeting)
 * [March 2022 Manager Meeting: Multilingual CoP](https://github.com/GSA/digitalgov.gov/wiki/March-2022-Manager-Meeting:-Multilingual-CoP)
 * [February 2022 Manager Meeting: CX EO](https://github.com/GSA/digitalgov.gov/wiki/February-2022-Manager-Meeting:-CX-EO)
 * [January 2022 Manager Meeting: Digital.gov Content](https://github.com/GSA/digitalgov.gov/wiki/January-2022-Manager-Meeting:-Digital.gov-Content)
