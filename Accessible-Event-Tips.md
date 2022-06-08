@@ -7,7 +7,7 @@ Please read these instructions carefully to ensure compliance of your slides and
   * Include slide numbers on every slide, and vocalize the slide number at the beginning of the slide.
   * Alt text. Make sure images in your slides have alt text associated with them.
   * Training videos on creating accessible presentations are located at [https://www.section508.gov/create/presentations/training-videos](https://www.section508.gov/create/presentations/training-videos). 
-* Submit your **accessible PowerPoint slides (not PDFs, Google Slides, etc.)** to the Digital.gov team at least 3 days before the event.
+* Submit your **accessible PowerPoint slides (not PDFs, Google Slides, etc.)** to the Digital.gov team at least 5 business days before the event.
 * We advise against using videos or demos in your presentation, unless you are certain that they are completely accessible from a Section 508 standpoint. Let us know if you have questions about this.
 * The Digital.gov team will review your slides for accessibility, endorsement, copyright, etc. and post the slides on Digital.gov at least one day before the event.
 
