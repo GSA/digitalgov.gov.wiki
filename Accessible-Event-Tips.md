@@ -23,7 +23,7 @@ Please read these instructions carefully to ensure compliance of your slides and
   * _If you would like the video to be public after the event, you must comply with the audio description requirements listed above. The Digital.gov team will review the event recording and make a determination as to whether it is accessible and can be posted._
 * Visit [Visit Section 508: Create Accessible Video, Audio and Social Media](https://www.section508.gov/create/video-social) for more information on creating accessible videos.
 
-As always, we will provide Bisworld live captioning during the event, so remember to slow down your speech when giving your presentation.
+As always, we will provide live captioning during the event, so remember to slow down your speech when giving your presentation.
 
 Please reach out to us with any questions, and for specific IT accessibility questions, [Agency 508 Program Managers](https://www.section508.gov/tools/coordinator-listing) (PMs) should be your first point of contact.
 
