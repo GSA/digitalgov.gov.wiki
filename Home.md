@@ -17,26 +17,10 @@ For information about other GSA Technology Transformation Services offices see [
 The digital.gov team handbook is the central repository for how this team operates. As part of our value of being transparent, the handbook is open to the world, and we welcome feedback. Please use [issues](https://github.com/GSA/digitalgov.gov/issues) to ask questions, suggest improvements, or add clarifications. 
 
 
-
 ## The shortlist of rules about the Wiki:
 **Make it better for the people you work with**. You don't need to ask permission to make it better and more clear for others.
 
 ---
-## 👥 Culture
-  * [Digital.gov ecosystem](https://github.com/GSA/digitalgov.gov/wiki/Digital.gov-ecosystem)
-  * [Team](https://github.com/GSA/digitalgov.gov/wiki/Team)
-  * [Onboarding](https://github.com/GSA/digitalgov.gov/wiki/Onboarding)
-  * [Communication](https://github.com/GSA/digitalgov.gov/wiki/Communication)
-  * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
-  * [Our Principles](https://github.com/GSA/digitalgov.gov/wiki/Our-Principles)
-  * [Content Technologists](https://github.com/GSA/digitalgov.gov/wiki/Content-Technologists)
-  * [Contributing](https://github.com/GSA/digitalgov.gov/wiki/Contributing)
-  * [Identifying Issues](https://github.com/GSA/digitalgov.gov/wiki/Identifying-Issues)
-  * [digital.gov product evolution map](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-product-evolution-map)
-  * [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
-  * [Team rules of the road](https://github.com/GSA/digitalgov.gov/wiki/Team-rules-of-the-road)
-
-
 
 ## 💬 Communities
 Digital.gov provides a platform for Communities of Practice (CoP) to support the advancement of innovation and various technologies in the federal government. Our Communities offer training, create content, and host discussions so members are more informed and have the support needed to implement new solutions.
