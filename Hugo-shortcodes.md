@@ -19,7 +19,6 @@ Shortcodes are for use in content. Partials are for use in templates.
 `{{< img-right src="UID" alt="ALT_TEXT" >}}`
 - example: `{{< img-right src="peace-corps-customer-satisfaction" alt="A bar graph showing User Satisfaction: Task Completion vs. Content Comprehension" >}}`
 
-
 #### Facebook video
 `{{< fb-video "FULL_VIDEO_LINK" >}}`
 - example: `{{< fb-video "https://www.facebook.com/nih.nccih/videos/1405263649496849/" >}}`
@@ -83,7 +82,6 @@ A note can also include a button:
 `text goes here...`
 `{{< /note >}}`
 
-
 Activity —
 `{{< note "activity" >}}`
 `Activity text goes here...`
@@ -95,7 +93,7 @@ Alert —
 `{{< /note >}}`
 
 Comment —
-`{{< note "alert" >}}`
+`{{< note "comment" >}}`
 `> Comment goes here as a blockquote`
 
 `additional text goes here...`
@@ -108,21 +106,34 @@ Comment —
 #### Asset Image
 `asset-image` shortcode
 `{{< asset-img path="/img/digitalgov-logo-black.svg" alt="" width="220" >}}`
-<img width="624" alt="Screen Shot 2020-06-17 at 2 40 12 PM" src="https://user-images.githubusercontent.com/2197515/84936590-7ad51280-b0a8-11ea-9057-89a5af2239f9.png">  
+
+<img width="624" alt="Screen Shot 2020-06-17 at 2 40 12 PM" src="https://user-images.githubusercontent.com/2197515/84936590-7ad51280-b0a8-11ea-9057-89a5af2239f9.png">
+
 `asset-image` shortcode dark
 `{{< asset-img path="/img/digitalgov-logo-white.png" alt="" width="220" bg="dark" >}}`
-<img width="638" alt="Screen Shot 2020-06-17 at 2 42 05 PM" src="https://user-images.githubusercontent.com/2197515/84936764-c12a7180-b0a8-11ea-82cf-99164201b4e5.png">
+
+<img width="552" alt="Screen Shot 2022-07-14 at 3 28 54 PM" src="https://user-images.githubusercontent.com/19961574/179068209-47f5a002-ebd4-46cb-894a-807d522cf7ae.png">
+
+
 
 #### Box
 
 `box` shortcode:
+
 `{{< box >}} Box with no color {{< /box >}}`
+
 <img width="565" alt="Screen Shot 2020-06-18 at 2 03 35 PM" src="https://user-images.githubusercontent.com/2197515/85056029-8722a380-b16c-11ea-8500-fb04d3843b47.png">  
+
 `{{< box color="base" >}} Box with base {{< /box >}}`
+
 <img width="571" alt="Screen Shot 2020-06-18 at 1 52 25 PM" src="https://user-images.githubusercontent.com/2197515/85055596-cc92a100-b16b-11ea-9165-bbaf6076e44e.png">  
+
 `{{< box color="base-light" >}} Box with base-light {{< /box >}}`
+
 <img width="571" alt="Screen Shot 2020-06-18 at 2 02 59 PM" src="https://user-images.githubusercontent.com/2197515/85055994-78d48780-b16c-11ea-91cc-477a31a8ebe0.png">  
+
 `{{< box color="base-dark" >}} Box with base-dark {{< /box >}}`
+
 <img width="587" alt="Screen Shot 2020-06-18 at 1 52 09 PM" src="https://user-images.githubusercontent.com/2197515/85055600-cd2b3780-b16b-11ea-8c90-72932e8196de.png">  
 
 #### Footnote
@@ -131,14 +142,19 @@ Comment —
 #### Author bio
 `{{< authors-bio "authors-id" >}}`
  eg - `{{< authors-bio "kelley-holden" >}}`  
-This will display the Author Display Name as a level H3 heading along with their agency if one exists. The bio is displayed in a `<p>` (paragraph) element.  
+This will display the Author Display Name as a level H3 heading along with their agency if one exists. The bio is displayed in a `<p>` (paragraph) element. 
+
 If the Author does not have a bio then this component will not display.  
-The component does not include a heading such as 'About the Author' or 'About the Speaker' so it is up to you to add this as appropriate. When adding the heading use an H2 level to maintain the correct document outline for accessibility.  Example:  
+
+The component does not include a heading such as 'About the Author' or 'About the Speaker' so it is up to you to add this as appropriate. When adding the heading use an H2 level to maintain the correct document outline for accessibility. Example:  
 
 `## About the Speaker`  
 `{{< author-bio "dan-williams" >}}`  
-<img width="713" alt="Screen Shot 2021-03-18 at 12 15 04 PM" src="https://user-images.githubusercontent.com/2197515/111789192-41c80980-8897-11eb-9fc7-70b17785977b.png">  
+<img width="713" alt="Screen Shot 2021-03-18 at 12 15 04 PM" src="https://user-images.githubusercontent.com/2197515/111789192-41c80980-8897-11eb-9fc7-70b17785977b.png">
+
 `## _About the Author_`  
 `{{< author-bio "julia-elman" >}}`  
 
 <img width="889" alt="Screen Shot 2021-03-18 at 8 51 35 PM" src="https://user-images.githubusercontent.com/2197515/111789209-442a6380-8897-11eb-91e3-6c6ef7591471.png">
+
+---
