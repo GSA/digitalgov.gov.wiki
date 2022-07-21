@@ -8,26 +8,14 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 ## Communities
 
 * [Community Rules, Best Practices, and Etiquette](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette)
-  * [Membership Recruitment](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-recruitment)
-  * [Membership Engagement](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#membership-engagement)
-  * [LISTSERV Management](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#listserv-management)
-  * [Community Huddles / Meetings](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#community-huddles--meetings)
-  * [Communication Channels](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#communication-channels)
-  * [Contributors and Speakers](https://github.com/GSA/digitalgov.gov/wiki/Community-Rules,-Best-Practices,-and-Etiquette#contributors-and-speakers)
-* [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
+* [Content Calendar](https://github.com/GSA/digitalgov.gov/wiki/Content-calendar)
 * [How to Join or Leave a Current Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Join-or-Leave-a-Current-Community)
 * [How to Start a New Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community)
-  * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-1-check-our-requirements)
-  * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-2-submit-your-request)
-  * [Step 3: Setting Up the Community](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#step-3-setting-up-the-community)
-  * [Leadership Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#leadership)
-  * [Recommended Engagement Tactics](https://github.com/GSA/digitalgov.gov/wiki/How-to-Start-a-New-Community#recommended-engagement-tactics)
+* [How to Recruit Community Co-lead](https://github.com/GSA/digitalgov.gov/wiki/Recruiting-Community-Co-leads)
 * [How Digital.gov Supports Communities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
-  * [Content Creation and Event Management](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#content-creation-and-event-management)
-  * [Start-up and Re-Engagement](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#start-up-and-re-engagement)
-  * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
+* [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
-## Tips and Trainings for Community Leads
+## Tips for Community Managers: Meeting Highlights
 
 * [May 2022 Manager Meeting: Creating Inclusive Meetings and Using Self Descriptions](https://github.com/GSA/digitalgov.gov/wiki/May-2022-Manager-Meeting:-Creating-Inclusive-Meetings-and-Using-Self-descriptions)
 * [April 2022 Manager Meeting: Annual Planning Part II](https://github.com/GSA/digitalgov.gov/wiki/April-2022-Manager-Meeting)
@@ -37,14 +25,9 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 * [November 2021 Manager Meeting: Community Communication and Listserv](https://github.com/GSA/digitalgov.gov/wiki/November-Manager-Meeting:-Community-Communication-and-Listserv)
 * [October 2021 Manager Meeting: Research on Community Best Practices](https://github.com/GSA/digitalgov.gov/wiki/October-2021-Manager-Meeting:-Research-on-Community-Best-Practices)
 * [September 2021 Manager Meeting: New Event Brief](https://github.com/GSA/digitalgov.gov/wiki/September-2021-Manager-Meeting:-New-Event-Brief)
-* [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
 * [August 2021 Manager Meeting: Annual Planning](https://github.com/GSA/digitalgov.gov/wiki/August-2021-Manager-Meeting)
 * [July 2021 Manager Meeting: Improving Events](https://github.com/GSA/digitalgov.gov/wiki/July-2021-Manager-Meeting)
 * [June 2021 Manager Meeting: Event Accessibility](https://github.com/GSA/digitalgov.gov/wiki/June-2021-Manager-Meeting)
-* [How to: request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
-* [How to: run your own Huddle and Webinar](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
-* [Event best practices](https://github.com/GSA/digitalgov.gov/wiki/Event-Best-Practices)
-* [Recruit community co-leads posting](https://github.com/GSA/digitalgov.gov/wiki/Recruiting-Community-Co-leads)
 
 ## Events
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
@@ -52,6 +35,8 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 * [Our Typical Event Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
 * [Event Best Practices](https://github.com/GSA/digitalgov.gov/wiki/Event-Best-Practices)
 * [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
+* [How to request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
+* [How to run your own Huddle and Webinar](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
 
 ## Platform
 - [Tech stack](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-Platform)
@@ -66,3 +51,5 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 - [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
 - [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 - [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
+- [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
+- [Uploading Files](https://github.com/GSA/digitalgov.gov/wiki/Uploading-Files)
