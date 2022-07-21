@@ -27,19 +27,6 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
   * [Start-up and Re-Engagement](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#start-up-and-re-engagement)
   * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
 
-## Content
-
-* [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
-* [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
-* [Archiving Content](https://github.com/GSA/digitalgov.gov/wiki/Archiving-content-on-digital.gov)
-* [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
-* [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
-* [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
-* [Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
-* [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
-* [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
-* [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
-
 ## Events
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
   * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
@@ -65,3 +52,4 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
 - [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
 - [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+- [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
