@@ -48,16 +48,9 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 
 ## Events
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
-  * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
-  * [Step 2: Submit Your Request](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-2-submit-your-request)
-  * [Step 3: Schedule Your Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-3-schedule-your-event)
 * [Levels of Support](https://github.com/GSA/digitalgov.gov/wiki/Levels-of-Support)
 * [Our Typical Event Process](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process)
-  * [Event Creation](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#event-creation)
-  * [Speaker Selection](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#speaker-selection)
-  * [Content Development](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#content-development)
-  * [Pre-Event Dry-Run/Tech Check](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#pre-event-dry-runtech-check)
-  * [Post Event Actions](https://github.com/GSA/digitalgov.gov/wiki/Our-Typical-Event-Process#post-event-actions)
+* [Event Best Practices](https://github.com/GSA/digitalgov.gov/wiki/Event-Best-Practices)
 * [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
 
 ## Platform
