@@ -1,1 +1,0 @@
-Resources are meant for evergreen content that folks can come to do get a broad overview or deep-dive on a specific area of interest. 
