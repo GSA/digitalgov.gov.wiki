@@ -29,12 +29,9 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 
 ## Content
 
-* [What our readers need](https://digital.gov/about/contribute/#what-our-readers-need)
-* [Write for us](https://digital.gov/about/contribute/)
 * [Content Strategy](https://github.com/GSA/digitalgov.gov/wiki/Content-Strategy)
 * [Content Types](https://github.com/GSA/digitalgov.gov/wiki/Content-Types)
 * [Archiving Content](https://github.com/GSA/digitalgov.gov/wiki/Archiving-content-on-digital.gov)
-* [Style Guide](https://digital.gov/style-guide/)
 * [Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
 * [Editing Tools](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
