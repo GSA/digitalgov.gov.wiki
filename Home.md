@@ -27,6 +27,25 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
   * [Start-up and Re-Engagement](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#start-up-and-re-engagement)
   * [Other Support Activities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities#other-support-activities)
 
+## Tips and Trainings for Community Leads
+
+* [May 2022 Manager Meeting: Creating Inclusive Meetings and Using Self Descriptions](https://github.com/GSA/digitalgov.gov/wiki/May-2022-Manager-Meeting:-Creating-Inclusive-Meetings-and-Using-Self-descriptions)
+* [April 2022 Manager Meeting: Annual Planning Part II](https://github.com/GSA/digitalgov.gov/wiki/April-2022-Manager-Meeting)
+* [March 2022 Manager Meeting: Multilingual CoP](https://github.com/GSA/digitalgov.gov/wiki/March-2022-Manager-Meeting:-Multilingual-CoP)
+* [February 2022 Manager Meeting: CX EO](https://github.com/GSA/digitalgov.gov/wiki/February-2022-Manager-Meeting:-CX-EO)
+* [January 2022 Manager Meeting: Digital.gov Content](https://github.com/GSA/digitalgov.gov/wiki/January-2022-Manager-Meeting:-Digital.gov-Content)
+* [November 2021 Manager Meeting: Community Communication and Listserv](https://github.com/GSA/digitalgov.gov/wiki/November-Manager-Meeting:-Community-Communication-and-Listserv)
+* [October 2021 Manager Meeting: Research on Community Best Practices](https://github.com/GSA/digitalgov.gov/wiki/October-2021-Manager-Meeting:-Research-on-Community-Best-Practices)
+* [September 2021 Manager Meeting: New Event Brief](https://github.com/GSA/digitalgov.gov/wiki/September-2021-Manager-Meeting:-New-Event-Brief)
+* [Accessible Event Tips](https://github.com/GSA/digitalgov.gov/wiki/Accessible-Event-Tips)
+* [August 2021 Manager Meeting: Annual Planning](https://github.com/GSA/digitalgov.gov/wiki/August-2021-Manager-Meeting)
+* [July 2021 Manager Meeting: Improving Events](https://github.com/GSA/digitalgov.gov/wiki/July-2021-Manager-Meeting)
+* [June 2021 Manager Meeting: Event Accessibility](https://github.com/GSA/digitalgov.gov/wiki/June-2021-Manager-Meeting)
+* [How to: request a captioner](https://github.com/GSA/digitalgov.gov/wiki/Instructions-for-Requesting-a-Captioner-for-an-Event)
+* [How to: run your own Huddle and Webinar](https://github.com/GSA/digitalgov.gov/wiki/How-to:-run-your-own-Huddle-and-Webinar)
+* [Event best practices](https://github.com/GSA/digitalgov.gov/wiki/Event-Best-Practices)
+* [Recruit community co-leads posting](https://github.com/GSA/digitalgov.gov/wiki/Recruiting-Community-Co-leads)
+
 ## Events
 * [How to Request an Event](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event)
   * [Step 1: Check Our Requirements](https://github.com/GSA/digitalgov.gov/wiki/How-to-Request-an-Event#step-1-check-our-requirements)
