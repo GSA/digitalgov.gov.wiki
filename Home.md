@@ -63,6 +63,7 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 ## Platform
 - [Tech stack](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-Platform)
 - [Domains and DNS](https://github.com/GSA/digitalgov.gov/wiki/Domains-and-DNS)
+- [GitHub: Getting Started](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
 - [APIs](https://github.com/GSA/digitalgov.gov/wiki/APIs)
 - [Repository Management](https://github.com/GSA/digitalgov.gov/wiki/Repository-Management)
 - [Release Management](https://github.com/GSA/digitalgov.gov/wiki/Release-Management)
