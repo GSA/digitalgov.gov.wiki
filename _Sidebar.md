@@ -35,11 +35,3 @@
 
 ### How we work
 * [How we work together](https://github.com/GSA/digitalgov.gov/wiki/How-we-work-together)
-
----
-
-### GitHub Basics 
-- [GitHub: Getting Started »](https://github.com/GSA/digitalgov.gov/wiki/Getting-Started-with-GitHub)
-- [Working with Markdown](https://github.com/GSA/digitalgov.gov/wiki/Markdown-Tips)
-- [Content Formatting Tips](https://github.com/GSA/digitalgov.gov/wiki/Formatting-Tips)
-- [Tools we use](https://github.com/GSA/digitalgov.gov/wiki/Tools-for-Editing-GitHub-files-and-Markdown)
