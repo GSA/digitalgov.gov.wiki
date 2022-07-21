@@ -37,7 +37,6 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 * [Publishing in GitHub](https://github.com/GSA/digitalgov.gov/wiki/Publishing-Basics)
 * [Images](https://github.com/GSA/digitalgov.gov/wiki/Adding-Images)
 * [Redirects](https://github.com/GSA/digitalgov.gov/wiki/Redirects)
-* [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 * [Creating screenshots](https://github.com/GSA/digitalgov.gov/wiki/Creating-and-Publishing-Screenshots-of-the-Internet)
 * [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
 
@@ -65,4 +64,4 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 - [Digital.gov product evolution map](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-product-evolution-map)
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
 - [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
-- [Terminal (linux) command cheat sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+- [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
