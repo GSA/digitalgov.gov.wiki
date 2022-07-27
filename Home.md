@@ -1,7 +1,7 @@
 
 <h1><img src="https://digital.gov/img/digitalgov-logo.svg" width="225px" align="top" alt="Digital.gov Logo"> Wiki</h1>
 
-This is the wiki for the [digital.gov](https://digital.gov/). It provides information for community managers. 
+This is the wiki for [digital.gov](https://digital.gov/). It provides information for community managers. 
 
 ---
 
