@@ -1,7 +1,7 @@
 
 <h1><img src="https://digital.gov/img/digitalgov-logo.svg" width="225px" align="top" alt="Digital.gov Logo"> Wiki</h1>
 
-This is the wiki for the [digital.gov](https://digital.gov/) team. 
+This is the wiki for the [digital.gov](https://digital.gov/). It provides information for community managers. 
 
 ---
 
@@ -15,7 +15,7 @@ This is the wiki for the [digital.gov](https://digital.gov/) team.
 * [How Digital.gov Supports Communities](https://github.com/GSA/digitalgov.gov/wiki/How-Digital.gov-Supports-Communities)
 * [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
-## Tips for Community Managers: Meeting Highlights
+## Community Manager Meeting Highlights
 
 * [May 2022 Manager Meeting: Creating Inclusive Meetings and Using Self Descriptions](https://github.com/GSA/digitalgov.gov/wiki/May-2022-Manager-Meeting:-Creating-Inclusive-Meetings-and-Using-Self-descriptions)
 * [April 2022 Manager Meeting: Annual Planning Part II](https://github.com/GSA/digitalgov.gov/wiki/April-2022-Manager-Meeting)
