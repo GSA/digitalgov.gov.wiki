@@ -1,5 +1,5 @@
 ## Event Creation
-Once the event has been approved by Digital.gov, we will need the event host to complete our [Event Copy Template](https://docs.google.com/document/d/13IfzmwIErBc1egunQR9El6grSIaaxkoPFay6by6GZPY/edit) to begin the planning process. The Event Copy Template serves as a template for both the [Digital.gov event](https://digital.gov/events/) and registration pages. This is a collaborative document that is completed by both the event host and the Digital.gov team. The final language will be reviewed, edited, and approved by the Digital.gov team.
+Once the event has been approved by Digital.gov, we will need the event host to complete our event copy template to begin the planning process. The Event Copy Template serves as a template for both the [Digital.gov event](https://digital.gov/events/) and registration pages. This is a collaborative document that is completed by both the event host and the Digital.gov team. The final language will be reviewed, edited, and approved by the Digital.gov team.
 
 After the Event Copy Template has been completed, Digital.gov will do the following for all event types:
 * Confirm if the event is virtual, hybrid or an in-person event.
