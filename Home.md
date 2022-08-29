@@ -17,6 +17,7 @@ This is the wiki for [digital.gov](https://digital.gov/). It provides informatio
 
 ## Community Manager Meeting Highlights
 
+* [August 2022 Manager Meeting: Community Organizing and Engagement](https://github.com/GSA/digitalgov.gov/wiki/August-2022-Community-Manager-Meeting:-Engaging-and-Organizing-Communities)
 * [July 2022 Manager Meeting: Return on Investment (ROI)](https://github.com/GSA/digitalgov.gov/wiki/July-2022-Manager-Meeting:-Return-on-Investment-(ROI))
 * [May 2022 Manager Meeting: Creating Inclusive Meetings and Using Self Descriptions](https://github.com/GSA/digitalgov.gov/wiki/May-2022-Manager-Meeting:-Creating-Inclusive-Meetings-and-Using-Self-descriptions)
 * [April 2022 Manager Meeting: Annual Planning Part II](https://github.com/GSA/digitalgov.gov/wiki/April-2022-Manager-Meeting)
