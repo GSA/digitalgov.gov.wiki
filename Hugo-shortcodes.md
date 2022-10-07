@@ -78,13 +78,20 @@ Note —
 `{{< /note >}}`
 
 A note can also include a button:
-`{{< note butoon-text="submit">}}`
+`{{< note button-text="submit">}}`
 `text goes here...`
 `{{< /note >}}`
+
+And has several subtypes with their own icons.
 
 Activity —
 `{{< note "activity" >}}`
 `Activity text goes here...`
+`{{< /note >}}`
+
+Action —
+`{{< note "action" >}}`
+`action text goes here...`
 `{{< /note >}}`
 
 Alert —
