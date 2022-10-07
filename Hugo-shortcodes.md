@@ -91,7 +91,7 @@ Activity —
 
 Action —
 `{{< note "action" >}}`
-`action text goes here...`
+`Action text goes here...`
 `{{< /note >}}`
 
 Alert —
