@@ -61,7 +61,10 @@ Use standard markdown: `[LINK_TEXT](LINK_URL)`
 - example: `{{< legacy-file "2014/07/metadata-in-drupal-epa.pdf" >}}`
 
 #### Accordion
-- `{{< accordion kicker="Last update" title="April 1, 2020" icon="fas fa-copy" >}}  
+
+For the accordion shortcode, use [USWDS icons](https://designsystem.digital.gov/components/icon/) to pass in the name of the icon. You must use the name of the icon from the list otherwise it will not display.
+
+- `{{< accordion kicker="Last update" title="April 1, 2020" icon="unfold_more" >}}  
 inner text of what you want to collapse
 {{< /accordion >}}`
 ![accordion expanded](https://user-images.githubusercontent.com/2197515/79498084-c14db880-7ff6-11ea-8be2-c591867c18a0.png)
