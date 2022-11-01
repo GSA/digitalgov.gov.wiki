@@ -16,6 +16,7 @@ This is the wiki for [digital.gov](https://digital.gov/). It provides informatio
 * [Other Considerations](https://github.com/GSA/digitalgov.gov/wiki/Other-Considerations)
 
 ## Community Manager Meeting Highlights
+* [October 2022 Editorial Calendar and Quiz Bowl](https://github.com/GSA/digitalgov.gov/wiki/October-2022-Editorial-Calendar-and-Quiz-Bowl)
 * [September 2022 Successes and Challenges of FY22 and Ideas for FY23](https://github.com/GSA/digitalgov.gov/wiki/September-2022-Community-Managers-Meeting:-Successes-and-Challenges-of-FY22-and-Ideas-for-FY23)
 * [August 2022 Manager Meeting: Community Organizing and Engagement](https://github.com/GSA/digitalgov.gov/wiki/August-2022-Community-Manager-Meeting:-Organizing-and-Engaging-Communities)
 * [July 2022 Manager Meeting: Return on Investment (ROI)](https://github.com/GSA/digitalgov.gov/wiki/July-2022-Manager-Meeting:-Return-on-Investment-(ROI))
