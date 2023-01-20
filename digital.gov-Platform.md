@@ -35,9 +35,9 @@ The repositories below are all used to maintain [digital.gov:](https://digital.g
 ### Technologies used to build digital.gov
 - [Hugo](https://gohugo.io/documentation/) - The primary site engine that builds digital.gov code and content.
 - [Front Matter](https://gohugo.io/content-management/front-matter#readout) - The top of each page/post includes keywords within `---` tags. This is meta data that helps Hugo build the site, but you can also use it to pass custom variables.
-- [U.S. Web Design System v 2.0](https://v2.designsystem.digital.gov) - the design system used in digital.gov.
+- [U.S. Web Design System v3.0](https://designsystem.digital.gov) - the design system used in digital.gov.
 - [Gulp](https://gulpjs.com/) - the asset pipeline.
-- GitHub Actions
-- CircleCI
-- Federalist
-- AWS
+- [GitHub Actions](https://github.com/features/actions)
+- [CircleCI](https://circleci.com/)
+- [Cloud.gov](https://cloud.gov/)
+- [AWS](https://aws.amazon.com/)
