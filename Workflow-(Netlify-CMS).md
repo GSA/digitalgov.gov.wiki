@@ -1,5 +1,5 @@
 # Workflow (Netlify CMS)
-Content on digital.gov can be added/edited in a visual editor using the digital.gov [Workflow tool](https://digital.gov/workflow/). This is built as an implementation of Netlify CMS with authentication managed by Federalist.
+Content on digital.gov can be added/edited in a visual editor using the digital.gov [Workflow tool](https://digital.gov/workflow/). This is built as an implementation of Netlify CMS with authentication managed by [Cloud.gov](https://cloud.gov/).
 
 ## About
 Netlify CMS is an open source content management system used by digital.gov to provide editors with a friendly UI and intuitive workflow.
