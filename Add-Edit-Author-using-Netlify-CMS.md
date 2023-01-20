@@ -1,4 +1,4 @@
-Update author page in workflow:
+Update author page in [digital.gov/workflow](https://digital.gov/workflow):
 * Navigate to digital.gov/workflow
 * Authenticate with GitHub
 
