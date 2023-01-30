@@ -51,7 +51,6 @@ This is the wiki for [digital.gov](https://digital.gov/). It provides informatio
 - [Hugo shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 - [Digital.gov product evolution map](https://github.com/GSA/digitalgov.gov/wiki/digital.gov-product-evolution-map)
 - [Federalist Previews](https://github.com/GSA/digitalgov.gov/wiki/Federalist-preview-links)
-- [Google Tag Manager](https://github.com/GSA/digitalgov.gov/wiki/Google-Tag-Manager)
 - [Common Shortcodes](https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 - [Workflow (Netlify CMS)](https://github.com/GSA/digitalgov.gov/wiki/Workflow-(Netlify-CMS))
 - [Style Guide](https://github.com/GSA/digitalgov.gov/wiki/Style-guide)
