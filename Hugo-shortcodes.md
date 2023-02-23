@@ -60,6 +60,18 @@ Use standard markdown: `[LINK_TEXT](LINK_URL)`
 - `{{< legacy-file "FILE_PATH" >}}`
 - example: `{{< legacy-file "2014/07/metadata-in-drupal-epa.pdf" >}}`
 
+#### iFrame Embed
+
+Embed an `iframe` from C-SPAN into the document. Provide the `src` url and `title` attributes.
+
+```
+{{< cspan-iframe src="https://www.c-span.org/video/standalone/?512480-1/confirmation-hearing-gsa-administration-intelligence-agencies-nominees" title="Confirmation Hearing for GSA Administration and Intelligence Agencies Nominees" >}}
+```
+
+<img width="1085" alt="iframe-shortcode-screenshot" src="https://user-images.githubusercontent.com/104778659/220999060-72042bd1-825a-4cca-8fc1-9d3697cac4c0.png">
+
+
+
 #### Accordion
 
 For the accordion shortcode, use [USWDS icons](https://designsystem.digital.gov/components/icon/) to pass in the name of the icon. You must use the name of the icon from the list otherwise it will not display.
