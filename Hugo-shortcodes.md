@@ -187,11 +187,11 @@ The component does not include a heading such as 'About the Author' or 'About th
 
 Use a checklist for creating a list of checkbox items that is not a web based checklist but for print.
  
-1. Use the {{ < checklist >}} shortcode when you want to have a printable checklist
-2. Use an H2 (**) before the {{ < checklist >}}, the {{ < checklist >}} will generate a top gray border 
-3. Nest {{< checkbox >}} shortcodes within the {{< checklist >}} to create a list of checkbox items
-4. Use {{< checkbox-sublist-item >}} will create a bullet point sublist item
-5. Follow the same nesting structure as below, don't indent {{< checkbox-sublist-item >}} in the {{< checkbox-sublist >}} shortcode, else it will break
+1. Use the `{{ < checklist >}}` shortcode when you want to have a printable checklist
+2. Use an H2 (**) before the `{{ < checklist >}}`, the `{{ < checklist >}}` will generate a top gray border 
+3. Nest `{{< checkbox >}}` shortcodes within the `{{< checklist >}}` to create a list of checkbox items
+4. Use `{{< checkbox-sublist-item >}}` will create a bullet point sublist item
+5. Follow the same nesting structure as below, don't indent `{{< checkbox-sublist-item >}}` in the `{{< checkbox-sublist >}}` shortcode, else it will break
 
 ```
   ## Header goes here
@@ -215,4 +215,34 @@ Use a checklist for creating a list of checkbox items that is not a web based ch
   {{< /checklist >}}
   
 ```
+
+#### Do-Don't Table
+
+When needing to provide a list of do's and don't, use the **do-dont-table**:
+
+<img width="767" alt="Screen Shot 2023-03-21 at 9 19 25 AM" src="https://user-images.githubusercontent.com/104778659/226618155-25c7a3a0-f81e-44c4-89a5-85c175583b05.png">
+
+
+When setting up a **do-dont-table**, you need to make sure you have the correct formatting.
+
+1. Start with a a **do-dont-table** then nest **do-dont-row**
+2. It is best practice to provide a caption which describes the table contents, should be provided.
+3. `{{ do-row }}` & `{{ dont-row }}` short codes need to be paired or else the row will not render
+4. Place text, markdown and shortcodes between the `{{ do-row }}` & `{{ dont-row }}` short codes
+5. Make sure to close them with `{{< /do-row >}}` & `{{< /dont-row >}}`
+
+```
+{{< do-dont-table caption="This is a table" >}}
+  {{< do-row >}} [Multilingual](https://digital.gov/communities/multilingual/) {{< /do-row >}}
+  {{< dont-row >}} Don't follow these bad practices{{< /dont-row >}}
+
+  {{< do-row >}} open &#34;the door&#34; for those who need a hand {{< /do-row >}}
+  {{< dont-row >}} Don't follow these bad practices {{< /dont-row >}}
+
+  {{< do-row >}} read `the directions` before using {{< /do-row >}}
+  {{< dont-row >}}forget {{< highlight >}}to wash your hands{{< /highlight >}} for 20 seconds{{< /dont-row >}}
+
+{{< /do-dont-table >}}
+```
+
 ---
