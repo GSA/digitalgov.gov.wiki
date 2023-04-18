@@ -225,23 +225,32 @@ When needing to provide a list of do's and don't, use the **do-dont-table**:
 
 When setting up a **do-dont-table**, you need to make sure you have the correct formatting.
 
-1. Start with a a **do-dont-table** then nest **do-dont-row**
-2. It is best practice to provide a caption which describes the table contents, should be provided.
-3. `{{ do-row }}` & `{{ dont-row }}` short codes need to be paired or else the row will not render
-4. Place text, markdown and shortcodes between the `{{ do-row }}` & `{{ dont-row }}` short codes
-5. Make sure to close them with `{{< /do-row >}}` & `{{< /dont-row >}}`
+  1. Start with a a **do-dont-table**
+  2. Add a caption to **do-dont-table** that describes the table contents
+  3. Create an opening and closing {{< row >}}
+  4. Nest **do-row** and **dont-row** inside
+  5. Place text, markdown and shortcodes between the {{ do-row }} & {{ dont-row }}
 
 ```
 {{< do-dont-table caption="This is a table" >}}
-  {{< do-row >}} [Multilingual](https://digital.gov/communities/multilingual/) {{< /do-row >}}
-  {{< dont-row >}} Don't follow these bad practices{{< /dont-row >}}
+  {{< row >}}
+    {{< do-row >}} [Multilingual](https://digital.gov/communities/multilingual/)
+    {{< /do-row >}}
+    {{< dont-row >}} Don't follow these bad
+    practices{{< /dont-row >}}
+  {{< /row >}}
 
-  {{< do-row >}} open &#34;the door&#34; for those who need a hand {{< /do-row >}}
-  {{< dont-row >}} Don't follow these bad practices {{< /dont-row >}}
+  {{< row >}}
+    {{< do-row >}} open &#34;the door&#34; for those who need a hand{{< /do-row >}}
+    {{< dont-row >}} Don't follow these bad practices{{< /dont-row >}}
+  {{< /row >}}
 
-  {{< do-row >}} read `the directions` before using {{< /do-row >}}
-  {{< dont-row >}}forget {{< highlight >}}to wash your hands{{< /highlight >}} for 20 seconds{{< /dont-row >}}
-
+  {{< row >}}
+    {{< do-row >}} read `the directions` before using{{< /do-row >}}
+    {{< dont-row >}}
+      forget {{< highlight >}}to wash your hands{{< /highlight >}} for 20 seconds
+    {{< /dont-row >}}
+  {{< /row >}}
 {{< /do-dont-table >}}
 ```
 
