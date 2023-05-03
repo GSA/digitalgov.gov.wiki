@@ -81,6 +81,40 @@ inner text of what you want to collapse
 {{< /accordion >}}`
 ![accordion expanded](https://user-images.githubusercontent.com/2197515/79498084-c14db880-7ff6-11ea-8be2-c591867c18a0.png)
 
+
+#### Card Policy
+
+For an example of card policy shortcode, see https://digital.gov/resources/21st-century-integrated-digital-experience-act/ that uses `card-policy`.
+
+Shortcode for linking to legislation excerpts.
+
+![](./card-policy.png)
+
+- kicker
+- title
+- link to pdf at bottom of shortcode
+
+resources/21st-century-integrated-digital-experience-act.md
+**Line 59**
+
+```
+{{< card-policy src="https://www.congress.gov/115/plaws/publ336/PLAW-115publ336.pdf" kicker="Law" title="**P.L. 115-336**: 21st Century Integrated Digital Experience Act" >}}
+
+To improve executive agency digital services, and for other purposes.
+
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+
+**SECTION 1. SHORT TITLE.**
+
+This Act may be cited as the 21st Century Integrated Digital
+Experience Act or the 21st Century IDEA.
+
+{{ </card-policy >}}
+```
+
+
+
+
 #### Button
 - Ex. `{{< button href="https://usdigitalregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}`
 
