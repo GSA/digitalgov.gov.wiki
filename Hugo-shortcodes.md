@@ -81,8 +81,8 @@ inner text of what you want to collapse
 {{< /accordion >}}`
 ![accordion expanded](https://user-images.githubusercontent.com/2197515/79498084-c14db880-7ff6-11ea-8be2-c591867c18a0.png)
 
-
 #### Card Policy
+![image](https://user-images.githubusercontent.com/96838068/235963188-2b1a17d6-df6c-4314-9c11-4f814c057031.png)
 
 For an example of card policy shortcode, see https://digital.gov/resources/21st-century-integrated-digital-experience-act/ that uses `card-policy`.
 
