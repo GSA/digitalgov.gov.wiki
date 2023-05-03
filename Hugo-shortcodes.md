@@ -89,7 +89,6 @@ For an example of card policy shortcode, see https://digital.gov/resources/21st-
 Shortcode for linking to legislation excerpts.
 
 ![](./card-policy.png)
-
 - kicker
 - title
 - link to pdf at bottom of shortcode
