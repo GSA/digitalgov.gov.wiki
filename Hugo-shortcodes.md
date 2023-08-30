@@ -287,4 +287,60 @@ When setting up a **do-dont-table**, you need to make sure you have the correct 
 {{< /do-dont-table >}}
 ```
 
+
+#### Box with Border Outline
+
+Displays a blue ring around a piece of content in order to highlight it.
+Can accept nested text based shortcodes like note and box.
+`img` shortcodes will not render, do not use within ring shortcode.
+
+<img width="1007" alt="Screen Shot 2023-08-30 at 3 31 32 PM" src="https://github.com/GSA/digitalgov.gov/assets/104778659/97e2775d-e6ec-4a75-9db1-38fabcacc88f">
+
+
+Shortcode example:
+```
+{{< ring title="Case in point">}}
+  This is a ring shortcode
+{{< /ring >}}
+```
+
+Nested shortcode example:
+
+```
+{{< ring title="Nested text only shortcodes" >}}
+  {{< note "plain" >}}
+  **Note Goes Here** More note content goes into here
+  {{< /note >}}
+{{< /ring >}}
+```
+
+
+#### Featured Resource
+
+Featured rounded box that displays a guide kicker, title, summary, and image and links to a resource.
+
+<img width="996" alt="Screen Shot 2023-08-30 at 3 35 46 PM" src="https://github.com/GSA/digitalgov.gov/assets/104778659/7d1253a6-9b92-41ca-8dc6-80afdcfe01ed">
+
+Shortcode example:
+```
+{{< featured-resource resourcePath = "/guides/dap/" kicker = "kicker to display">}}
+{{< featured-resource resourcePath = "/resources/an-introduction-to-plain-language/" kicker = "Plain Language">}}
+```
+
+`resourcePath` is a relative `hugo` path to a resource, guide or other page.
+
+`primary_image` field is used to populate an image if the front matter field exists.
+
+
+#### Flexible Image
+
+Displays an image with a setting to show the image at `400px` width if set to `small="true"`, otherwise display image as full size.
+
+Shortcode example:
+```
+{{< img-flexible src=hcd-design-operations-8 small="true" >}}
+```
+
+
+
 ---
