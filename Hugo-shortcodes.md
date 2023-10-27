@@ -174,6 +174,13 @@ When using an img-right with a note, the code should be on the same line to rend
 <img width="552" alt="Screen Shot 2022-07-14 at 3 28 54 PM" src="https://user-images.githubusercontent.com/19961574/179068209-47f5a002-ebd4-46cb-894a-807d522cf7ae.png">
 
 
+#### Asset Static (AWS hosted pdf, docs, excel files)
+
+After uploading a static file on workflow, the file will be hosted on **AWS**. This short code will prepend the **AWS** path to the file.
+Use `button` for external hosted files.
+
+{{< asset-static file="Management1-Panel-Remote-Teams.pdf" label="Read the transcript (PDF, 58 KB, 7 pages)" >}}
+
 
 #### Box
 
