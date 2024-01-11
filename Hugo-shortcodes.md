@@ -118,7 +118,7 @@ Experience Act or the 21st Century IDEA.
 - Ex. `{{< button href="https://usdigitalregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}`
 
 #### Note
-Note Shortcode — the following are all the iterations of the "note" shortcode and how to use them.
+[Note Shortcode — the following are all the iterations of the "note" shortcode and how to use them.
 
 Note —
 `{{< note >}}`
@@ -153,6 +153,7 @@ Comment —
 
 `additional text goes here...`
 `{{< /note >}}`
+(https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
 
 When using an img-right with a note, the code should be on the same line to render properly.
 
