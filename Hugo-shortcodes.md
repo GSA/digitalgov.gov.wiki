@@ -118,7 +118,7 @@ Experience Act or the 21st Century IDEA.
 - Ex. `{{< button href="https://usdigitalregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}`
 
 #### Note
-[Note Shortcode — the following are all the iterations of the "note" shortcode and how to use them.
+The following are all the iterations of the "note" shortcode and how to use them.
 
 Note —
 `{{< note >}}`
