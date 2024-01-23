@@ -198,7 +198,7 @@ Disclaimer:
 When using an img-right with a note, the code should be on the same line to render properly.
 
 ```
-{{< note "comment" >}}{{< img-right src="anil-chaudry-veterans-day-2021-600" >}}
+{{< note variant="comment" >}}{{< img-right src="anil-chaudry-veterans-day-2021-600" >}}
 ```
 
 #### Card Quote
