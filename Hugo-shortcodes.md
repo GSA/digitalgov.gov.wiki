@@ -117,47 +117,89 @@ Experience Act or the 21st Century IDEA.
 #### Button
 - Ex. `{{< button href="https://usdigitalregistry.digitalgov.gov/admin" text="Register and Manage Accounts" >}}`
 
-#### Note
-The following are all the iterations of the "note" shortcode and how to use them.
+### Note
 
-Note —
-`{{< note >}}`
-`text goes here...`
-`{{< /note >}}`
+The Note Short code is intended to help contributors apply callouts and highlight important information quickly and easily. 
 
-A note can also include a button:
-`{{< note button-text="submit">}}`
-`text goes here...`
-`{{< /note >}}`
+Note:
+```
+{{< note variant="note" >}}
+  text goes here... 
+{{< /note >}}
+```
 
-And has several subtypes with their own icons.
+- There is also a default that will fallback to the base note format
+```
+{{< note >}} 
+  text goes here... 
+{{< /note >}}
+```
 
-Activity —
-`{{< note "activity" >}}`
-`Activity text goes here...`
-`{{< /note >}}`
+The following are all the variants of the "note" short code and how to use them.
 
-Action —
-`{{< note "action" >}}`
-`Action text goes here...`
-`{{< /note >}}`
+A note can also include a button: 
+```
+{{< note button-text="submit">}}
+  text goes here...
+{{< /note >}}
+```
 
-Alert —
-`{{< note "alert" >}}`
-`Alert text goes here...`
-`{{< /note >}}`
+And has several variants with their own icons.
 
-Comment —
-`{{< note "comment" >}}`
-`> Comment goes here as a blockquote`
+Activity:
+```
+{{< note variant="activity" >}}
+  Activity text goes here... 
+{{< /note >}}
+```
 
-`additional text goes here...`
-`{{< /note >}}`
-(https://github.com/GSA/digitalgov.gov/wiki/Hugo-shortcodes)
+Action:
+```
+{{< note variant="action" >}}
+  Action text goes here... 
+{{< /note >}}
+```
+
+Alert:
+```
+{{< note variant="alert" >}} 
+  Alert text goes here...
+{{< /note >}}
+```
+
+Comment:
+```
+{{< note variant="comment" >}} > Comment goes here as a blockquote
+ additional text goes here...
+{{< /note >}}
+```
+
+Video:
+```
+{{< note variant="video" >}}
+  Video text goes here...
+{{< /note >}}
+```
+
+Join:
+```
+{{< note variant="join" >}}
+  Join text goes here... 
+{{< /note >}}
+```
+
+Disclaimer: 
+```
+{{< note variant="disclaimer" >}}{{< /note >}}
+```
+
+- Please know that Disclaimer is set with default text and you will need to add the closing tag and should not add any text for this Note Variant.
 
 When using an img-right with a note, the code should be on the same line to render properly.
 
-`{{< note "comment" >}}{{< img-right src="anil-chaudry-veterans-day-2021-600" >}}`
+```
+{{< note "comment" >}}{{< img-right src="anil-chaudry-veterans-day-2021-600" >}}
+```
 
 #### Card Quote
 - Ex. 
