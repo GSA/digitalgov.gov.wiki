@@ -121,6 +121,20 @@ Experience Act or the 21st Century IDEA.
 
 The Note Short code is intended to help contributors apply callouts and highlight important information quickly and easily. 
 
+
+| note variant | icon | usage |
+| ---- | ---- | ---- |
+| default | notifications |  |
+| activity | assessment |  |
+| action | campaign |  |
+| alert | report |  |
+| comment | comment |  |
+| video | fast_forward |  |
+| join | groups |  |
+| disclaimer | info |  |
+
+
+
 Note:
 ```
 {{< note variant="note" >}}
