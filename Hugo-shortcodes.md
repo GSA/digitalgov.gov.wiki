@@ -119,7 +119,7 @@ Experience Act or the 21st Century IDEA.
 
 ### Note
 
-The Note Short code is intended to help contributors apply callouts and highlight important information quickly and easily. 
+The Note Short code is intended to help contributors apply call-outs and highlight important information quickly and easily. 
 
 
 | note variant | icon | usage |
@@ -142,7 +142,7 @@ Note:
 {{< /note >}}
 ```
 
-- There is also a default that will fallback to the base note format
+- There is also a default that will fall back to the base note format
 ```
 {{< note >}} 
   text goes here... 
