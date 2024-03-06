@@ -50,7 +50,7 @@ Use standard markdown: `[LINK_TEXT](LINK_URL)`
 
 #### Legacy image
 - `{{< legacy-img src="IMAGE_PATH" alt="ALT_TEXT" >}}`
-- example: `{{< legacy-img src="/2015/09/600-x-147-howto-icons-left-text.jpg" alt="Icons from FCPCCS toolkit" >}}`
+- example: `{{< legacy-img src="2015/09/600-x-147-howto-icons-left-text.jpg" alt="Icons from FCPCCS toolkit" >}}`
 
 #### Legacy image right
 - `{{< legacy-img-right src="IMAGE_PATH" alt="ALT_TEXT" >}}`
