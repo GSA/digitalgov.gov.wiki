@@ -528,7 +528,7 @@ Displays an image with a setting to show the image at `400px` width if set to `s
 
 Shortcode example:
 ```
-{{< img-flexible src=hcd-design-operations-8 small="true" >}}
+{{< img-flexible src="hcd-design-operations-8" small="true" >}}
 ```
 
 ---
