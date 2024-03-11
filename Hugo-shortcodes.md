@@ -1,4 +1,8 @@
+> [!IMPORTANT]  
+> When using relative links (_i.e. internal links_) don't include a leading `/` at the start of the url.
+
 ### Hugo Shortcodes vs. Partials
+
 Shortcodes are for displaying content on a page and can be dropped in on any page as needed.
 Partials are for displaying content in a template and would show up on every instance of that page.
 
@@ -11,6 +15,7 @@ Shortcodes are for use in content. Partials are for use in templates.
 [See Hugo's built-in shortcodes](https://gohugo.io/content-management/shortcodes/)
 
 ### Digital.gov shortcodes
+
 #### Images
 `{{< img src="UID" alt="ALT_TEXT" >}}`
 - example: `{{< img src="peace-corps-customer-satisfaction" alt="A bar graph showing User Satisfaction: Task Completion vs. Content Comprehension" >}}`
@@ -387,8 +392,8 @@ Featured rounded box that displays a guide kicker, title, summary, and image and
 
 Shortcode example:
 ```
-{{< featured-resource resourcePath = "/guides/dap/" kicker = "kicker to display">}}
-{{< featured-resource resourcePath = "/resources/an-introduction-to-plain-language/" kicker = "Plain Language">}}
+{{< featured-resource resourcePath="guides/dap/" kicker ="kicker to display">}}
+{{< featured-resource resourcePath="resources/an-introduction-to-plain-language/" kicker="Plain Language">}}
 ```
 
 `resourcePath` is a relative `hugo` path to a resource, guide or other page.
