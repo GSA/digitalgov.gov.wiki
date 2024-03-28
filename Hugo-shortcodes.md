@@ -37,6 +37,25 @@ Example:
 {{< img-right src="peace-corps-customer-satisfaction" alt="A bar graph showing User Satisfaction: Task Completion vs. Content Comprehension" >}}
 ```
 
+Best Practice:
+Shortcode should be added above content blocks to ensure no alignment errors occur.
+
+**Correct use**
+```
+{{< img-right src="image-src-goes-here" >}}
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+```
+**Compared to**
+```
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+
+{{< img-right src="image-src-goes-here" >}}
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. ```
+```
+
 #### Facebook video
 
 ```
