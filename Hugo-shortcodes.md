@@ -527,19 +527,64 @@ Nested shortcode example:
 
 #### Featured Resource
 
-Featured rounded box that displays a guide kicker, title, summary, and image and links to a resource.
+Featured rounded box that displays a guide kicker, title, summary, and image and links to an internal or external resource.
 
 <img width="996" alt="Screen Shot 2023-08-30 at 3 35 46 PM" src="https://github.com/GSA/digitalgov.gov/assets/104778659/7d1253a6-9b92-41ca-8dc6-80afdcfe01ed">
 
-Shortcode example:
+Internal link shortcode example:
 ```
-{{< featured-resource resourcePath="guides/dap/" kicker ="kicker to display">}}
-{{< featured-resource resourcePath="resources/an-introduction-to-plain-language/" kicker="Plain Language">}}
+{{< featured-resource link="guides/dap/" kicker ="kicker to display">}}
+{{< featured-resource link="resources/an-introduction-to-plain-language/" kicker="Plain Language">}}
 ```
 
-`resourcePath` is a relative `hugo` path to a resource, guide or other page.
+`link` is a relative `hugo` path to a resource, guide or other page.
 
 `primary_image` field is used to populate an image if the front matter field exists.
+
+
+External link shortcode example:
+```
+{{< featured-resource link = "https://www.ai.gov" kicker = "Visit ai.gov" title = "Check out ai.gov" summary = "ai.gov is the go to reference for all artificial intelligence in the federal government" >}}
+```
+
+
+**Topics pages**
+
+Set these fields in the front matter of a topic page to display a featured resource component.
+
+
+Internal resource:
+```
+featured_resources:
+  resources:
+  - link: "/an-introduction-to-accessibility"
+```
+
+External resource:
+```
+featured_resources:
+  resources:
+  - link: "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2010/m10-23.pdf"
+    title: "External website title goes here"
+    summary: "Short summary goes here for the reader to understand the nature of the external content."
+    kicker: "Custom kicker"
+```
+
+Multiple sources:
+```
+featured_resources:
+  resources:
+  - link: "/guides/dap"
+  - link: "http://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2010/m10-23.pdf"
+    title: "External website title goes here"
+    summary: "Short summary goes here for the reader to understand the nature of the external content."
+    kicker: "Custom kicker"
+  - link: "http://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2010/m10-23.pdf"
+    title: "External website title goes here"
+    summary: "Short summary goes here for the reader to understand the nature of the external content."
+    kicker: "Custom kicker"
+```
+
 
 #### Flexible Image
 
