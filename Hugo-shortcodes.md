@@ -71,13 +71,13 @@ Example:
 #### YouTube embed
 
 ```
-{{< youtube EMBED_STRING >}}
+{{< youtube id="EMBED_STRING" title="TITLE" >}}
 ```
 
 
 Example: 
 ```
-{{< youtube iLD4Bu6I2I8 >}}
+{{< youtube id="vOPO2a33Bak" title="Beginner's guide: Getting started with ATOs" >}}
 ```
 
 #### Instagram
