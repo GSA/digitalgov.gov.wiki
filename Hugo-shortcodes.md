@@ -56,6 +56,37 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 ```
 
+#### Flexible Image
+
+Displays an image with a setting to show the image at `400px` width if set to `small="true"`, otherwise display image as full size.
+
+Shortcode example:
+```
+{{< img-flexible src="hcd-design-operations-8" small="true" >}}
+```
+
+#### Legacy image
+
+```
+{{< legacy-img src="IMAGE_PATH" alt="ALT_TEXT" >}}
+```
+
+Example: 
+```
+{{< legacy-img src="2015/09/600-x-147-howto-icons-left-text.jpg" alt="Icons from FCPCCS toolkit" >}}
+```
+
+#### Legacy image right
+
+```
+{{< legacy-img-right src="IMAGE_PATH" alt="ALT_TEXT" >}}
+```
+
+```
+{{< legacy-img-right src="2016/07/250-x-444-FEMA-app-Heat-Advisory-pg-1-for-Washington-DC-area-July-25th-2016.jpg" alt="Screen capture of the FEMA app's Heat Advisory for the Washington, DC area on July 25, 2016." >}}
+```
+
+
 #### Facebook video
 
 ```
@@ -131,33 +162,13 @@ This is useful if the linked file is a generated file (like an author page) with
 ```
 
 
-
 #### External link
 
 _No shortcode required_
 
 Use standard markdown: `[LINK_TEXT](LINK_URL)`
 
-#### Legacy image
 
-```
-{{< legacy-img src="IMAGE_PATH" alt="ALT_TEXT" >}}
-```
-
-Example: 
-```
-{{< legacy-img src="2015/09/600-x-147-howto-icons-left-text.jpg" alt="Icons from FCPCCS toolkit" >}}
-```
-
-#### Legacy image right
-
-```
-{{< legacy-img-right src="IMAGE_PATH" alt="ALT_TEXT" >}}
-```
-
-```
-{{< legacy-img-right src="2016/07/250-x-444-FEMA-app-Heat-Advisory-pg-1-for-Washington-DC-area-July-25th-2016.jpg" alt="Screen capture of the FEMA app's Heat Advisory for the Washington, DC area on July 25, 2016." >}}
-```
 
 #### Legacy file
 
@@ -585,14 +596,5 @@ featured_resources:
     kicker: "Custom kicker"
 ```
 
-
-#### Flexible Image
-
-Displays an image with a setting to show the image at `400px` width if set to `small="true"`, otherwise display image as full size.
-
-Shortcode example:
-```
-{{< img-flexible src="hcd-design-operations-8" small="true" >}}
-```
 
 ---
