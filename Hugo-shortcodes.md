@@ -17,16 +17,41 @@ Shortcodes are for use in content. Partials are for use in templates.
 
 #### Images
 
+Displays an image at 800 or 1200 width with optional metadata.
+
+
+| field  | values              | function                                                   |
+| ------ | ------------------- | ---------------------------------------------------------- |
+| align  | left, center, right | set the alignment for the image                            |
+| inline | true                | allows multiple images on the same line next to each other |
+
+
 ```
 {{< img src="UID" alt="ALT_TEXT" >}}
 ```
 
 Example:
+
 ```
 {{< img src="peace-corps-customer-satisfaction" alt="A bar graph showing User Satisfaction: Task Completion vs. Content Comprehension" >}}
 ```
 
+Set a right aligned image:
+
+```
+{{< img src="image-1" align="right" alt="UX Summit Image" >}}
+```
+
+Set two centered inline images:
+
+```
+{{< img src="image-1" align="center" inline="true" alt="UX Summit Image 1" >}}
+{{< img src="image-2" align="center" inline="true" alt="UX Summit Image 2" >}}
+```
+
 #### Images, Right Aligned
+
+⚠️ Deprecated, use the `img` short code above.
 
 ```
 {{< img-right src="UID" alt="ALT_TEXT" >}}
