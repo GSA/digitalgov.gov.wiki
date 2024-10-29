@@ -370,11 +370,11 @@ When using an img-right with a note, the code should be on the same line to rend
 {{< note variant="comment" >}}{{< img-right src="anil-chaudry-veterans-day-2021-600" >}}
 ```
 
-#### Card Quote
+#### Quote Block
 
 Example:
 ```
-{{< card-quote text="Individual commitment to a group effort—that is what makes a team work, a company work, a society work, a civilization work." cite="Vince Lombardi, National Football League (NFL) coach" >}}
+{{< quote-block text="Individual commitment to a group effort—that is what makes a team work, a company work, a society work, a civilization work." cite="Vince Lombardi, National Football League (NFL) coach" >}}
 ```
 
 #### Asset Image
