@@ -13,7 +13,7 @@ It also support internal and external links.
 | title   | sets the title for external links                       | required for external links, optional override for internal links |
 | summary | the short description for the resource                  | required for external links, optional override for internal links |
 | link    | internal or external link                               | both internal and external links                                  |
-| kicker  | a short label or message at the top of the resource box | required for external links, optional override for internal links |
+| kicker  | a short label or message at the top of the resource box | optional for both, default is "Featured Resource"                 |             
 
 
 
@@ -21,7 +21,7 @@ It also support internal and external links.
 
 
 ### Internal Links
-When setting an internal link, we use a relative path like `/resources/techfar-hub-get-started` to point to a hugo file.
+When setting an internal `link`, we use a relative path like `/resources/techfar-hub-get-started` to point to a hugo file.
 Internal links use native methods to lookup the `title`, `summary` and `kicker` fields.
 
 > [!NOTE]
@@ -44,25 +44,23 @@ featured_resources:
 
 
 ### External Links
-When setting an internal link, we use a relative path like `/resources/techfar-hub-get-started` to point to a hugo file.
-Internal links use native methods to lookup the `title`, `summary` and `kicker` fields.
-
-> [!NOTE]
-> You can override the `title`, `summary` and `kicker` fields if you want to customize the copy
+When setting an external `link`, the `title`, `summary` and `kicker` fields need to be provided.
 
 
 **front matter in a topics page**
 ```
 featured_resources:
   resources:
-    - link: "/resources/techfar-hub-get-started"
+    - link: "https://www.challenge.gov/"
+      title: "Challenge.gov"
+      summary: "Where competition delivers innovation for the public good."
 ```
 
 
 **shortcode**
 
 ```
-{{< featured-resource link="/guides/hcd/discovery-concepts" >}}
+{{< featured-resource link="https://wwww.ai.gov" kicker="Join the Community" title="Artificial Intelligence" summary="Description text goes here" >}}
 ```
 
 
@@ -70,56 +68,59 @@ featured_resources:
 ## Examples
 
 
-### Basic Note
+### Multiple Featured Resource on topics Front Matter
 
-With proper formatting, you can add markdown stylings with the component.
+The `-` is used to list multiple resources.
 
+**Single Resource**
 ```
-{{< note >}}
-Three important things that you should understand about adopting [USWDS](https://designsystem.digital.gov/):
+featured_resources:
+  resources:
+    - link: "an-introduction-to-accessibility"
+```
 
-- **You don’t need to adopt the design system all at once.** In fact, we encourage you to adopt the design system incrementally, and adapt it to meet your agency’s mission and user needs.
-- **You don’t need to add any special code to your website to get started.** In fact, we encourage you to start with the principles and guidance.
-- **You don’t need to do a full-scale site redesign to start incorporating USWDS code and components.** In fact, we encourage you to start with something smaller like color tokens or the gov banner.
+**Multitple Resources**
+```
+featured_resources:
+  resources:
+    - link: "an-introduction-to-accessibility"
+    - link: "an-introduction-to-accessibility"
+```
 
-{{< /note >}}
+
+<details>
+<summary>Example</summary>
+<img width="824" alt="Screenshot 2025-01-29 at 12 55 42 PM" src="https://github.com/user-attachments/assets/872dbc50-872e-40eb-9eab-1f548a4b72ba" />
+</details>
+
+See [live page](https://digital.gov/topics/customer-experience/).
+
+#### Usage
+
+
+### Featured Resources short code
+
+When using different types of content `resources`, `topics`, etc... you can use the `kicker` to emphasize the type of content.
+
+
+**Featured Resource**
+```
+{{< featured-resource link="topics/analytics" kicker="Featured topic" >}}
 ```
 
 <details>
 <summary>Example</summary>
-<img width="608" alt="Screenshot 2025-01-29 at 9 54 31 AM" src="https://github.com/user-attachments/assets/f28e46f7-6bbb-43bf-b177-5a3ad599e494" />
+<img width="750" alt="Screenshot 2025-01-29 at 12 56 48 PM" src="https://github.com/user-attachments/assets/57ad8b44-996a-4203-b4ba-ac97c2a49deb" />
 </details>
 
-See [live page](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time/).
+See [live page](https://digital.gov/communities/communicators/).
 
 #### Usage
 
-Displays a note box component in content.
+Use on content pages.
 
 
-### Note Variants
 
-Use the `note_variant` value to display a different icon and background color.
 
-```
-{{< note variant="activity" >}}
-
-1. Read over the design principles with your team.
-2. Note which ones resonate most with your team and why.
-3. List the decisions you’ve recently made, and actions you and your team are - already doing that fall under one or more of the design principles.
-
-{{< /note >}}
-```
-
-<details>
-<summary>Example</summary>
-<img width="608" alt="Screenshot 2025-01-29 at 9 54 31 AM" src="https://github.com/user-attachments/assets/f28e46f7-6bbb-43bf-b177-5a3ad599e494" />
-</details>
-
-See [live page](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time#1-start-by-understanding-and-integrating-the-principles).
-
-#### Usage
-
-Used to emphasize call outs for content.
 
 
