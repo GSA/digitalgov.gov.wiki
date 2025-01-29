@@ -14,3 +14,4 @@ This page links to detailed guides on how to use short codes and how they relate
 - [Youtube](https://github.com/GSA/digitalgov.gov/wiki/Youtube-Short-Code)
 - [Note](https://github.com/GSA/digitalgov.gov/wiki/Note-Short-Code)
 - [Box](https://github.com/GSA/digitalgov.gov/wiki/Box-Short-Code)
+- [Checklist](https://github.com/GSA/digitalgov.gov/wiki/Checklist-Short-Code)
