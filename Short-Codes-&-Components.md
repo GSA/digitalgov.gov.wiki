@@ -1,0 +1,16 @@
+# Short Codes & Component Guide
+
+
+## Description
+
+> [!WARNING]
+> This guide will be moved to the drupal repo
+
+
+### Short Codes
+This page links to detailed guides on how to use short codes and how they related to USWDS components.
+
+- [Images](https://github.com/GSA/digitalgov.gov/wiki/Image-Short-Code)
+- [Youtube](https://github.com/GSA/digitalgov.gov/wiki/Youtube-Short-Code)
+- [Note](https://github.com/GSA/digitalgov.gov/wiki/Note-Short-Code)
+- [Box]()
