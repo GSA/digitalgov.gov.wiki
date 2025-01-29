@@ -10,7 +10,7 @@ The Note Short code is intended to help contributors apply call-outs and highlig
 | note variant | icon          | backround-color | guidance | live page                                                                                     |
 | ------------ | ------------- | --------------- | -------- | --------------------------------------------------------------------------------------------- |
 | default      | notifications | `blue-5`        |          | [link](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time/)                       |
-| activity     | assessment    | `orange-warm-5` |          | [link](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time)                        |
+| activity     | assessment    | `orange-warm-5` |          | [link](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time#1-start-by-understanding-and-integrating-the-principles)                        |
 | action       | campaign      |                 |          | [link](https://digital.gov/2022/10/24/managing-stakeholder-feedback-lessons-from-experience/) |
 | alert        | report        | `red-5`         |          | [link](https://digital.gov/guides/hcd/design-concepts/up-next/#content-start)                 |
 | comment      | comment       | `blue-cool-10`  |          | n/a                                                                                           |
@@ -74,7 +74,7 @@ Use the `note_variant` value to display a different icon and background color.
 <img width="608" alt="Screenshot 2025-01-29 at 9 54 31 AM" src="https://github.com/user-attachments/assets/f28e46f7-6bbb-43bf-b177-5a3ad599e494" />
 </details>
 
-See [live page](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time/).
+See [live page](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time#1-start-by-understanding-and-integrating-the-principles).
 
 #### Usage
 
