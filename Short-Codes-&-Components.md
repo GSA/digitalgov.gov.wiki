@@ -15,3 +15,5 @@ This page links to detailed guides on how to use short codes and how they relate
 - [Note](https://github.com/GSA/digitalgov.gov/wiki/Note-Short-Code)
 - [Box](https://github.com/GSA/digitalgov.gov/wiki/Box-Short-Code)
 - [Checklist](https://github.com/GSA/digitalgov.gov/wiki/Checklist-Short-Code)
+- [Ring](https://github.com/GSA/digitalgov.gov/wiki/Ring-Short-Code)
+- [Featured Resource](https://github.com/GSA/digitalgov.gov/wiki/Featured-Resource-Short-Code)
