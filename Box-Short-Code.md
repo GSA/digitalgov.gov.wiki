@@ -15,19 +15,19 @@ The box short code takes several color options
 | `light-gray` |
 
 
-## 
+## Variants
 
-**default**
+### Default
 <img width="568" alt="Screenshot 2025-01-29 at 10 26 11 AM" src="https://github.com/user-attachments/assets/e6ffe658-9bc8-4a16-b2a7-79720a653350" />
 
 
-**base**
+### Base
 <img width="576" alt="Screenshot 2025-01-29 at 10 24 25 AM" src="https://github.com/user-attachments/assets/777547a4-55f9-4c63-b086-7f95359e4951" />
 
-**base-light**
+### Base Light
 <img width="573" alt="Screenshot 2025-01-29 at 10 22 06 AM" src="https://github.com/user-attachments/assets/0a28bb6b-33b0-4c5c-8ee6-ce5cdbe8fc9b" />
 
-**base-dark**
+### Base Dark
 <img width="572" alt="Screenshot 2025-01-29 at 10 25 15 AM" src="https://github.com/user-attachments/assets/5d8daacd-1936-4a92-998c-82b590d6c950" />
 
 
@@ -37,9 +37,6 @@ The box short code takes several color options
 > Need more info on when to use over the note
 
 ## Examples
-
-https://digital.gov/2024/05/20/a-five-step-plan-for-communicating-with-leadership/
-https://digital.gov/2024/11/26/navigating-digital-acquisitions/
 
 ### Box
 
@@ -58,7 +55,7 @@ A minimum viable product, or MVP, is a product with enough features to attract e
 
 </details>
 
-See [live page](https://digital.gov/2024/11/26/navigating-digital-acquisitions/).
+See [live page](https://digital.gov/2024/11/26/navigating-digital-acquisitions/) and [this one](https://digital.gov/2024/05/20/a-five-step-plan-for-communicating-with-leadership/).
 
 #### Usage
 
