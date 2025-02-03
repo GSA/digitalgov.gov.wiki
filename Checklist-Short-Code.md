@@ -81,9 +81,9 @@ If you need a sublist of bulleted items for a checklist item.
 <img width="862" alt="SCR-20250129-kgfi-2" src="https://github.com/user-attachments/assets/c8a3c99d-a5d4-4ee0-a6e5-207baa67f574" />
 </details>
 
-See [live page](https://digital.gov/resources/guidelines-for-digital-gov-event-presenters/).
+Live page: [Guidelines for Digital.gov event presenters](https://digital.gov/resources/guidelines-for-digital-gov-event-presenters/).
 
 
 #### Usage
 
-Ue to create nested bulleted sublist for a checklist item.
+Use to create nested bulleted sublist for a checklist item.
