@@ -42,7 +42,7 @@ There are two ways to display a youtube player: a short code used on content pag
 <img width="791" alt="Screenshot 2025-01-29 at 9 22 47 AM" src="https://github.com/user-attachments/assets/01a58335-475f-46e3-8caa-fac340b5aae6" />
 </details>
 
-See [live page](https://digital.gov/event/2023/06/14/2023-government-ux-summit/).
+Live page: [2023 Government UX Summit](https://digital.gov/event/2023/06/14/2023-government-ux-summit/).
 
 #### Usage
 
@@ -69,7 +69,7 @@ Navigate to the time with the scrollbar and click share and check **start at**
 <img width="1296" alt="Screenshot 2025-01-29 at 9 28 47 AM" src="https://github.com/user-attachments/assets/1c664633-4d82-46b2-826d-6c31275353d9" />
 </details>
 
-See [live page](https://digital.gov/guides/accessibility-for-teams/front-end-development/).
+Live page; [Accessibility for teams](https://digital.gov/guides/accessibility-for-teams/front-end-development/).
 
 #### Usage
 
@@ -94,7 +94,7 @@ youtube_title: "Continuously improve your website by using customer feedback and
 <img width="758" alt="Screenshot 2025-01-29 at 9 35 03 AM" src="https://github.com/user-attachments/assets/149823fd-2c32-4c0b-9cfe-0211408df083" />
 </details>
 
-See [live page](https://digital.gov/event/2023/01/25/continuously-improve-your-website-by-using-customer-feedback-and-web-analytics-an-irs-case-study/).
+Live page: [Continuously improve your website by using customer feedback and web analytics: An IRS case study](https://digital.gov/event/2023/01/25/continuously-improve-your-website-by-using-customer-feedback-and-web-analytics-an-irs-case-study/).
 
 #### Usage
 
