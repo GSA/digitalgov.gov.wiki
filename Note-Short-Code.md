@@ -50,7 +50,7 @@ Three important things that you should understand about adopting [USWDS](https:/
 <img width="608" alt="Screenshot 2025-01-29 at 9 54 31 AM" src="https://github.com/user-attachments/assets/f28e46f7-6bbb-43bf-b177-5a3ad599e494" />
 </details>
 
-See [live page](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time/).
+Live page: [Adopting the USWDS, One Step at a Time](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time/).
 
 #### Usage
 
@@ -76,7 +76,7 @@ Use the `note_variant` value to display a different icon and background color.
 <img width="608" alt="Screenshot 2025-01-29 at 9 54 31 AM" src="https://github.com/user-attachments/assets/f28e46f7-6bbb-43bf-b177-5a3ad599e494" />
 </details>
 
-See [live page](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time#1-start-by-understanding-and-integrating-the-principles).
+Live page: [Adopting the USWDS, One Step at a Time](https://digital.gov/2020/01/30/adopting-uswds-one-step-at-time#1-start-by-understanding-and-integrating-the-principles).
 
 #### Usage
 
