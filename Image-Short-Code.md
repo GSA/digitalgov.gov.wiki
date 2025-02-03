@@ -59,7 +59,7 @@ Simplest use of adding an image to content. This will add the image as a "paragr
 <img width="1032" alt="SCR-20250122-irvo-2" src="https://github.com/user-attachments/assets/dd561bfc-b586-4921-87b6-efba987d9523" />
 </details>
 
-See [live page](https://digital.gov/2024/09/13/datagov-launches-metrics-tools/).
+Live page: [Data.gov launches metrics tools](https://digital.gov/2024/09/13/datagov-launches-metrics-tools/).
 
 
 #### Usage
@@ -79,7 +79,7 @@ Justifying an image to the right will allow text to wrap around the image.
 <img width="808" alt="SCR-20250122-iytl-2" src="https://github.com/user-attachments/assets/b5ecfb66-7ddf-47a1-b74e-175a01d0bf40" />
 </details>
 
-See [live page](https://digital.gov/2024/10/07/building-a-culture-of-customer-experience-across-government/).
+Live page: [Building a culture of customer experience across government](https://digital.gov/2024/10/07/building-a-culture-of-customer-experience-across-government/).
 
 
 #### Use Cases
@@ -101,7 +101,7 @@ Justifying an image to the left will allow text to wrap around the image.
 <img width="831" alt="SCR-20250122-izjy-2" src="https://github.com/user-attachments/assets/d60f00b7-af19-404f-8929-fe3df850c79f" />
 </details>
 
-See [live page](https://digital.gov/2017/08/17/shedding-light-on-underserved-users-through-research/).
+Live page: [Shedding Light on Underserved Users through Research](https://digital.gov/2017/08/17/shedding-light-on-underserved-users-through-research/).
 
 
 
@@ -125,7 +125,7 @@ Setting `align="center"` with `inline="true"` will allow two images to sit right
 <img width="860" alt="SCR-20250122-jarx-2" src="https://github.com/user-attachments/assets/31a0fc6b-fa18-4363-a773-aef043f35451" />
 </details>
 
-See [live page](https://digital.gov/2024/04/16/determining-the-true-value-of-a-website-a-gsa-case-study/).
+Live page: [Determining the true value of a website: A GSA case study](https://digital.gov/2024/04/16/determining-the-true-value-of-a-website-a-gsa-case-study/).
 
 
 #### Use Cases
@@ -147,7 +147,7 @@ See [live page](https://digital.gov/2024/04/16/determining-the-true-value-of-a-w
 
 </details>
 
-See [live page](https://digital.gov/event/2024/03/13/spring-2024-community-summit/).
+Live page: [Spring 2024 Community Summit](https://digital.gov/event/2024/03/13/spring-2024-community-summit/).
 
 #### Use Cases
 
@@ -170,7 +170,7 @@ Used mostly on the guides content pages. Provides a `small` option that will use
 ![SCR-20250122-jetl-2](https://github.com/user-attachments/assets/5f5c9387-73a9-435c-b0cc-5ab823281360)
 </details>
 
-See [live page](https://digital.gov/guides/hcd/design-concepts/designed-things/#content-start).
+Live page: [Design concepts guide: designed things](https://digital.gov/guides/hcd/design-concepts/designed-things/#content-start).
 
 #### Use Cases
 
