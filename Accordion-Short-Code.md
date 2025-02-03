@@ -51,7 +51,7 @@ The `{{< highlight >}}` short code is often used within the accordion.
 <img width="505" alt="Screenshot 2025-02-03 at 4 01 28 PM" src="https://github.com/user-attachments/assets/ffded74d-384a-426c-a3be-28917ae1091c" />
 </details>
 
-See [An introduction to search](https://digital.gov/resources/an-introduction-to-search/).
+Live page: [An introduction to search](https://digital.gov/resources/an-introduction-to-search/).
 
 
 ### Event Transcript
@@ -71,4 +71,4 @@ See [An introduction to search](https://digital.gov/resources/an-introduction-to
 
 </details>
 
-See [USWDS Monthly Call - November 2024](https://digital.gov/event/2024/11/21/uswds-monthly-call-november-2024/).
+Live page: [USWDS Monthly Call - November 2024](https://digital.gov/event/2024/11/21/uswds-monthly-call-november-2024/).
