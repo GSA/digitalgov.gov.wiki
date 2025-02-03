@@ -44,7 +44,7 @@ The `{{< highlight >}}` short code is often used within the accordion.
 
 <details>
 <summary>Example</summary>
-<img width="503" alt="Screenshot 2025-02-03 at 3 54 57 PM" src="https://github.com/user-attachments/assets/66d6621e-bf90-46e8-898f-2bd85c35ad1d" />
+<img width="505" alt="Screenshot 2025-02-03 at 4 01 28 PM" src="https://github.com/user-attachments/assets/ffded74d-384a-426c-a3be-28917ae1091c" />
 </details>
 
 See [An introduction to search](https://digital.gov/resources/an-introduction-to-search/).
