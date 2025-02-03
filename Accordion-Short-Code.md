@@ -36,6 +36,10 @@ Accordion is used to display copy from:
 **A. Requirements for Websites and Digital Services**
 
 Federal websites and digital services serve agencies’ missions and help users find the information and support they need. Agencies should ensure their websites, including web applications, digital services, and mobile applications, conform to the requirements and principles described below to design and deliver a high-quality, integrated digital experience that is simple, seamless, and secure across agencies for all users.
+
+{{< highlight >}}**1. Accessible to People of Diverse Abilities**{{< /highlight >}}
+
+The Federal Government serves people of all abilities. In designing their websites and digital services, agencies must strive from the start to maximize access and usability so the widest possible range of people may reach and interact with the government through its websites and digital services.
 {{< /accordion >}}
 ```
 
