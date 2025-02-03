@@ -57,7 +57,7 @@ A minimum viable product, or MVP, is a product with enough features to attract e
 
 </details>
 
-See [live page](https://digital.gov/2024/11/26/navigating-digital-acquisitions/) and [this one](https://digital.gov/2024/05/20/a-five-step-plan-for-communicating-with-leadership/).
+Live page: [Navigating digital acquisitions](https://digital.gov/2024/11/26/navigating-digital-acquisitions/) and [A five-step plan for communicating with leadership](https://digital.gov/2024/05/20/a-five-step-plan-for-communicating-with-leadership/).
 
 #### Usage
 
