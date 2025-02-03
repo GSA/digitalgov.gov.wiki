@@ -95,7 +95,7 @@ featured_resources:
 <img width="824" alt="Screenshot 2025-01-29 at 12 55 42 PM" src="https://github.com/user-attachments/assets/872dbc50-872e-40eb-9eab-1f548a4b72ba" />
 </details>
 
-See [live page](https://digital.gov/topics/customer-experience/).
+Live page: [Customer experience](https://digital.gov/topics/customer-experience/).
 
 #### Usage
 
@@ -115,14 +115,10 @@ When using different types of content `resources`, `topics`, etc... you can use 
 <img width="750" alt="Screenshot 2025-01-29 at 12 56 48 PM" src="https://github.com/user-attachments/assets/57ad8b44-996a-4203-b4ba-ac97c2a49deb" />
 </details>
 
-See [live page](https://digital.gov/communities/communicators/).
+Live page: [Join the Communicators Community](https://digital.gov/communities/communicators/).
 
 #### Usage
 
 Use on content pages.
-
-
-
-
 
 
