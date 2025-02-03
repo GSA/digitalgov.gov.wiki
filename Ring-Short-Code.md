@@ -41,7 +41,7 @@ You may also wish to review these additional research methods:
 <img width="825" alt="Screenshot 2025-01-29 at 11 37 08 AM" src="https://github.com/user-attachments/assets/4105e1c3-8879-43f2-bb11-55325f4f3435" />
 </details>
 
-See [live page](https://digital.gov/guides/hcd/).
+Live page: [Design concepts guide: up next](https://digital.gov/guides/hcd/).
 
 #### Usage
 
