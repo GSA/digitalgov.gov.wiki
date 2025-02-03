@@ -1,3 +1,5 @@
+[Back](https://github.com/GSA/digitalgov.gov/wiki/Short-Codes-&-Components)
+
 # Featured Resource
 A rounded box that displays a guide kicker, title, summary, and image and links to an internal or external resource.
 
