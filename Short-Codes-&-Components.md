@@ -11,6 +11,7 @@
 This page links to detailed guides on how to use short codes and how they related to USWDS components.
 
 - [Accordion](https://github.com/GSA/digitalgov.gov/wiki/Accordion-Short-Code)
+- [Asset Static](https://github.com/GSA/digitalgov.gov/wiki/Asset-Static-Short-Code)
 - [Box](https://github.com/GSA/digitalgov.gov/wiki/Box-Short-Code)
 - [Card Policy](https://github.com/GSA/digitalgov.gov/wiki/Card-Policy-Short-Code)
 - [Checklist](https://github.com/GSA/digitalgov.gov/wiki/Checklist-Short-Code)
