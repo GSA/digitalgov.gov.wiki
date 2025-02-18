@@ -3,6 +3,9 @@
 # Checklist
 Displays a checklist box next to each item similar to a bullet list.
 
+<img width="768" alt="Screenshot 2025-02-18 at 10 55 42 AM" src="https://github.com/user-attachments/assets/6db5e480-07f7-4a6f-8ef2-9b7ef41e7226" />
+
+
 ## Overview
 The checkboxes are not web elements but for print. Users can print out a page to use a checklist follow along.
 
