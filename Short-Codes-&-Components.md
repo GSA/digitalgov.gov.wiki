@@ -15,6 +15,7 @@ This page links to detailed guides on how to use short codes and how they relate
 - [Box](https://github.com/GSA/digitalgov.gov/wiki/Box-Short-Code)
 - [Card Policy](https://github.com/GSA/digitalgov.gov/wiki/Card-Policy-Short-Code)
 - [Checklist & Checkbox](https://github.com/GSA/digitalgov.gov/wiki/Checklist-Short-Code)
+- [Do/Don't Table](https://github.com/GSA/digitalgov.gov/wiki/Do-Dont-Table-Short-Code)
 - [Featured Resource](https://github.com/GSA/digitalgov.gov/wiki/Featured-Resource-Short-Code)
 - [Highlight](https://github.com/GSA/digitalgov.gov/wiki/Highlight-Short-Code)
 - [Note](https://github.com/GSA/digitalgov.gov/wiki/Note-Short-Code)
