@@ -14,7 +14,7 @@ This page links to detailed guides on how to use short codes and how they relate
 - [Asset Static](https://github.com/GSA/digitalgov.gov/wiki/Asset-Static-Short-Code)
 - [Box](https://github.com/GSA/digitalgov.gov/wiki/Box-Short-Code)
 - [Card Policy](https://github.com/GSA/digitalgov.gov/wiki/Card-Policy-Short-Code)
-- [Checklist](https://github.com/GSA/digitalgov.gov/wiki/Checklist-Short-Code)
+- [Checklist & Checkbox](https://github.com/GSA/digitalgov.gov/wiki/Checklist-Short-Code)
 - [Featured Resource](https://github.com/GSA/digitalgov.gov/wiki/Featured-Resource-Short-Code)
 - [Highlight](https://github.com/GSA/digitalgov.gov/wiki/Highlight-Short-Code)
 - [Note](https://github.com/GSA/digitalgov.gov/wiki/Note-Short-Code)
